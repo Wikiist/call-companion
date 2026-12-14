@@ -2,7 +2,11 @@ import { v } from "convex/values";
 import demoClient from "../src/cc/assets/demo-client.json";
 import useCases from "../src/cc/assets/use-cases.json";
 import { authenticatedMutation, authenticatedQuery } from "./functions";
-import schema, { clientFields } from "./schema";
+import { clientFields, callSessionsFields, transcriptLinesFields, suggestionsFields, peopleFields } from "./schema";
+const { userId: _sessionUser, ...sessionFields } = callSessionsFields;
+const { userId: _lineUser, ...lineFields } = transcriptLinesFields;
+const { userId: _suggestionUser, ...suggestionFields } = suggestionsFields;
+const { userId: _personUser, ...personFields } = peopleFields;
 
 const tables = [
   "clients",
@@ -163,10 +167,10 @@ export const pinFromLibrary = authenticatedMutation({
 
 export const saveLive = authenticatedMutation({
   args: {
-    session: schema.tables.callSessions.validator.omit("userId"),
-    lines: v.array(schema.tables.transcriptLines.validator.omit("userId")),
-    suggestions: v.array(schema.tables.suggestions.validator.omit("userId")),
-    people: v.array(schema.tables.people.validator.omit("userId")),
+    session: v.object(sessionFields),
+    lines: v.array(v.object(lineFields)),
+    suggestions: v.array(v.object(suggestionFields)),
+    people: v.array(v.object(personFields)),
   },
   returns: v.null(),
   handler: async (ctx, { session, lines, suggestions, people }) => {

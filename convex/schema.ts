@@ -20,23 +20,7 @@ export const clientFields = {
 };
 const base = { userId: v.id("users"), id: v.string(), clientId: v.string() };
 const nullableString = v.union(v.string(), v.null());
-export default defineSchema({
-  ...authTables,
-  userState: defineTable({ userId: v.id("users"), seeded: v.boolean() }).index(
-    "by_user",
-    ["userId"],
-  ),
-  clients: defineTable({ userId: v.id("users"), ...clientFields })
-    .index("by_user", ["userId"])
-    .index("by_user_id", ["userId", "id"]),
-  intakeAnswers: defineTable({
-    ...base,
-    questionId: v.string(),
-    answer: v.string(),
-    skipped: v.boolean(),
-    createdAt: v.string(),
-  }).index("by_user", ["userId"]),
-  callSessions: defineTable({
+export const callSessionsFields = {
     ...base,
     source: v.union(v.literal("replay"), v.literal("mic")),
     demoCallId: nullableString,
@@ -59,8 +43,9 @@ export default defineSchema({
     ),
     startedAt: v.string(),
     updatedAt: v.string(),
-  }).index("by_user", ["userId"]),
-  transcriptLines: defineTable({
+  };
+
+export const transcriptLinesFields = {
     userId: v.id("users"),
     id: v.string(),
     sessionId: v.string(),
@@ -81,8 +66,9 @@ export default defineSchema({
         ref: v.string(),
       }),
     ),
-  }).index("by_user", ["userId"]),
-  suggestions: defineTable({
+  };
+
+export const suggestionsFields = {
     ...base,
     sessionId: nullableString,
     useCaseId: v.string(),
@@ -107,8 +93,9 @@ export default defineSchema({
       skillOutline: v.optional(v.string()),
       slackIntro: v.optional(v.string()),
     }),
-  }).index("by_user", ["userId"]),
-  people: defineTable({
+  };
+
+export const peopleFields = {
     ...base,
     name: v.string(),
     role: v.string(),
@@ -128,5 +115,26 @@ export default defineSchema({
       v.object({ lineId: v.string(), quote: v.string(), t: v.number() }),
     ),
     reportsTo: nullableString,
+  };
+
+export default defineSchema({
+  ...authTables,
+  userState: defineTable({ userId: v.id("users"), seeded: v.boolean() }).index(
+    "by_user",
+    ["userId"],
+  ),
+  clients: defineTable({ userId: v.id("users"), ...clientFields })
+    .index("by_user", ["userId"])
+    .index("by_user_id", ["userId", "id"]),
+  intakeAnswers: defineTable({
+    ...base,
+    questionId: v.string(),
+    answer: v.string(),
+    skipped: v.boolean(),
+    createdAt: v.string(),
   }).index("by_user", ["userId"]),
+  callSessions: defineTable(callSessionsFields).index("by_user", ["userId"]),
+  transcriptLines: defineTable(transcriptLinesFields).index("by_user", ["userId"]),
+  suggestions: defineTable(suggestionsFields).index("by_user", ["userId"]),
+  people: defineTable(peopleFields).index("by_user", ["userId"]),
 });
