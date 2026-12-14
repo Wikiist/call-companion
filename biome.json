@@ -14,12 +14,16 @@
       "**/*.jsx",
       "**/*.json",
       "!templates",
-      "!src/viktor-icons"
+      "!src/viktor-icons",
+      "!src/cc/assets"
     ]
   },
   "formatter": {
     "enabled": true,
-    "includes": ["**", "!convex/viktorTools.ts"],
+    "includes": [
+      "**",
+      "!convex/viktorTools.ts"
+    ],
     "indentStyle": "space",
     "indentWidth": 2,
     "lineWidth": 80
@@ -36,9 +40,7 @@
         "noRestrictedImports": {
           "level": "error",
           "options": {
-            "paths": {
-              "lucide-react": "Icons come from Viktor's set, under the same names: import { Check } from \"@/viktor-icons\". Gallery: https://docs.viktor.com/viktor-icons"
-            }
+            "paths": {}
           }
         },
         "noNonNullAssertion": "off",

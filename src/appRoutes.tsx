@@ -1,24 +1,39 @@
-import { Route } from "react-router";
-import { DashboardPage, LandingPage, SettingsPage } from "@/pages";
+import { Navigate, Route } from "react-router";
+import { Home, Placeholder } from "@/cc/Shell";
+import { Styleguide } from "@/cc/Styleguide";
+import { SettingsPage } from "@/pages";
 import { RecordsPage } from "@/pages/RecordsPage";
-
-/**
- * The app's own pages. This file belongs to the app: add, rename or remove
- * routes here, never in the managed route files. Sign-in, sign-up and the
- * Viktor sign-in return stay in `AuthenticatedAppRoutes.tsx`.
- */
-
-/** Pages anyone can open, inside `PublicLayout`. */
 export function publicAppRoutes() {
-  return <Route path="/" element={<LandingPage />} />;
+  return <Route path="/" element={<Navigate to="/dashboard" replace />} />;
 }
-
-/** Signed-in pages, behind the sign-in guard inside `AppLayout`. */
 export function signedInAppRoutes() {
   return (
     <>
-      <Route path="/dashboard" element={<DashboardPage />} />
       <Route path="/records" element={<RecordsPage />} />
+      <Route path="/dashboard" element={<Home />} />
+      <Route path="/library" element={<Placeholder screen="Library" />} />
+      <Route
+        path="/library/:useCaseId"
+        element={<Placeholder screen="Library" />}
+      />
+      <Route path="/clients" element={<Placeholder screen="Clients" />} />
+      <Route
+        path="/clients/:clientId/intake"
+        element={<Placeholder screen="Intake" />}
+      />
+      <Route
+        path="/clients/:clientId/live"
+        element={<Placeholder screen="Live call" />}
+      />
+      <Route
+        path="/clients/:clientId/board"
+        element={<Placeholder screen="Work board" />}
+      />
+      <Route
+        path="/clients/:clientId/people"
+        element={<Placeholder screen="People map" />}
+      />
+      <Route path="/styleguide" element={<Styleguide />} />
       <Route path="/settings" element={<SettingsPage />} />
     </>
   );

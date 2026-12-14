@@ -1,0 +1,51 @@
+{
+  "teams": [
+    { "id": "leadership", "label": "Leadership", "phrases": ["leadership", "management team", "founders", "board"] },
+    { "id": "sales", "label": "Sales", "phrases": ["sales", "sales team", "account managers"] },
+    { "id": "operations", "label": "Operations", "phrases": ["operations", "ops team", "ops side"] },
+    { "id": "finance", "label": "Finance", "phrases": ["finance", "accounting", "bookkeeping"] },
+    { "id": "customer-service", "label": "Customer service", "phrases": ["customer service", "customer support", "support team"] },
+    { "id": "warehouse", "label": "Warehouse", "phrases": ["warehouse", "fulfilment", "fulfillment", "logistics"] },
+    { "id": "marketing", "label": "Marketing", "phrases": ["marketing", "ads team", "content team"] },
+    { "id": "hr", "label": "HR and hiring", "phrases": ["hr", "people team", "hiring", "recruiting"] },
+    { "id": "engineering", "label": "Engineering", "phrases": ["engineering", "developers", "dev team"] },
+    { "id": "product", "label": "Product", "phrases": ["product team", "product manager"] }
+  ],
+  "tools": [
+    { "id": "slack", "label": "Slack", "phrases": ["slack"] },
+    { "id": "google-workspace", "label": "Google Workspace", "phrases": ["google sheet", "google sheets", "google doc", "google docs", "google drive", "gmail", "google workspace"] },
+    { "id": "hubspot", "label": "HubSpot", "phrases": ["hubspot"] },
+    { "id": "shopify", "label": "Shopify", "phrases": ["shopify"] },
+    { "id": "xero", "label": "Xero", "phrases": ["xero"] },
+    { "id": "stripe", "label": "Stripe", "phrases": ["stripe"] },
+    { "id": "salesforce", "label": "Salesforce", "phrases": ["salesforce"] },
+    { "id": "airtable", "label": "Airtable", "phrases": ["airtable"] },
+    { "id": "notion", "label": "Notion", "phrases": ["notion"] },
+    { "id": "linear", "label": "Linear", "phrases": ["linear"] },
+    { "id": "jira", "label": "Jira", "phrases": ["jira"] },
+    { "id": "google-ads", "label": "Google Ads", "phrases": ["google ads"] },
+    { "id": "meta-ads", "label": "Meta Ads", "phrases": ["meta ads", "facebook ads", "instagram ads"] },
+    { "id": "posthog", "label": "PostHog", "phrases": ["posthog"] },
+    { "id": "apollo", "label": "Apollo", "phrases": ["apollo"] },
+    { "id": "quickbooks", "label": "QuickBooks", "phrases": ["quickbooks"] },
+    { "id": "fireflies", "label": "Fireflies", "phrases": ["fireflies"] },
+    { "id": "clickup", "label": "ClickUp", "phrases": ["clickup"] },
+    { "id": "bamboohr", "label": "BambooHR", "phrases": ["bamboohr", "bamboo hr"] },
+    { "id": "amazon", "label": "Amazon", "phrases": ["amazon"] },
+    { "id": "github", "label": "GitHub", "phrases": ["github"] }
+  ],
+  "pains": [
+    { "id": "manual-reporting", "label": "Reports built by hand", "phrases": ["by hand", "manually", "copying numbers", "copy and paste", "fixing the formulas", "one by one"] },
+    { "id": "no-single-view", "label": "No single view of the numbers", "phrases": ["which number is right", "different numbers", "no single view", "five different tools"] },
+    { "id": "lost-follow-ups", "label": "Follow-ups get lost", "phrases": ["nobody owns", "nobody followed up", "forget to follow up", "fall through the cracks", "discuss the same things again"] },
+    { "id": "meeting-overload", "label": "Meetings without outcomes", "phrases": ["too many meetings", "after the meeting", "same things again"] },
+    { "id": "late-orders", "label": "Late or stuck orders", "phrases": ["late orders", "where is my order", "orders are stuck", "stuck orders"] },
+    { "id": "stock-issues", "label": "Stock out of date", "phrases": ["out of stock", "stock levels", "restock", "stockout"] },
+    { "id": "late-payments", "label": "Customers pay late", "phrases": ["pay late", "overdue invoices", "overdue", "chasing payments", "unpaid invoices"] },
+    { "id": "supplier-chasing", "label": "Chasing suppliers", "phrases": ["suppliers", "delivery dates", "chase them"] },
+    { "id": "slow-onboarding", "label": "Slow onboarding", "phrases": ["onboarding", "new starter", "new people", "takes weeks", "same questions"] },
+    { "id": "inbox-overload", "label": "Inbox overload", "phrases": ["inbox", "emails pile up", "hundreds of emails"] },
+    { "id": "slow-hiring", "label": "Slow hiring", "phrases": ["candidates", "applicants", "job post", "cvs"] },
+    { "id": "ad-waste", "label": "Wasted ad spend", "phrases": ["ad spend", "wasted budget", "cost per click"] }
+  ]
+}

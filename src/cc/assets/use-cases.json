@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "live-revenue-board",
+    "title": "Live revenue board and Monday numbers",
+    "summary": "Viktor pulls sales and revenue from the tools you already use into one live dashboard (a Space) and posts the key numbers in Slack every Monday morning.",
+    "teams": [
+      "leadership",
+      "sales",
+      "finance"
+    ],
+    "tools": [
+      "hubspot",
+      "stripe",
+      "airtable",
+      "google-ads",
+      "shopify",
+      "google-workspace",
+      "slack"
+    ],
+    "stages": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pains": [
+      "manual-reporting",
+      "no-single-view"
+    ],
+    "triggers": [
+      "weekly sales report",
+      "sales report",
+      "monday report",
+      "the numbers",
+      "which number is right",
+      "dashboard",
+      "every monday",
+      "monday morning"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "Hampton",
+      "stat": "12 live dashboards Viktor built from HubSpot, Stripe, Airtable and Google Ads in 44 days.",
+      "url": "https://viktor.com/use-cases/live-revenue-numbers-for-software"
+    },
+    "firstStep": "Connect the sales and shop tools, agree the 5 numbers that matter, and let Viktor post them in Slack next Monday at 8:00.",
+    "drafts": {
+      "viktorPrompt": "Every Monday at 8:00, build {{client.name}}'s weekly sales report from {{client.tools}}. Show revenue by channel (online shop and wholesale), orders, average order value and open quotes, compared with last week. Post it in #leadership with one line on what changed most, and keep a live version as a Space.",
+      "skillOutline": "Skill: weekly-sales-report\n- When: every Monday 8:00, or when someone asks for the numbers\n- Sources: {{client.tools}}\n- Steps: pull last week's orders and revenue, split online vs wholesale, compare with the week before, flag any number that moved more than 15%\n- Output: Slack post in #leadership + link to the live board\n- Rule: show where each number comes from",
+      "slackIntro": "Hi {{owner.firstName}}, from next Monday Viktor will post the weekly sales numbers here at 8:00, built from Shopify, HubSpot and the sales sheet. No more Monday morning in spreadsheets. Reply in the thread if a number looks wrong and Viktor will check the source."
+    }
+  },
+  {
+    "id": "shopify-late-orders",
+    "title": "Late orders and restock list every morning",
+    "summary": "Viktor checks Shopify every morning, lists orders that are late or stuck and items running out of stock, and posts the list to the team that can act.",
+    "teams": [
+      "operations",
+      "customer-service",
+      "warehouse"
+    ],
+    "tools": [
+      "shopify",
+      "slack"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "late-orders",
+      "stock-issues"
+    ],
+    "triggers": [
+      "late orders",
+      "orders are stuck",
+      "stuck orders",
+      "where is my order",
+      "out of stock",
+      "stock levels",
+      "restock",
+      "which orders"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com/integrations/shopify"
+    },
+    "firstStep": "Connect Shopify read-only and agree what counts as late (for example, not shipped 3 days after payment).",
+    "drafts": {
+      "viktorPrompt": "Every weekday at 7:30, check {{client.name}}'s Shopify for orders not shipped 3 or more days after payment and products with fewer than 5 in stock. Post one list in #operations: late orders with customer, days late and a suggested message to the customer; then low-stock items.",
+      "skillOutline": "Skill: morning-orders-check\n- When: weekdays 7:30\n- Source: Shopify (read-only)\n- Late = paid and not shipped after 3 days\n- Low stock = under 5 units\n- Output: Slack list in #operations, sorted by days late\n- Draft a short apology email per late order, for a person to send",
+      "slackIntro": "Hi {{owner.firstName}}, starting tomorrow Viktor will post the late orders and low-stock items here every morning at 7:30, with a draft message for each customer. You'll know before they ask."
+    }
+  },
+  {
+    "id": "meeting-follow-ups",
+    "title": "Meeting actions with owners and deadlines",
+    "summary": "After each meeting, Viktor turns the notes into actions with an owner and a date, posts them, and follows up with each owner before the next meeting.",
+    "teams": [
+      "leadership",
+      "operations",
+      "sales"
+    ],
+    "tools": [
+      "google-workspace",
+      "slack",
+      "fireflies"
+    ],
+    "stages": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pains": [
+      "lost-follow-ups",
+      "meeting-overload"
+    ],
+    "triggers": [
+      "after the meeting",
+      "nobody owns",
+      "follow-ups",
+      "leadership meeting",
+      "same things again",
+      "takes notes",
+      "action points"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "O8",
+      "stat": "$200K to $400K a year of team capacity",
+      "url": "https://viktor.com/use-cases/meetings-to-action-for-professional-services"
+    },
+    "firstStep": "Pick one recurring meeting (the Tuesday leadership meeting), share where notes live, and let Viktor post the actions after the next one.",
+    "drafts": {
+      "viktorPrompt": "After every Tuesday leadership meeting at {{client.name}}, read the meeting notes, list each action with one owner and a due date, and post them in #leadership. On Monday, message each owner privately about their open actions, and post a short status before the next meeting.",
+      "skillOutline": "Skill: meeting-actions\n- When: after the Tuesday leadership meeting\n- Source: meeting notes doc or notetaker transcript\n- Steps: extract decisions and actions, one owner each, due date (ask if missing)\n- Output: thread in #leadership; Monday DM to each owner; status list before the next meeting\n- Rule: never assign an owner who wasn't in the meeting without asking",
+      "slackIntro": "Hi {{owner.firstName}}, from this Tuesday Viktor will post the actions from the leadership meeting with an owner and a date, and check in with each owner before the next one. Fewer repeats, fewer lost follow-ups."
+    }
+  },
+  {
+    "id": "xero-overdue-reminders",
+    "title": "Overdue invoice reminders, approved by finance",
+    "summary": "Viktor lists overdue invoices from Xero every Monday and drafts a reminder for each customer. Finance approves each one before it is sent.",
+    "teams": [
+      "finance"
+    ],
+    "tools": [
+      "xero",
+      "google-workspace",
+      "slack"
+    ],
+    "stages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "late-payments"
+    ],
+    "triggers": [
+      "pay late",
+      "overdue invoices",
+      "overdue list",
+      "reminders",
+      "reminder",
+      "chasing payments",
+      "unpaid invoices"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com/integrations/xero"
+    },
+    "firstStep": "Connect Xero read-only, agree the tone for first and second reminders, and run it once with every message going through approval.",
+    "drafts": {
+      "viktorPrompt": "Every Monday at 9:00, list {{client.name}}'s invoices in Xero that are more than 7 days overdue, grouped by customer, with amount and days overdue. Draft a polite reminder email for each customer that links the invoice. Send nothing until {{owner.firstName}} approves each one.",
+      "skillOutline": "Skill: overdue-reminders\n- When: Mondays 9:00\n- Source: Xero (read-only)\n- Overdue = due date passed by 7+ days\n- Tone: first reminder friendly, second firm, third asks for a call\n- Approval: every email needs finance approval\n- Output: list in #finance + one approval card per email",
+      "slackIntro": "Hi {{owner.firstName}}, every Monday Viktor will post the overdue invoices from Xero with a reminder drafted for each customer. Nothing is sent until you approve it, and each draft shows the invoice it came from."
+    }
+  },
+  {
+    "id": "supplier-follow-ups",
+    "title": "Supplier delivery-date chasing",
+    "summary": "Viktor emails suppliers for confirmations and delivery dates on open purchase orders, reads their replies, and posts one daily list of what is confirmed, late or unanswered.",
+    "teams": [
+      "operations",
+      "warehouse"
+    ],
+    "tools": [
+      "google-workspace",
+      "slack"
+    ],
+    "stages": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pains": [
+      "supplier-chasing"
+    ],
+    "triggers": [
+      "suppliers",
+      "delivery dates",
+      "chase them",
+      "purchase orders",
+      "supplier emails"
+    ],
+    "proof": {
+      "type": "consultant-idea",
+      "customer": null,
+      "stat": null,
+      "url": null
+    },
+    "firstStep": "Share the list of open purchase orders and supplier contacts, and let Viktor draft the first round of emails for approval.",
+    "drafts": {
+      "viktorPrompt": "Each weekday at 10:00, go through {{client.name}}'s open purchase orders. For any without a confirmed delivery date, draft a short email to the supplier asking for it. Read replies in the shared inbox, update the list, and post a daily summary in #operations: confirmed, late, no reply.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "staff-onboarding-skill",
+    "title": "New-starter answers from team know-how",
+    "summary": "Viktor turns each team's know-how into skills, so new starters ask Viktor in Slack first and experienced people get their time back.",
+    "teams": [
+      "operations",
+      "sales",
+      "warehouse",
+      "hr"
+    ],
+    "tools": [
+      "slack",
+      "google-workspace"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pains": [
+      "slow-onboarding"
+    ],
+    "triggers": [
+      "onboarding",
+      "new people",
+      "new starter",
+      "same questions",
+      "takes weeks",
+      "started last month",
+      "shadows"
+    ],
+    "proof": {
+      "type": "consultant-idea",
+      "customer": null,
+      "stat": null,
+      "url": null
+    },
+    "firstStep": "Record one experienced person doing a common task, and let Viktor draft it as a skill for the team to check.",
+    "drafts": {
+      "viktorPrompt": "Interview me about how our sales team at {{client.name}} handles a new quote from a furniture store, step by step. Save it as a shared skill called quote-handling, then answer new starters' questions about quotes in #sales using it.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "hubspot-stale-contacts",
+    "title": "Follow-ups on quotes and deals that went quiet",
+    "summary": "Viktor finds HubSpot contacts and deals with no touch in a set number of days and drafts a follow-up for each owner every morning.",
+    "teams": [
+      "sales"
+    ],
+    "tools": [
+      "hubspot",
+      "slack"
+    ],
+    "stages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pains": [
+      "lost-follow-ups"
+    ],
+    "triggers": [
+      "forget to follow up",
+      "nobody followed up",
+      "followed up",
+      "went cold",
+      "quotes",
+      "deals"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com/integrations/hubspot"
+    },
+    "firstStep": "Connect HubSpot and agree the rule: quotes with no reply after 5 working days get a follow-up draft.",
+    "drafts": {
+      "viktorPrompt": "Every weekday at 8:30, find {{client.name}}'s HubSpot deals in the quote stage with no activity for 5 working days. Send each deal owner a Slack DM with the list and a short follow-up email draft per deal.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "deal-follow-ups",
+    "title": "Keep deals moving",
+    "summary": "Viktor watches open deals, nudges owners when a deal stalls, and prepares the next message.",
+    "teams": [
+      "sales"
+    ],
+    "tools": [
+      "hubspot",
+      "salesforce",
+      "slack"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pains": [
+      "lost-follow-ups"
+    ],
+    "triggers": [
+      "deals",
+      "pipeline",
+      "went cold",
+      "stalled"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": "227 of 780 paying software teams",
+      "url": "https://viktor.com/use-cases/keep-deals-moving-for-software"
+    },
+    "firstStep": "Pick the deal stages that matter and the number of quiet days that counts as stalled.",
+    "drafts": {
+      "viktorPrompt": "Each morning, check {{client.name}}'s open deals. For any deal with no activity in 7 days, message its owner with the deal, the last touch, and a suggested next step.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "customer-service-triage",
+    "title": "Answer every customer within the hour",
+    "summary": "Viktor sorts incoming customer questions, answers the common ones (like order status) with a draft, and routes the rest to the right person.",
+    "teams": [
+      "customer-service"
+    ],
+    "tools": [
+      "google-workspace",
+      "shopify",
+      "slack"
+    ],
+    "stages": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pains": [
+      "late-orders",
+      "inbox-overload"
+    ],
+    "triggers": [
+      "where is my order",
+      "order questions",
+      "customers email",
+      "same order questions",
+      "customer complains"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": "181 of 780 paying software teams on Viktor run ticket or channel triage like this",
+      "url": "https://viktor.com/use-cases/answer-every-customer-within-the-hour-for-software"
+    },
+    "firstStep": "Connect the support inbox and Shopify, and let Viktor draft replies to order-status emails for one week, with a person sending them.",
+    "drafts": {
+      "viktorPrompt": "Watch {{client.name}}'s customer service inbox. For order-status questions, look up the order in Shopify and draft a reply with the real status. Post anything else in #customer-service with a one-line summary and who should take it.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "wholesale-pallet-planning",
+    "title": "Wholesale pallet planning",
+    "summary": "Viktor turns wholesale orders into a pallet and shipment plan in minutes, as a live report the warehouse can use.",
+    "teams": [
+      "operations",
+      "warehouse"
+    ],
+    "tools": [
+      "shopify",
+      "google-workspace"
+    ],
+    "stages": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "pains": [
+      "manual-reporting"
+    ],
+    "triggers": [
+      "pallet",
+      "pallets",
+      "wholesale orders",
+      "shipment plan",
+      "planning shipments"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "True Classic",
+      "stat": "a full pallet plan in two minutes. Before: 3 to 4 hours.",
+      "url": "https://viktor.com/use-cases/wholesale-planning-for-ecommerce"
+    },
+    "firstStep": "Share last month's wholesale orders and pallet rules (sizes, weights) and ask Viktor for one plan to compare with the warehouse's.",
+    "drafts": {
+      "viktorPrompt": "Using {{client.name}}'s open wholesale orders and our pallet rules, build a pallet and shipment plan for this week as a live report. Flag orders that don't fit a full pallet.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "store-operations",
+    "title": "Daily store operations checks",
+    "summary": "Viktor runs the daily shop checks people used to do by hand: orders, stock and listings, and reports what needs attention.",
+    "teams": [
+      "operations"
+    ],
+    "tools": [
+      "shopify",
+      "slack"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "manual-reporting",
+      "stock-issues"
+    ],
+    "triggers": [
+      "every single day",
+      "listings",
+      "daily checks",
+      "pricing"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "TWL",
+      "stat": "12 scheduled workflows in 15 days",
+      "url": "https://viktor.com/use-cases/store-ops-for-ecommerce"
+    },
+    "firstStep": "List the checks someone does every morning and turn the first one into a routine.",
+    "drafts": {
+      "viktorPrompt": "List every check {{client.name}}'s team does on the shop each morning. Turn the top three into routines that post results in #operations at 8:00.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "weekly-bookkeeping-ecommerce",
+    "title": "Weekly bookkeeping for e-commerce",
+    "summary": "Viktor reconciles shop and marketplace payouts with the books every week instead of at month end.",
+    "teams": [
+      "finance"
+    ],
+    "tools": [
+      "shopify",
+      "amazon",
+      "xero",
+      "quickbooks"
+    ],
+    "stages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "manual-reporting"
+    ],
+    "triggers": [
+      "reconcile",
+      "payouts",
+      "month end",
+      "bookkeeping",
+      "reconciliation"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "Two Sides Accounting",
+      "stat": "recovered about 8 hours a week and cancelled Typeform ($56 a month)",
+      "url": "https://viktor.com/use-cases/books-weekly-for-ecommerce"
+    },
+    "firstStep": "Connect Shopify and the accounting tool read-only and reconcile last week together.",
+    "drafts": {
+      "viktorPrompt": "Every Friday, match {{client.name}}'s Shopify payouts for the week to the bank lines in Xero. List anything that doesn't match with the amount and likely reason, and post it in #finance.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "stop-retyping",
+    "title": "Stop retyping between tools",
+    "summary": "Viktor moves data from one tool to the next (form to CRM, email to sheet) so nobody types the same thing twice.",
+    "teams": [
+      "operations"
+    ],
+    "tools": [
+      "google-workspace"
+    ],
+    "stages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "manual-reporting"
+    ],
+    "triggers": [
+      "copying numbers",
+      "copy and paste",
+      "type it again",
+      "retype",
+      "re-enter"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "CollabED",
+      "stat": "built 27 automations with Viktor in 75 days.",
+      "url": "https://viktor.com/use-cases/stop-retyping-for-professional-services"
+    },
+    "firstStep": "Ask each team which data they copy by hand from one tool to another, and automate the most frequent one.",
+    "drafts": {
+      "viktorPrompt": "Ask each team lead at {{client.name}} which information they copy by hand between tools each week. Rank the answers by hours, and propose a routine for the top one.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "overdue-retainers",
+    "title": "Find and collect overdue invoices",
+    "summary": "On day one, Viktor goes through the books and finds every invoice that is long overdue, then keeps chasing them.",
+    "teams": [
+      "finance"
+    ],
+    "tools": [
+      "xero",
+      "quickbooks"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "late-payments"
+    ],
+    "triggers": [
+      "overdue",
+      "pay late",
+      "unpaid",
+      "cash"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "Element Turf",
+      "stat": "$134K of invoices more than 90 days overdue on its first day.",
+      "url": "https://viktor.com/use-cases/retainers-paid-in-full-for-agencies"
+    },
+    "firstStep": "Connect the accounting tool read-only and ask for a list of everything more than 60 days overdue.",
+    "drafts": {
+      "viktorPrompt": "List every invoice at {{client.name}} that is more than 60 days overdue, with customer, amount, and the last contact. Total it, and suggest the order to chase them in.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "morning-brief-inbox",
+    "title": "Morning brief and inbox triage",
+    "summary": "Viktor reads the inbox overnight, sorts what needs a reply, drafts the easy ones, and posts a short morning brief.",
+    "teams": [
+      "operations",
+      "leadership"
+    ],
+    "tools": [
+      "google-workspace",
+      "slack"
+    ],
+    "stages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pains": [
+      "inbox-overload"
+    ],
+    "triggers": [
+      "inbox",
+      "emails pile up",
+      "catch up on email",
+      "hundreds of emails"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "Two Sides Accounting",
+      "stat": "recovered about 8 hours a week",
+      "url": "https://viktor.com/use-cases/client-inbox-for-professional-services"
+    },
+    "firstStep": "Connect one inbox and let Viktor post a morning brief for a week before drafting replies.",
+    "drafts": {
+      "viktorPrompt": "Every weekday at 7:00, read my inbox from the last 24 hours. Post a brief: what needs my reply today, what can wait, and draft replies for the simple ones.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "billable-time-capture",
+    "title": "End-of-day billable time capture",
+    "summary": "Viktor rebuilds the day's billable work from calendars, email and documents, so less time goes unbilled.",
+    "teams": [
+      "finance",
+      "operations"
+    ],
+    "tools": [
+      "google-workspace"
+    ],
+    "stages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pains": [
+      "manual-reporting"
+    ],
+    "triggers": [
+      "billable",
+      "timesheets",
+      "hours we bill",
+      "time tracking"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "Two Sides Accounting",
+      "stat": "about $6,900 a month of billable capacity",
+      "url": "https://viktor.com/use-cases/capture-billable-time-for-professional-services"
+    },
+    "firstStep": "Connect calendars and email for one person and compare Viktor's time log with theirs for a week.",
+    "drafts": {
+      "viktorPrompt": "At 17:30 each day, build my time log from my calendar, sent email and edited documents, grouped by client. Ask me to confirm before it goes into the billing system.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "sponsorship-proposals",
+    "title": "Proposals in minutes",
+    "summary": "Viktor drafts tailored proposals from your templates, past deals and the client's details.",
+    "teams": [
+      "sales"
+    ],
+    "tools": [
+      "google-workspace",
+      "hubspot"
+    ],
+    "stages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pains": [],
+    "triggers": [
+      "proposal",
+      "proposals",
+      "rfp",
+      "pitch deck"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "AlphaSignal",
+      "stat": "builds sponsorship proposals in 10 minutes instead of 90.",
+      "url": "https://viktor.com/use-cases/win-proposed-engagements-for-professional-services"
+    },
+    "firstStep": "Share two good past proposals and the template, then ask for one for a live deal.",
+    "drafts": {
+      "viktorPrompt": "Using our proposal template and the two best past proposals, draft a proposal for {{client.name}}'s next deal. Keep prices from the price list, and list anything you had to assume.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "billing-discrepancies",
+    "title": "Catch billing discrepancies",
+    "summary": "Viktor compares what was agreed with what was invoiced or paid and flags every mismatch.",
+    "teams": [
+      "finance"
+    ],
+    "tools": [
+      "xero",
+      "quickbooks",
+      "stripe"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pains": [
+      "late-payments"
+    ],
+    "triggers": [
+      "discrepancy",
+      "doesn't match",
+      "overcharged",
+      "statement of work"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "AlphaSignal",
+      "stat": "$5,717 discrepancy in a statement of work.",
+      "url": "https://viktor.com/use-cases/money-owed-for-ecommerce"
+    },
+    "firstStep": "Pick one month of contracts and invoices and ask Viktor to compare them line by line.",
+    "drafts": {
+      "viktorPrompt": "Compare last month's contracts and statements of work at {{client.name}} with what we invoiced. List every mismatch with the amount and the document it comes from.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "invoicing-crew-pay",
+    "title": "Invoicing and pay sheets for a small crew",
+    "summary": "Viktor sends invoices, chases payment and prepares crew pay sheets from the jobs done.",
+    "teams": [
+      "finance",
+      "operations"
+    ],
+    "tools": [
+      "google-workspace"
+    ],
+    "stages": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "pains": [
+      "late-payments",
+      "manual-reporting"
+    ],
+    "triggers": [
+      "pay sheets",
+      "crew",
+      "send invoices",
+      "payroll"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "Top Of The Line Detailing",
+      "stat": "$6,864 collected in 22 days",
+      "url": "https://viktor.com/customers"
+    },
+    "firstStep": "List last week's jobs and let Viktor prepare the invoices and pay sheet for review.",
+    "drafts": {
+      "viktorPrompt": "From this week's completed jobs, draft the customer invoices and the crew pay sheet. Show me both before anything is sent.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "field-ops-workflows",
+    "title": "Field operations across crews and inboxes",
+    "summary": "Viktor runs many small automations across job scheduling, HR records and several inboxes for a crew-based business.",
+    "teams": [
+      "operations",
+      "hr"
+    ],
+    "tools": [
+      "clickup",
+      "bamboohr",
+      "google-workspace"
+    ],
+    "stages": [
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "inbox-overload",
+      "manual-reporting"
+    ],
+    "triggers": [
+      "crews",
+      "scheduling",
+      "seven inboxes",
+      "field team"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "Element Turf",
+      "stat": "62 automated workflows",
+      "url": "https://viktor.com/customers"
+    },
+    "firstStep": "Map the inboxes and the weekly scheduling work, and automate the busiest inbox first.",
+    "drafts": {
+      "viktorPrompt": "Map every shared inbox at {{client.name}} and what arrives in each. Propose one routine per inbox that sorts and routes the mail, starting with the busiest.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "internal-tools-spaces",
+    "title": "Internal tools as Spaces",
+    "summary": "Teams ask Viktor for the small internal apps they need (trackers, forms, boards) and he builds and hosts them as Spaces.",
+    "teams": [
+      "leadership",
+      "operations"
+    ],
+    "tools": [
+      "slack"
+    ],
+    "stages": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pains": [
+      "no-single-view"
+    ],
+    "triggers": [
+      "internal tool",
+      "spreadsheet",
+      "tracker",
+      "build an app"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "O8",
+      "stat": "44 Spaces built",
+      "url": "https://viktor.com/customers"
+    },
+    "firstStep": "Pick the spreadsheet the team edits most and ask Viktor to turn it into a Space.",
+    "drafts": {
+      "viktorPrompt": "Turn {{client.name}}'s stock spreadsheet into a Space: a table of products with stock levels, who changed what, and a low-stock filter. Sign-in for the team only.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "competitor-research",
+    "title": "Competitor price research",
+    "summary": "Viktor researches competitors' products and prices and returns a comparison sheet.",
+    "teams": [
+      "marketing",
+      "leadership"
+    ],
+    "tools": [
+      "google-workspace"
+    ],
+    "stages": [
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pains": [],
+    "triggers": [
+      "competitors",
+      "competitor prices",
+      "market research"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "True Classic",
+      "stat": "competitor research in under an hour. Before: 5 days.",
+      "url": "https://viktor.com/use-cases/competitor-research-for-ecommerce"
+    },
+    "firstStep": "Name five competitors and the products to compare.",
+    "drafts": {
+      "viktorPrompt": "Research the prices of our top 10 products at five competitors of {{client.name}}. Return a sheet with product, competitor, price, and link, plus three things that stand out.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "image-rights-audit",
+    "title": "Image rights audit",
+    "summary": "Viktor checks a large image library for usage rights and lists the ones at risk.",
+    "teams": [
+      "marketing"
+    ],
+    "tools": [
+      "google-workspace"
+    ],
+    "stages": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "pains": [],
+    "triggers": [
+      "image rights",
+      "photos",
+      "usage rights"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "True Classic",
+      "stat": "usage rights checked across 11,000 images.",
+      "url": "https://viktor.com/use-cases/image-rights-for-ecommerce"
+    },
+    "firstStep": "Share the image folder and the rights records.",
+    "drafts": {
+      "viktorPrompt": "Go through {{client.name}}'s product image folder and match each image to a usage-rights record. List images with no record or expired rights.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "event-marketing-drafts",
+    "title": "Marketing posts drafted ahead",
+    "summary": "Viktor writes a calendar of ready-to-post drafts for a launch or event, in the brand's voice.",
+    "teams": [
+      "marketing"
+    ],
+    "tools": [
+      "google-workspace",
+      "slack"
+    ],
+    "stages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pains": [],
+    "triggers": [
+      "linkedin posts",
+      "social posts",
+      "content calendar",
+      "newsletter"
+    ],
+    "proof": {
+      "type": "customer-story",
+      "customer": "GTM Tech Week",
+      "stat": "52 ready-to-post drafts written",
+      "url": "https://viktor.com/customers"
+    },
+    "firstStep": "Share the launch date and three past posts that worked.",
+    "drafts": {
+      "viktorPrompt": "Plan four weeks of posts for {{client.name}}'s next launch: two LinkedIn posts and one newsletter a week. Draft them in our voice and put them in a sheet with dates.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "screening-applicants",
+    "title": "Screening applicants",
+    "summary": "Viktor reads applications against the role's must-haves and shortlists candidates with reasons.",
+    "teams": [
+      "hr"
+    ],
+    "tools": [
+      "google-workspace",
+      "bamboohr"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pains": [
+      "slow-hiring"
+    ],
+    "triggers": [
+      "candidates",
+      "applicants",
+      "job post",
+      "cvs",
+      "hiring"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com/use-cases/fill-reqs-faster-for-professional-services"
+    },
+    "firstStep": "Write the role's five must-haves and share last week's applications.",
+    "drafts": {
+      "viktorPrompt": "Read this week's applications for the sales role at {{client.name}}. Score each against our five must-haves and shortlist the top five with one line on why.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "founder-business-pulse",
+    "title": "Founder's daily business pulse",
+    "summary": "Viktor sends the founder one short daily message with revenue, product use, ad spend and pipeline.",
+    "teams": [
+      "leadership"
+    ],
+    "tools": [
+      "stripe",
+      "posthog",
+      "google-ads",
+      "meta-ads",
+      "hubspot"
+    ],
+    "stages": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "pains": [
+      "no-single-view"
+    ],
+    "triggers": [
+      "business is doing",
+      "daily numbers",
+      "one view"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com"
+    },
+    "firstStep": "Pick the five numbers the founder checks most.",
+    "drafts": {
+      "viktorPrompt": "Every morning at 7:30, DM me {{client.name}}'s numbers from yesterday: revenue, new customers, ad spend, and open pipeline, each compared with the 7-day average.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "investor-update",
+    "title": "Investor update drafts",
+    "summary": "Viktor drafts the monthly investor update from the real numbers and the month's highlights.",
+    "teams": [
+      "leadership",
+      "finance"
+    ],
+    "tools": [
+      "stripe",
+      "google-workspace",
+      "hubspot"
+    ],
+    "stages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [],
+    "triggers": [
+      "investor update",
+      "investors",
+      "board deck"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com"
+    },
+    "firstStep": "Share last month's update as the template.",
+    "drafts": {
+      "viktorPrompt": "Draft {{client.name}}'s investor update for last month using our template: key numbers from our tools, three highlights, one lowlight, and asks.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "outbound-pipeline",
+    "title": "Outbound lead lists with drafts",
+    "summary": "Viktor builds lead lists for your ideal customer and drafts personal first emails.",
+    "teams": [
+      "sales",
+      "marketing"
+    ],
+    "tools": [
+      "apollo",
+      "hubspot"
+    ],
+    "stages": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "pains": [],
+    "triggers": [
+      "outbound",
+      "lead list",
+      "new leads",
+      "cold email",
+      "prospects"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com"
+    },
+    "firstStep": "Describe the ideal customer in five lines.",
+    "drafts": {
+      "viktorPrompt": "Find 30 companies that match {{client.name}}'s ideal customer, add them to HubSpot, and draft a short personal first email for each, for review.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "ad-waste",
+    "title": "Cut wasted ad spend",
+    "summary": "Viktor watches ad accounts and flags campaigns spending without results.",
+    "teams": [
+      "marketing"
+    ],
+    "tools": [
+      "meta-ads",
+      "google-ads",
+      "shopify"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "ad-waste"
+    ],
+    "triggers": [
+      "ad spend",
+      "campaigns",
+      "roas",
+      "ads"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": "170 of 531 paying ecommerce stores on Viktor already run a version of this",
+      "url": "https://viktor.com/use-cases/cut-ad-waste-for-ecommerce"
+    },
+    "firstStep": "Connect the ad accounts read-only and set a spend limit for campaigns with no sales.",
+    "drafts": {
+      "viktorPrompt": "Every Monday, list {{client.name}}'s ad campaigns from the last 7 days that spent more than 100 with no sales. Suggest which to pause and why.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "xero-monday-pl",
+    "title": "Monday P&L and cash post",
+    "summary": "Viktor posts last week's profit and loss and the bank cash position from Xero every Monday.",
+    "teams": [
+      "finance",
+      "leadership"
+    ],
+    "tools": [
+      "xero",
+      "slack"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "manual-reporting"
+    ],
+    "triggers": [
+      "cash",
+      "p&l",
+      "profit and loss",
+      "cash flow",
+      "bank balance"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com/integrations/xero"
+    },
+    "firstStep": "Connect Xero read-only and choose the channel.",
+    "drafts": {
+      "viktorPrompt": "Every Monday at 8:00, post {{client.name}}'s P&L for last week and the bank cash position from Xero in #finance, with changes from the week before.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "fireflies-meeting-notes",
+    "title": "Meeting summaries from the notetaker",
+    "summary": "Viktor reads notetaker transcripts and posts summaries and key clips to the right Slack channel.",
+    "teams": [
+      "sales",
+      "product"
+    ],
+    "tools": [
+      "fireflies",
+      "slack"
+    ],
+    "stages": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pains": [
+      "meeting-overload"
+    ],
+    "triggers": [
+      "call notes",
+      "recordings",
+      "meeting notes",
+      "notetaker"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com/integrations/fireflies"
+    },
+    "firstStep": "Connect the notetaker and choose which meetings get summaries.",
+    "drafts": {
+      "viktorPrompt": "After each customer call recorded in Fireflies, post a 5-line summary and the decisions in #sales, and add follow-up tasks for the owner.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "sheet-watch",
+    "title": "Watch a sheet and post new rows",
+    "summary": "Viktor watches a Google Sheet and posts new or changed rows to Slack so nobody has to check it.",
+    "teams": [
+      "operations"
+    ],
+    "tools": [
+      "google-workspace",
+      "slack"
+    ],
+    "stages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pains": [
+      "stock-issues"
+    ],
+    "triggers": [
+      "spreadsheet",
+      "google sheet",
+      "new rows"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com/integrations/google-sheets"
+    },
+    "firstStep": "Pick the sheet and the change that matters.",
+    "drafts": {
+      "viktorPrompt": "Watch {{client.name}}'s stock sheet. When any product falls below 5 units, post it in #warehouse with the current number.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  },
+  {
+    "id": "bug-triage",
+    "title": "Bug triage",
+    "summary": "Viktor reads new bug reports, finds duplicates, adds context from the code, and assigns them.",
+    "teams": [
+      "engineering"
+    ],
+    "tools": [
+      "linear",
+      "jira",
+      "github"
+    ],
+    "stages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pains": [],
+    "triggers": [
+      "bugs",
+      "bug reports",
+      "tickets"
+    ],
+    "proof": {
+      "type": "viktor-page",
+      "customer": null,
+      "stat": null,
+      "url": "https://viktor.com/integrations/linear"
+    },
+    "firstStep": "Connect the tracker and let Viktor triage one day of new issues.",
+    "drafts": {
+      "viktorPrompt": "Triage new bug reports in Linear each morning: find duplicates, add likely cause from the code, set priority, and assign the right person.",
+      "skillOutline": null,
+      "slackIntro": null
+    }
+  }
+]

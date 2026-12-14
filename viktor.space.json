@@ -2,6 +2,6 @@
   "version": 1,
   "auth": {
     "mode": "authenticated",
-    "providers": ["viktor"]
+    "providers": ["viktor", "email_password"]
   }
 }

@@ -1,0 +1,30 @@
+:root {
+ --c-bg:#FAF5F1; --c-bg-raised:#FFFFFF; --c-bg-subtle:#FCFAF9;
+ --c-ink:#1A182B; --c-ink-deep:#0D061E; --c-ink-2:#716F7E; --c-ink-3:#9693A3;
+ --c-line:rgba(26,24,43,.08); --c-line-strong:rgba(26,24,43,.16); --c-line-lilac:#D3CFE5;
+ --c-accent:#6E47FF; --c-accent-hover:#6441E8; --c-accent-press:#4E32B5;
+ --c-accent-soft:#F1EDFF; --c-accent-200:#BCAAFF; --c-accent-100:#D2C6FF; --c-deep-blue:#150079;
+ --c-peach:#FFBB98; --c-peach-soft:#FFF8F5; --c-good:#047857; --c-good-soft:#E7F5EF;
+ --c-warn:#B5856C; --c-warn-soft:#FFEADF; --c-bad:#FF492C; --c-bad-soft:#FFEDEA;
+ --c-ink-hover:#2A2740; --c-peach-ink:#8C6754;
+ --avatar-1-bg:#F1EDFF; --avatar-1-ink:#4E32B5; --avatar-2-bg:#FFEADF; --avatar-2-ink:#8C6754;
+ --avatar-3-bg:#E7F5EF; --avatar-3-ink:#047857; --avatar-4-bg:#E8F5FA; --avatar-4-ink:#12649F;
+ --avatar-5-bg:#FFFAB0; --avatar-5-ink:#6B6500; --avatar-6-bg:#F2F0F7; --avatar-6-ink:#1A182B;
+ --g-cta:radial-gradient(46.77% 100% at 50% 0%,#6E47FF 0%,#1A182B 100%);
+ --g-cta-shadow:inset 0 4px 4px 0 #FFFFFF40;
+ --g-hero:radial-gradient(145.58% 104.75% at 52.06% -4.35%,#FFBB98 0%,#FFBB98 6.43%,#9E84FF 50.71%,#6E47FF 80.36%,#150079 100%);
+ --g-text:radial-gradient(283.63% 201.39% at 31.42% -99.18%,#FFBD9E 0%,#FDBCA0 6.43%,#947FFF 50.71%,#6748FD 80.36%,#150079 100%);
+ --r-sm:8px; --r-md:14px; --r-lg:18px; --r-pill:999px;
+ --s-pop:0 8px 24px rgba(26,24,43,.08),0 1px 2px rgba(26,24,43,.06);
+ --focus-ring:0 0 0 3px rgba(110,71,255,.35);
+ --font-body:"Figtree",ui-sans-serif,system-ui,sans-serif;
+ --font-display:"Inter Tight",ui-sans-serif,system-ui,sans-serif;
+ --font-code:"Roboto Mono",ui-monospace,monospace;
+ --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:20px; --space-6:24px; --space-8:32px; --space-10:40px; --space-12:48px; --space-16:64px;
+ --background:var(--c-bg); --foreground:var(--c-ink); --card:var(--c-bg-raised); --card-foreground:var(--c-ink);
+ --popover:var(--c-bg-raised); --popover-foreground:var(--c-ink); --primary:var(--c-ink); --primary-foreground:var(--c-bg-raised);
+ --secondary:var(--c-bg-raised); --secondary-foreground:var(--c-ink); --muted:var(--c-bg-subtle); --muted-foreground:var(--c-ink-2);
+ --accent:var(--c-accent-soft); --accent-foreground:var(--c-accent); --border:var(--c-line); --input:var(--c-line-strong); --ring:var(--c-accent);
+ --destructive:var(--c-bad); --radius:var(--r-sm);
+ --type-screen-meta:12px; --type-screen-ui:13px; --type-screen-body:15px; --type-screen-section:20px; --type-screen-title:28px; --type-screen-display:40px;
+}

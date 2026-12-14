@@ -9,8 +9,8 @@ function App() {
   return (
     <>
       <ErrorBoundary>
-        <ThemeProvider defaultTheme="light" switchable>
-          <Toaster />
+        <ThemeProvider defaultTheme="light" switchable={false}>
+          <Toaster position="bottom-center" duration={3000} />
           {/* UI of installed modules (src/modules/<name>/); empty without any. */}
           <ModuleOutlet />
           <AuthStrategyRoutes />
