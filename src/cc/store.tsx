@@ -20,7 +20,10 @@ export type LibrarySuggestion = {
   sessionId: string | null;
   evidence: { lineId: string; quote: string; ref: string }[];
 };
+export type IntakeAnswer = { id: string; clientId: string; questionId: string; answer: string; skipped: boolean; createdAt: string };
 type State = {
+  answers: IntakeAnswer[];
+  answer: (answer: IntakeAnswer) => void;
   activeId: string;
   setActiveId: (id: string) => void;
   suggestions: LibrarySuggestion[];
@@ -37,6 +40,8 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const [activeId, setActiveId] = useState("northbeam");
   const remote = useQuery(api.workspace.load);
   const pinRemote = useMutation(api.workspace.pinFromLibrary);
+  const answerRemote = useMutation(api.workspace.answerIntake);
+  const [answers, setAnswers] = useState<IntakeAnswer[]>([]);
   const [suggestions, setSuggestions] = useState<LibrarySuggestion[]>([]);
   const seed = useMutation(api.workspace.seed),
     saveClient = useMutation(api.workspace.saveClient),
@@ -79,6 +84,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     if (remote && !started.current) {
       started.current = true;
       setSuggestions(remote.suggestions);
+      setAnswers(remote.answers);
       if (remote.seeded) {
         setClients(
           remote.clients.map(
@@ -124,12 +130,14 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     toast(`Pinned to ${name}'s work board`);
   };
   const reset = () => {
+    setAnswers([]);
     setSuggestions([]);
     setClients([createDemoClient()]);
     enqueue(() => seed({ reset: true }));
     toast("Demo restored");
   };
   const remove = (id: string) => {
+    setAnswers(as => as.filter(a => a.clientId !== id));
     setClients(cs => cs.filter(c => c.id !== id));
     enqueue(() => deleteClient({ id }));
   };
@@ -144,6 +152,8 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   return (
     <Context.Provider
       value={{
+        answers,
+        answer: a => { setAnswers(as => [...as, a]); enqueue(() => answerRemote(a)); },
         activeId,
         setActiveId,
         clients,

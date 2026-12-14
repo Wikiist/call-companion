@@ -27,7 +27,20 @@ export const load = authenticatedQuery({
       .query("suggestions")
       .withIndex("by_user", q => q.eq("userId", ctx.userId))
       .collect();
-    return { seeded: state?.seeded ?? false, clients, suggestions };
+    const answers = await ctx.db.query("intakeAnswers").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    return { seeded: state?.seeded ?? false, clients, suggestions, answers };
+  },
+});
+
+export const answerIntake = authenticatedMutation({
+  args: { id: v.string(), clientId: v.string(), questionId: v.string(), answer: v.string(), skipped: v.boolean(), createdAt: v.string() },
+  returns: v.null(),
+  handler: async (ctx, answer) => {
+    const client = await ctx.db.query("clients").withIndex("by_user_id", q => q.eq("userId", ctx.userId).eq("id", answer.clientId)).unique();
+    if (!client) throw new Error("Client not found");
+    const rows = await ctx.db.query("intakeAnswers").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    if (!rows.some(r => r.id === answer.id)) await ctx.db.insert("intakeAnswers", { ...answer, userId: ctx.userId });
+    return null;
   },
 });
 export const seed = authenticatedMutation({

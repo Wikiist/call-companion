@@ -1,5 +1,6 @@
 import { Navigate, Route } from "react-router";
 import { Library } from "@/cc/Library";
+import { Clients, Intake } from "@/cc/Intake";
 import { Home, Placeholder } from "@/cc/Shell";
 import { Styleguide } from "@/cc/Styleguide";
 import { SettingsPage } from "@/pages";
@@ -14,10 +15,10 @@ export function signedInAppRoutes() {
       <Route path="/dashboard" element={<Home />} />
       <Route path="/library" element={<Library />} />
       <Route path="/library/:useCaseId" element={<Library />} />
-      <Route path="/clients" element={<Placeholder screen="Clients" />} />
+      <Route path="/clients" element={<Clients />} />
       <Route
         path="/clients/:clientId/intake"
-        element={<Placeholder screen="Intake" />}
+        element={<Intake />}
       />
       <Route
         path="/clients/:clientId/live"

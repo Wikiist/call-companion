@@ -25,6 +25,7 @@ import {
 } from "./kit";
 import { CopyLibraryLink } from "./Library";
 import { LibraryLoading } from "./LibraryKit";
+import { NewClientButton } from "./Intake";
 import { seedProblems, stages } from "./seed";
 import { useWorkspace, WorkspaceProvider } from "./store";
 
@@ -248,6 +249,7 @@ function ShellContent() {
               </div>
             )}
             {index === 0 && <CopyLibraryLink />}
+            {index === 1 && <div className="new-client-action"><NewClientButton /></div>}
             {saving && (
               <span role="status" className="small muted">
                 Saving…
