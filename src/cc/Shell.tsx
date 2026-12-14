@@ -61,7 +61,7 @@ export function Shell() {
   );
 }
 function ShellContent() {
-  const { clients, suggestions, ready, saving, reset, activeId, setActiveId } =
+  const { clients, suggestions, ready, saving, reset, activeId, setActiveId, live } =
     useWorkspace();
   const { signOut } = useAuthActions();
   const location = useLocation(),
@@ -166,6 +166,7 @@ function ShellContent() {
                     <NavLink to={paths[i]} end={i === 1} className="cc-nav">
                       <Icon size={18} />
                       {name}
+                      {i === 3 && live.sessions.some(s => s.clientId === active?.id && s.state === "running") && <span className="cc-nav-live" aria-label="Call running" />}
                       {i === 4 &&
                         suggestions.filter(
                           s =>

@@ -1,4 +1,5 @@
 import { Navigate, Route } from "react-router";
+import { Live } from "@/cc/Live";
 import { Library } from "@/cc/Library";
 import { Clients, Intake } from "@/cc/Intake";
 import { Home, Placeholder } from "@/cc/Shell";
@@ -22,7 +23,7 @@ export function signedInAppRoutes() {
       />
       <Route
         path="/clients/:clientId/live"
-        element={<Placeholder screen="Live call" />}
+        element={<Live />}
       />
       <Route
         path="/clients/:clientId/board"

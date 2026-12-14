@@ -12,16 +12,13 @@ import { toast } from "sonner";
 import { api } from "../../convex/_generated/api";
 import { type Client, createDemoClient } from "./seed";
 
-export type LibrarySuggestion = {
-  id: string;
-  clientId: string;
-  useCaseId: string;
-  status: string;
-  sessionId: string | null;
-  evidence: { lineId: string; quote: string; ref: string }[];
-};
+import { useLiveStore, type LiveSuggestion, type LiveData } from "./liveStore";
+
+export type LibrarySuggestion = LiveSuggestion;
+
 export type IntakeAnswer = { id: string; clientId: string; questionId: string; answer: string; skipped: boolean; createdAt: string };
 type State = {
+  live: ReturnType<typeof useLiveStore>;
   answers: IntakeAnswer[];
   answer: (answer: IntakeAnswer) => void;
   activeId: string;
@@ -43,6 +40,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const answerRemote = useMutation(api.workspace.answerIntake);
   const [answers, setAnswers] = useState<IntakeAnswer[]>([]);
   const [suggestions, setSuggestions] = useState<LibrarySuggestion[]>([]);
+  const saveLiveRemote = useMutation(api.workspace.saveLive);
   const seed = useMutation(api.workspace.seed),
     saveClient = useMutation(api.workspace.saveClient),
     deleteClient = useMutation(api.workspace.deleteClient);
@@ -80,11 +78,13 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
       if (alive.current) setSaving(pending.current > 0);
     });
   }, []);
+  const live = useLiveStore(clients, suggestions, setSuggestions, data => enqueue(() => saveLiveRemote({ ...data, lines: data.lines.map(l => ({...l,matches:l.matches.map(({start,end,kind,ref})=>({start,end,kind,ref}))})), people: data.people.map(({decisionMaker,...p})=>({...p,mentions:p.mentions.map(({lineId,quote,t})=>({lineId,quote,t}))})) })));
   useEffect(() => {
     if (remote && !started.current) {
       started.current = true;
       setSuggestions(remote.suggestions);
       setAnswers(remote.answers);
+      live.hydrate({ sessions: remote.sessions.map(({_id,_creationTime,userId,...s}) => s), lines: remote.lines.map(({_id,_creationTime,userId,...l}) => ({...l,matches:l.matches.map(m=>({...m,refs:[{kind:m.kind,ref:m.ref}]}))})), people: remote.people.map(({_id,_creationTime,userId,...person}) => ({...person,decisionMaker:/\\b(CEO|COO|CFO|founder|owner|director|head)\\b/i.test(person.role)})) } as LiveData);
       if (remote.seeded) {
         setClients(
           remote.clients.map(
@@ -120,7 +120,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
         useCaseId,
         status: "pinned",
         sessionId: null,
-        evidence: [],
+        evidence: [], score: 0, pinnedAt: new Date().toISOString(), firstSeenAt: null, ownerPersonId: null, boardOrder: null, draftEdits: {},
       },
     ]);
     enqueue(() => pinRemote({ clientId, useCaseId, id }));
@@ -130,6 +130,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     toast(`Pinned to ${name}'s work board`);
   };
   const reset = () => {
+    live.clear();
     setAnswers([]);
     setSuggestions([]);
     setClients([createDemoClient()]);
@@ -152,6 +153,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   return (
     <Context.Provider
       value={{
+        live,
         answers,
         answer: a => { setAnswers(as => [...as, a]); enqueue(() => answerRemote(a)); },
         activeId,

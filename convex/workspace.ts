@@ -2,7 +2,7 @@ import { v } from "convex/values";
 import demoClient from "../src/cc/assets/demo-client.json";
 import useCases from "../src/cc/assets/use-cases.json";
 import { authenticatedMutation, authenticatedQuery } from "./functions";
-import { clientFields } from "./schema";
+import schema, { clientFields } from "./schema";
 
 const tables = [
   "clients",
@@ -28,7 +28,10 @@ export const load = authenticatedQuery({
       .withIndex("by_user", q => q.eq("userId", ctx.userId))
       .collect();
     const answers = await ctx.db.query("intakeAnswers").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
-    return { seeded: state?.seeded ?? false, clients, suggestions, answers };
+    const sessions = await ctx.db.query("callSessions").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    const lines = await ctx.db.query("transcriptLines").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    const people = await ctx.db.query("people").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    return { seeded: state?.seeded ?? false, clients, suggestions, answers, sessions, lines, people };
   },
 });
 
@@ -155,4 +158,45 @@ export const pinFromLibrary = authenticatedMutation({
       draftEdits: {},
     });
   },
+});
+
+
+export const saveLive = authenticatedMutation({
+  args: {
+    session: schema.tables.callSessions.validator.omit("userId"),
+    lines: v.array(schema.tables.transcriptLines.validator.omit("userId")),
+    suggestions: v.array(schema.tables.suggestions.validator.omit("userId")),
+    people: v.array(schema.tables.people.validator.omit("userId")),
+  },
+  returns: v.null(),
+  handler: async (ctx, { session, lines, suggestions, people }) => {
+    const client = await ctx.db.query("clients").withIndex("by_user_id", q => q.eq("userId", ctx.userId).eq("id", session.clientId)).unique();
+    if (!client) throw new Error("Client not found");
+    const sessions = await ctx.db.query("callSessions").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    const old = sessions.find(s => s.id === session.id);
+    if (old && old.clientId !== client.id) throw new Error("Session mismatch");
+    if (old) await ctx.db.patch(old._id, session);
+    else await ctx.db.insert("callSessions", { ...session, userId: ctx.userId });
+    const oldLines = await ctx.db.query("transcriptLines").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    for (const l of lines) {
+      if(l.sessionId !== session.id) throw new Error("Line mismatch");
+      if(!oldLines.some(x => x.id === l.id && x.sessionId === session.id))
+        await ctx.db.insert("transcriptLines", {...l, userId: ctx.userId});
+    }
+    const oldSuggestions = await ctx.db.query("suggestions").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    for(const s of suggestions) {
+      if(s.clientId !== client.id) throw new Error("Suggestion mismatch");
+      const old = oldSuggestions.find(x=>x.id===s.id);
+      if(old) await ctx.db.patch(old._id,s);
+      else await ctx.db.insert("suggestions",{...s,userId:ctx.userId});
+    }
+    const oldPeople = await ctx.db.query("people").withIndex("by_user", q => q.eq("userId", ctx.userId)).collect();
+    for(const person of people) {
+      if(person.clientId !== client.id) throw new Error("Person mismatch");
+      const old = oldPeople.find(x=>x.id===person.id && x.clientId===person.clientId);
+      if(old) await ctx.db.patch(old._id,person);
+      else await ctx.db.insert("people",{...person,userId:ctx.userId});
+    }
+    return null;
+  }
 });

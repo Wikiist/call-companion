@@ -41,11 +41,11 @@ export function NewClientButton() {
   </Overlay></>;
 }
 export function Clients() {
-  const { clients, remove, setActiveId, reset } = useWorkspace(); const navigate = useNavigate();
+  const { clients, remove, setActiveId, reset, live } = useWorkspace(); const navigate = useNavigate();
   const open = (c: Client) => { setActiveId(c.id); navigate(`/clients/${c.id}/${c.stageConfirmed && c.tools.length && c.teams.length && c.pains.length ? "live" : "intake"}`); };
   return <div className="cc-stack"><p className="muted">Pick a client. Start with what matters to them.</p>{clients.length ? <Card className="clients-table"><table><thead><tr>{["Client", "Stage", "Headcount", "Industry", "Last call", ""].map((h, i) => <th key={i}>{h}</th>)}</tr></thead><tbody>{clients.map(c => <tr key={c.id} onClick={() => open(c)}>
     <td><button className="client-name" onClick={e => { e.stopPropagation(); open(c); }}>{c.name}</button>{c.isDemo && <span className="cc-demo-tag">Demo client, made up</span>}</td>
-    <td>{c.stageId ? <span className="small">{c.stageId} {stages.find(s => s.id === c.stageId)?.name}</span> : <span className="small muted">Not set</span>}</td><td>{c.headcount ?? "—"}</td><td>{c.industry || "—"}</td><td className="small muted">No calls yet</td><td onClick={e => e.stopPropagation()}><Menu label="Actions"><MenuItem onSelect={() => open(c)}>Open</MenuItem><MenuItem onSelect={() => remove(c.id)}>Delete</MenuItem></Menu></td>
+    <td>{c.stageId ? <span className="small">{c.stageId} {stages.find(s => s.id === c.stageId)?.name}</span> : <span className="small muted">Not set</span>}</td><td>{c.headcount ?? "—"}</td><td>{c.industry || "—"}</td><td className="small muted">{live.sessions.filter(s => s.clientId === c.id).at(-1) ? new Date(live.sessions.filter(s => s.clientId === c.id).at(-1)!.startedAt).toLocaleDateString(undefined, { month: "short", day: "numeric" }) : "No calls yet"}</td><td onClick={e => e.stopPropagation()}><Menu label="Actions"><MenuItem onSelect={() => open(c)}>Open</MenuItem><MenuItem onSelect={() => remove(c.id)}>Delete</MenuItem></Menu></td>
   </tr>)}</tbody></table></Card> : <Card><div className="cc-empty"><h2>No clients yet</h2><p>Create a client to prepare for a call.</p><NewClientButton /><Button variant="ghost" onClick={reset}>Load the demo client</Button></div></Card>}</div>;
 }
 export function Intake() {
