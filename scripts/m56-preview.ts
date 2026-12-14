@@ -5,6 +5,7 @@ await runTest("M5 and M6 deployed happy path",async h=>{
   const {page}=h, errors:string[]=[];
   page.on("pageerror",e=>errors.push(e.message));
   await page.setViewportSize({width:1440,height:900});
+  if (process.env.M56_RESUME) { await h.goto("/clients/northbeam/people"); } else {
   await h.goto("/clients/northbeam/live");
   await page.getByRole("button",{name:"Reset demo",exact:true}).click();
   await page.getByRole("button",{name:"Reset",exact:true}).click();
@@ -41,7 +42,8 @@ await runTest("M5 and M6 deployed happy path",async h=>{
   await expect(page.locator('[data-team="customer-service"] .cc-avatar')).toHaveClass(/unknown/);
   await expect(page.locator('[data-team="warehouse"] .cc-avatar')).toHaveClass(/unknown/);
   await page.screenshot({path:`${out}/people-map.png`});
-  await page.getByRole("button",{name:/Piotr · sceptic/}).click();
+  }
+  await page.locator(".person-node").filter({hasText:"Piotr"}).click();
   await expect(page.getByRole("radio",{name:"Sceptic",exact:true})).toHaveAttribute("aria-checked","true");
   await expect(page.getByRole("textbox",{name:"Concerns",exact:true})).toHaveValue(/tried a chatbot/);
   await page.screenshot({path:`${out}/person-panel.png`});
@@ -58,7 +60,7 @@ await runTest("M5 and M6 deployed happy path",async h=>{
   await expect(page.locator('.work-card[data-usecase="shopify-late-orders"]')).toBeVisible();
   await expect(page.locator('.work-card[data-usecase="xero-overdue-reminders"]')).toHaveCount(0);
   await page.getByRole("link",{name:"People map",exact:true}).click();
-  await page.getByRole("button",{name:/Piotr · neutral/}).click();
+  await page.locator(".person-node").filter({hasText:"Piotr"}).click();
   await expect(page.getByRole("radio",{name:"Neutral",exact:true})).toHaveAttribute("aria-checked","true");
   await expect(page.getByText("Saving…",{exact:true})).toHaveCount(0);
   await page.reload();
