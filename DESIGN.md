@@ -16,3 +16,5 @@ Radix for accessible floating primitives; Lucide 1.5 stroke per fixed spec. Ligh
 | Library filter lanes, compact stages, cards, loading/empty/error and drawer content | src/cc/LibraryKit.tsx, LibrarySpecimens.tsx, foundation.css |
 
 | Live header, transcript, suggestion card, stage hint, people strip | src/cc/Live.tsx, live.css (brand/03 spec; motion via Framer Motion) |
+
+| Work card, board summary/columns, editable draft, person node/map/panel | src/cc/Board.tsx, People.tsx, work.css; reuse kit controls and fixed 03/brand tokens |

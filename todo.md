@@ -8,3 +8,10 @@
 - [x] Short milestone report with remaining scope and M5/M6 integration notes.
 
 Deferred: microphone transcription, differing-stage switch controls and broader polish/QA. See milestone report.
+
+
+## M5 / M6 Demo MVP
+- [x] Work board summary, columns, accessible menu moves, owner, drafts, edit/copy, Slack summary and print CSS.
+- [x] People map, decision makers, private banner, stance rings, autosave panel and mention jump.
+- [ ] Typecheck/build, targeted engine tests and deployed acceptance.
+- [ ] Preview deploy and 1440x900 screenshots; no Production/auth/access changes.

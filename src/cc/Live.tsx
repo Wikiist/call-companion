@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Check, ExternalLink, Mic, Pause, Pin, Play, Square, X } from "lucide-react";
-import { useNavigate, useParams } from "react-router";
+import { useNavigate, useParams, useSearchParams } from "react-router";
 import { toast } from "sonner";
 import { Avatar, Button, Chip, IconButton, ScoreDots, Segmented } from "./kit";
 import { demoCall, useCases, vocab } from "./seed";
@@ -21,6 +21,7 @@ function Highlight({ text, matches }: { text: string; matches: TranscriptMatch[]
   parts.push(text.slice(at)); return <>{parts}</>;
 }
 export function Live() {
+  const [search] = useSearchParams();
   const { clientId } = useParams(), { clients, live, suggestions, pin } = useWorkspace(), navigate = useNavigate();
   const client = clients.find(c => c.id === clientId);
   const session = live.sessions.filter(s => s.clientId === clientId).at(-1);
@@ -39,6 +40,12 @@ export function Live() {
     document.getElementById(`line-${id}`)?.scrollIntoView({ block: "center", behavior: reduce ? "instant" : "smooth" });
     setTimeout(() => setFlash(""), 900);
   };
+  useEffect(() => {
+    const id = search.get("line");
+    if (!id || !lines.length) return;
+    const timer = setTimeout(() => jump(id), 100);
+    return () => clearTimeout(timer);
+  }, [search, session?.id, lines.length]);
   const work = () => { if (session) { live.propose(session); navigate(`/clients/${clientId}/board`); } };
   const play = () => {
     if (!client) return;

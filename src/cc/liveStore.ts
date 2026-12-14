@@ -84,6 +84,21 @@ export function useLiveStore(clients: Client[], suggestions: LiveSuggestion[], s
   }, []);
   return {
     ...data, timing, engine,
+    editSuggestion: (id: string, patch: Partial<LiveSuggestion>) => {
+      const next = refs.current.suggestions.map(s => s.id === id ? { ...s, ...patch } : s);
+      refs.current.suggestions = next;
+      refs.current.setSuggestions(next);
+      const suggestion = next.find(s => s.id === id);
+      const session = current.current.sessions.filter(s => s.clientId === suggestion?.clientId).at(-1);
+      if (session) sync(session);
+    },
+    editPerson: (clientId: string, id: string, patch: Partial<Pick<PersonDraft, "stance" | "gains" | "concerns" | "nextMove">>) => {
+      const session = current.current.sessions.filter(s => s.clientId === clientId).at(-1);
+      if (!session) return;
+      const e = engine(session);
+      e.editPerson(id, patch);
+      sync(session);
+    },
     hydrate: (d: LiveData) => { engines.current.clear(); publish({ ...d, sessions: d.sessions.map(s => ({ ...s, state: s.state === "running" ? "paused" : s.state })) }); },
     clear: () => { engines.current.clear(); publish(emptyLive()); },
     start: (clientId: string) => {

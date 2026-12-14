@@ -1,8 +1,10 @@
 import { Navigate, Route } from "react-router";
+import { Board } from "@/cc/Board";
+import { People } from "@/cc/People";
 import { Live } from "@/cc/Live";
 import { Library } from "@/cc/Library";
 import { Clients, Intake } from "@/cc/Intake";
-import { Home, Placeholder } from "@/cc/Shell";
+import { Home } from "@/cc/Shell";
 import { Styleguide } from "@/cc/Styleguide";
 import { SettingsPage } from "@/pages";
 import { RecordsPage } from "@/pages/RecordsPage";
@@ -27,11 +29,11 @@ export function signedInAppRoutes() {
       />
       <Route
         path="/clients/:clientId/board"
-        element={<Placeholder screen="Work board" />}
+        element={<Board />}
       />
       <Route
         path="/clients/:clientId/people"
-        element={<Placeholder screen="People map" />}
+        element={<People />}
       />
       <Route path="/styleguide" element={<Styleguide />} />
       <Route path="/settings" element={<SettingsPage />} />
