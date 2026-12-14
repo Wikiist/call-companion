@@ -43,6 +43,7 @@ await runTest("M7 light — one Preview demo",async h=>{
   expect(chat.height).toBeGreaterThan(150);
   expect(await page.locator(".intake-track .cc-stage-label").evaluateAll(es=>es.every(e=>e.clientHeight<=18))).toBe(true);
   await fits();
+  await page.waitForTimeout(700);
   await page.screenshot({path:`${out}/intake-chat.png`});
   console.log("PASS 3: Intake stage/openers, single-line chips, active question visible; message panel",chat);
   await page.getByRole("link",{name:"Live call",exact:true}).click();
@@ -67,6 +68,7 @@ await runTest("M7 light — one Preview demo",async h=>{
   expect(await drafts.evaluate(el=>el.scrollTop)).toBeGreaterThan(0);
   await drafts.evaluate(el=>{el.scrollTop=0;});
   await fits();
+  await page.waitForTimeout(700);
   await page.screenshot({path:`${out}/work-board.png`});
   console.log("PASS 5: Work board two filled drafts; capped internally scrolling area.");
   await page.getByRole("link",{name:"People map",exact:true}).click();
@@ -79,9 +81,10 @@ await runTest("M7 light — one Preview demo",async h=>{
   expect(await page.locator(".team-map").evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
   await expect(page.locator('[data-team="finance"]')).toBeInViewport({ratio:1});
   await fits();
+  await page.waitForTimeout(700);
   await page.screenshot({path:`${out}/people-map.png`});
   console.log("PASS 6: Six people; decision makers; Finance fully visible; Piotr Sceptic with concern.");
-  await page.getByRole("link",{name:"Work board",exact:true}).click();
+  await page.getByRole("link",{name:/^Work board/}).click();
   await expect(cards).toHaveCount(2);
   expect(errors).toEqual([]);
   console.log("PASS 7: Return to work board; zero browser exceptions.");
@@ -89,7 +92,7 @@ await runTest("M7 light — one Preview demo",async h=>{
   await reset();
   await page.getByRole("link",{name:"Clients",exact:true}).click();
   await expect(page.locator("tbody tr")).toHaveCount(1);
-  await page.getByRole("link",{name:"Work board",exact:true}).click();
+  await page.getByRole("link",{name:/^Work board/}).click();
   await expect(page.locator(".work-card")).toHaveCount(0);
   console.log("PASS cleanup: Reset demo; one client and empty work board.");
  }
