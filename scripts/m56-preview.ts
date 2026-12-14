@@ -67,6 +67,7 @@ await runTest("M5 and M6 deployed happy path",async h=>{
   await expect(page.getByText("Saving…",{exact:true})).toHaveCount(0);
   await page.reload();
   await expect(page.getByRole("radio",{name:"Neutral",exact:true})).toHaveAttribute("aria-checked","true");
+  await page.locator(".person-node").filter({hasText:"Kasia"}).click();
   const mention=page.locator(".person-mentions button").first();
   await mention.click();
   await expect(page.locator(".transcript-line.flash")).toBeVisible();
