@@ -1,8 +1,11 @@
-import { ExternalLink, SearchX } from "lucide-react";
+import { Check, ExternalLink, SearchX } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import {
   Button,
   Chip,
   DraftBlock,
+  Menu,
+  MenuItem,
   Overlay,
   ProofBadge,
   Skeleton,
@@ -266,5 +269,59 @@ export function UseCaseDrawer({
         </>
       )}
     </Overlay>
+  );
+}
+
+export function TeamFilters({
+  value,
+  onChange,
+}: {
+  value: string[];
+  onChange: (value: string[]) => void;
+}) {
+  const root = useRef<HTMLDivElement>(null);
+  const [limit, setLimit] = useState(7);
+  useEffect(() => {
+    const element = root.current;
+    if (!element) return;
+    const observer = new ResizeObserver(() =>
+      setLimit(element.getBoundingClientRect().width < 1000 ? 7 : 10),
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+  const toggle = (id: string) =>
+    onChange(value.includes(id) ? value.filter(v => v !== id) : [...value, id]);
+  const visible = vocab.teams.slice(0, limit),
+    more = vocab.teams.slice(limit);
+  return (
+    <div
+      ref={root}
+      className="cc-team-filter-compact"
+      role="group"
+      aria-label="Filter by team"
+    >
+      {visible.map(t => (
+        <Chip
+          key={t.id}
+          selected={value.includes(t.id)}
+          onClick={() => toggle(t.id)}
+        >
+          {t.label}
+        </Chip>
+      ))}
+      {!!more.length && (
+        <Menu
+          label={`+${more.length} more${more.some(t => value.includes(t.id)) ? " · filtered" : ""}`}
+        >
+          {more.map(t => (
+            <MenuItem key={t.id} onSelect={() => toggle(t.id)}>
+              {t.label}
+              {value.includes(t.id) && <Check size={16} />}
+            </MenuItem>
+          ))}
+        </Menu>
+      )}
+    </div>
   );
 }

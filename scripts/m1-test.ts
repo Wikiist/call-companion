@@ -31,6 +31,18 @@ runTest("M1 Library", async helper => {
     await page.getByRole("button", { name: "All stages", exact: true }).click();
     await expect(page.locator(".cc-use-case")).toHaveCount(33);
     await noOverflow();
+    if (width === 1280) {
+      await page.getByRole("button", { name: "+3 more" }).click();
+      await page
+        .getByRole("menuitem", { name: "Engineering", exact: true })
+        .click();
+      await expect(page.locator(".cc-use-case")).toHaveCount(
+        useCases.filter(c => c.teams.includes("engineering")).length,
+      );
+      await page
+        .getByRole("button", { name: "Clear filters", exact: true })
+        .click();
+    }
     await shoot(`all-${width}`);
     expect(
       await page

@@ -2,10 +2,11 @@ import { Copy, Search } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { useNavigate, useParams } from "react-router";
 import { toast } from "sonner";
-import { Button, Chip, ComboBox } from "./kit";
+import { Button, ComboBox } from "./kit";
 import {
   CompactStages,
   LibraryEmpty,
+  TeamFilters,
   UseCaseCard,
   UseCaseDrawer,
 } from "./LibraryKit";
@@ -69,29 +70,8 @@ export function Library() {
   return (
     <div className="cc-library">
       <div className="cc-library-filters">
-        <div className="cc-filter-row">
+        <div className="cc-filter-row cc-search-row cc-primary-filters">
           <CompactStages value={stage} onChange={setStage} />
-        </div>
-        <div
-          className="cc-filter-row cc-team-filter"
-          role="group"
-          aria-label="Filter by team"
-        >
-          {vocab.teams.map(t => (
-            <Chip
-              key={t.id}
-              selected={teams.includes(t.id)}
-              onClick={() =>
-                setTeams(v =>
-                  v.includes(t.id) ? v.filter(id => id !== t.id) : [...v, t.id],
-                )
-              }
-            >
-              {t.label}
-            </Chip>
-          ))}
-        </div>
-        <div className="cc-filter-row cc-search-row">
           <ComboBox
             id="library-tools"
             options={vocab.tools.map(t => t.label)}
@@ -117,12 +97,15 @@ export function Library() {
               onChange={e => setQuery(e.target.value)}
             />
           </label>
-          <Button variant="ghost" onClick={clear}>
-            Clear filters
-          </Button>
           <span className="small muted cc-result-count" role="status">
             {results.length} of {useCases.length}
           </span>
+        </div>
+        <div className="cc-filter-row cc-team-lane">
+          <TeamFilters value={teams} onChange={setTeams} />
+          <Button variant="ghost" onClick={clear}>
+            Clear filters
+          </Button>
         </div>
       </div>
       {useCaseId && !selected && (

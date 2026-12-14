@@ -243,3 +243,17 @@ kbd {background:var(--c-bg-subtle);border:1px solid var(--c-line);padding:4px 8p
 .cc-case-top .cc-term-list {gap:4px;}
 .cc-case-top .cc-term-list .cc-chip {overflow-wrap:anywhere;height:auto;min-height:28px;}
 .cc-dialog.drawer>.cc-row:first-child {align-items:flex-start;}
+
+/* Two-lane desktop filter arrangement, per coordinator review. */
+.cc-library-filters .cc-filter-row {height:64px;min-height:64px;padding:12px 0;flex-wrap:nowrap;}
+.cc-primary-filters {gap:12px;}
+.cc-primary-filters .cc-compact-stages {gap:2px;flex-shrink:0;}
+.cc-primary-filters .cc-stage:not(.selected) {width:24px;padding:0 1px;}
+.cc-primary-filters .cc-compact-stages>.cc-chip {padding:0 8px;}
+.cc-primary-filters .cc-combo {min-width:116px;flex:1;}
+.cc-primary-filters .cc-combo-input {max-height:40px;}
+.cc-team-lane {justify-content:space-between;}
+.cc-team-filter-compact {display:flex;align-items:center;gap:8px;flex:1;min-width:0;}
+.cc-team-filter-compact>.cc-chip {flex-shrink:0;}
+.cc-team-filter-compact>.cc-button {white-space:nowrap;}
+.cc-team-lane>.cc-button {flex-shrink:0;}
