@@ -1,5 +1,6 @@
 import { v } from "convex/values";
 import demoClient from "../src/cc/assets/demo-client.json";
+import useCases from "../src/cc/assets/use-cases.json";
 import { authenticatedMutation, authenticatedQuery } from "./functions";
 import { clientFields } from "./schema";
 
@@ -22,7 +23,11 @@ export const load = authenticatedQuery({
       .query("clients")
       .withIndex("by_user", q => q.eq("userId", ctx.userId))
       .collect();
-    return { seeded: state?.seeded ?? false, clients };
+    const suggestions = await ctx.db
+      .query("suggestions")
+      .withIndex("by_user", q => q.eq("userId", ctx.userId))
+      .collect();
+    return { seeded: state?.seeded ?? false, clients, suggestions };
   },
 });
 export const seed = authenticatedMutation({
@@ -93,5 +98,48 @@ export const deleteClient = authenticatedMutation({
         )
           await ctx.db.delete(row._id);
     }
+  },
+});
+
+export const pinFromLibrary = authenticatedMutation({
+  args: { clientId: v.string(), useCaseId: v.string(), id: v.string() },
+  handler: async (ctx, { clientId, useCaseId, id }) => {
+    const client = await ctx.db
+      .query("clients")
+      .withIndex("by_user_id", q =>
+        q.eq("userId", ctx.userId).eq("id", clientId),
+      )
+      .unique();
+    if (!client) throw new Error("Client not found");
+    if (!useCases.some(c => c.id === useCaseId))
+      throw new Error("Use case not found");
+    const rows = await ctx.db
+      .query("suggestions")
+      .withIndex("by_user", q => q.eq("userId", ctx.userId))
+      .collect();
+    if (
+      rows.some(
+        s =>
+          s.clientId === clientId &&
+          s.useCaseId === useCaseId &&
+          ["pinned", "proposed", "agreed", "started"].includes(s.status),
+      )
+    )
+      return;
+    await ctx.db.insert("suggestions", {
+      userId: ctx.userId,
+      id,
+      clientId,
+      useCaseId,
+      sessionId: null,
+      score: 0,
+      status: "pinned",
+      pinnedAt: new Date().toISOString(),
+      firstSeenAt: null,
+      evidence: [],
+      ownerPersonId: null,
+      boardOrder: null,
+      draftEdits: {},
+    });
   },
 });

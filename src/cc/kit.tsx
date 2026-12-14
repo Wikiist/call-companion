@@ -338,19 +338,23 @@ export function Segmented({
     </div>
   );
 }
-export function DraftBlock() {
+export function DraftBlock({
+  label = "Prompt for Viktor",
+  text = "Prepare a weekly report for {{client.name}}.",
+}: {
+  label?: string;
+  text?: string;
+}) {
   const [copied, setCopied] = useState(false);
   return (
     <div className="cc-inset">
       <div className="cc-row between">
-        <span className="micro">Prompt for Viktor</span>
+        <span className="micro">{label}</span>
         <IconButton
           label="Copy draft"
           onClick={async () => {
             try {
-              await navigator.clipboard.writeText(
-                "Prepare a weekly report for {{client.name}}.",
-              );
+              await navigator.clipboard.writeText(text);
               setCopied(true);
               toast("Copied");
               setTimeout(() => setCopied(false), 1200);
@@ -363,13 +367,39 @@ export function DraftBlock() {
         </IconButton>
       </div>
       <p>
-        Prepare a weekly report for <code>{"{{client.name}}"}</code>.
+        {text
+          .split(/(\{\{.*?\}\})/g)
+          .map((part, i) =>
+            part.startsWith("{{") ? (
+              <code key={`${i}-${part}`}>{part}</code>
+            ) : (
+              part
+            ),
+          )}
       </p>
     </div>
   );
 }
-export function ComboBox({ options }: { options: string[] }) {
-  const [value, setValue] = useState<string[]>([]);
+export function ComboBox({
+  options,
+  value: controlled,
+  onChange,
+  id = "tools-combo",
+  label = "Tools",
+}: {
+  options: string[];
+  value?: string[];
+  onChange?: (value: string[]) => void;
+  id?: string;
+  label?: string;
+}) {
+  const [local, setLocal] = useState<string[]>([]);
+  const value = controlled ?? local;
+  const setValue = (update: (v: string[]) => string[]) => {
+    const next = update(value);
+    setLocal(next);
+    onChange?.(next);
+  };
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const [index, setIndex] = useState(0);
@@ -382,8 +412,8 @@ export function ComboBox({ options }: { options: string[] }) {
     );
   return (
     <div className="cc-combo">
-      <label className="small" htmlFor="tools-combo">
-        Tools
+      <label className="small" htmlFor={id}>
+        {label}
       </label>
       <div className="cc-combo-input">
         {value.map(v => (
@@ -392,12 +422,12 @@ export function ComboBox({ options }: { options: string[] }) {
           </Chip>
         ))}
         <input
-          id="tools-combo"
+          id={id}
           role="combobox"
           aria-expanded={open}
-          aria-controls="tool-options"
+          aria-controls={`${id}-options`}
           aria-activedescendant={
-            open && filtered[index] ? `tool-${index}` : undefined
+            open && filtered[index] ? `${id}-tool-${index}` : undefined
           }
           value={query}
           placeholder="Choose tools"
@@ -432,14 +462,14 @@ export function ComboBox({ options }: { options: string[] }) {
         <div
           className="cc-menu"
           role="listbox"
-          id="tool-options"
+          id={`${id}-options`}
           aria-multiselectable="true"
         >
           {filtered.length ? (
             filtered.map((option, i) => (
               <div
                 key={option}
-                id={`tool-${i}`}
+                id={`${id}-tool-${i}`}
                 role="option"
                 aria-selected={value.includes(option)}
                 className={`cc-menu-item ${index === i ? "highlighted" : ""}`}

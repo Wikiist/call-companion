@@ -12,7 +12,19 @@ import { toast } from "sonner";
 import { api } from "../../convex/_generated/api";
 import { type Client, createDemoClient } from "./seed";
 
+export type LibrarySuggestion = {
+  id: string;
+  clientId: string;
+  useCaseId: string;
+  status: string;
+  sessionId: string | null;
+  evidence: { lineId: string; quote: string; ref: string }[];
+};
 type State = {
+  activeId: string;
+  setActiveId: (id: string) => void;
+  suggestions: LibrarySuggestion[];
+  pin: (clientId: string, useCaseId: string) => void;
   clients: Client[];
   ready: boolean;
   saving: boolean;
@@ -22,7 +34,10 @@ type State = {
 };
 const Context = createContext<State | null>(null);
 export function WorkspaceProvider({ children }: { children: ReactNode }) {
+  const [activeId, setActiveId] = useState("northbeam");
   const remote = useQuery(api.workspace.load);
+  const pinRemote = useMutation(api.workspace.pinFromLibrary);
+  const [suggestions, setSuggestions] = useState<LibrarySuggestion[]>([]);
   const seed = useMutation(api.workspace.seed),
     saveClient = useMutation(api.workspace.saveClient),
     deleteClient = useMutation(api.workspace.deleteClient);
@@ -63,6 +78,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (remote && !started.current) {
       started.current = true;
+      setSuggestions(remote.suggestions);
       if (remote.seeded) {
         setClients(
           remote.clients.map(
@@ -77,7 +93,38 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     }
   }, [remote, enqueue, seed]);
   // UI is memory-first; the serial queue never replaces local edits with old query results.
+  const pin = (clientId: string, useCaseId: string) => {
+    if (
+      suggestions.some(
+        s =>
+          s.clientId === clientId &&
+          s.useCaseId === useCaseId &&
+          ["pinned", "proposed", "agreed", "started"].includes(s.status),
+      )
+    ) {
+      toast("Already pinned for this client");
+      return;
+    }
+    const id = crypto.randomUUID();
+    setSuggestions(s => [
+      ...s,
+      {
+        id,
+        clientId,
+        useCaseId,
+        status: "pinned",
+        sessionId: null,
+        evidence: [],
+      },
+    ]);
+    enqueue(() => pinRemote({ clientId, useCaseId, id }));
+    const name =
+      clients.find(c => c.id === clientId)?.name.replace(/ Furniture$/, "") ??
+      "Client";
+    toast(`Pinned to ${name}'s work board`);
+  };
   const reset = () => {
+    setSuggestions([]);
     setClients([createDemoClient()]);
     enqueue(() => seed({ reset: true }));
     toast("Demo restored");
@@ -95,7 +142,20 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     enqueue(() => saveClient({ client }));
   };
   return (
-    <Context.Provider value={{ clients, ready, saving, reset, remove, save }}>
+    <Context.Provider
+      value={{
+        activeId,
+        setActiveId,
+        clients,
+        suggestions,
+        pin,
+        ready,
+        saving,
+        reset,
+        remove,
+        save,
+      }}
+    >
       {children}
     </Context.Provider>
   );

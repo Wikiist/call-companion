@@ -196,3 +196,50 @@ kbd {background:var(--c-bg-subtle);border:1px solid var(--c-line);padding:4px 8p
 @keyframes drawer-in {from {opacity:0;translate:24px 0;}to {opacity:1;translate:0 0;}}
 @media(max-width:1099px) {.cc-notice {display:grid;place-items:center;position:fixed;inset:0;z-index:90;background:var(--c-bg);padding:32px;text-align:center;}.cc-notice p{max-width:380px;}.cc-shell{visibility:hidden;}}
 @media(prefers-reduced-motion:reduce) {*,*::before,*::after {animation:none!important;transition:opacity 150ms!important;scroll-behavior:auto!important;}}
+/* Library component layer: each filter lane preserves the 64px rhythm. */
+.cc-library-copy {margin-left:auto;}
+.cc-board-count {margin-left:auto;background:var(--c-accent-soft);color:var(--c-accent);border-radius:var(--r-pill);padding:0 6px;}
+.cc-library-filters {position:sticky;top:-32px;z-index:10;background:var(--c-bg);margin-top:-32px;margin-bottom:32px;}
+.cc-filter-row {min-height:64px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--c-line);padding:12px 0;}
+.cc-compact-stages {display:flex;align-items:center;gap:8px;flex-wrap:nowrap;}
+.cc-compact-stages .cc-stage:not(.selected) {padding:0 6px;}
+.cc-team-filter {flex-wrap:wrap;gap:8px;}
+.cc-search-row .cc-combo {flex:1;min-width:160px;}
+.cc-search-row .cc-combo>label {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+.cc-search-row .cc-combo-input {background:var(--c-bg-raised);max-height:88px;overflow:auto;}
+.cc-search {display:flex;align-items:center;gap:8px;width:240px;flex-shrink:0;position:relative;}
+.cc-search svg {position:absolute;left:12px;color:var(--c-ink-2);}
+.cc-search input {width:100%;padding-left:40px;}
+.cc-result-count {margin-left:auto;white-space:nowrap;}
+.cc-library-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
+.cc-use-case {display:flex;flex-direction:column;gap:12px;min-width:0;min-height:236px;padding:20px;border:1px solid var(--c-line);border-radius:var(--r-md);background:var(--c-bg-raised);color:var(--c-ink);text-align:left;cursor:pointer;transition:transform 150ms ease-out,border-color 150ms ease-out;}
+.cc-use-case:hover {border-color:var(--c-line-strong);transform:translateY(-1px);}
+.cc-use-case:active {transform:translateY(0) scale(.99);}
+.cc-case-top {display:flex;align-items:flex-start;gap:8px;justify-content:space-between;flex-wrap:wrap;}
+.cc-case-top .cc-proof {margin-left:auto;flex-shrink:0;}
+.cc-term-list {display:flex;gap:4px;flex-wrap:wrap;min-width:0;}
+.cc-term-list .cc-chip {padding:0 8px;max-width:100%;}
+.cc-use-case h3,.cc-case-summary {display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;}
+.cc-use-case h3 {-webkit-line-clamp:2;}
+.cc-case-summary {-webkit-line-clamp:3;}
+.cc-case-proof {display:flex;flex-direction:column;gap:4px;}
+.cc-case-bottom {margin-top:auto;display:flex;flex-direction:column;gap:12px;}
+.cc-library-empty {min-height:360px;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;text-align:center;}
+.cc-library-empty>svg {color:var(--c-ink-2);}
+.cc-library-grid>.cc-skeleton {min-height:300px;}
+.cc-case-content {display:flex;flex-direction:column;gap:32px;}
+.cc-case-content>.cc-proof {align-self:flex-start;}
+.cc-case-content section {display:flex;flex-direction:column;gap:12px;}
+.cc-case-content .cc-inset {white-space:pre-wrap;overflow-wrap:anywhere;}
+.cc-case-content blockquote {margin:0;}
+.cc-source {display:inline-flex;gap:6px;align-items:center;color:var(--c-accent);font-size:13px;line-height:18px;width:fit-content;}
+.cc-source:hover {text-decoration:underline;}
+.cc-case-footer {position:sticky;bottom:-24px;background:var(--c-bg-raised);border-top:1px solid var(--c-line);padding:20px 0 0;margin-top:8px;}
+.cc-case-footer .cc-button {width:100%;}
+.cc-library-specimens {display:flex;flex-direction:column;gap:24px;}
+@media(min-width:1600px) {.cc-case-top {flex-wrap:nowrap;}}
+
+.cc-case-top {display:grid;grid-template-columns:minmax(0,1fr) auto;min-height:56px;align-items:start;}
+.cc-case-top .cc-term-list {gap:4px;}
+.cc-case-top .cc-term-list .cc-chip {overflow-wrap:anywhere;height:auto;min-height:28px;}
+.cc-dialog.drawer>.cc-row:first-child {align-items:flex-start;}

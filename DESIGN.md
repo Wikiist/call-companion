@@ -13,3 +13,4 @@ Authority: skills/consultant-call-companion/references/brand.md and 03-design-sy
 | Auth controls | controlStyles.ts contract, foundation.css overrides |
 
 Radix for accessible floating primitives; Lucide 1.5 stroke per fixed spec. Light only; below 1100px show the laptop notice. Tests: scripts/m0-test.ts, scripts/seed.test.ts.
+| Library filter lanes, compact stages, cards, loading/empty/error and drawer content | src/cc/LibraryKit.tsx, LibrarySpecimens.tsx, foundation.css |

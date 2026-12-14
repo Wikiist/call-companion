@@ -23,6 +23,8 @@ import {
   Skeleton,
   StageChip,
 } from "./kit";
+import { CopyLibraryLink } from "./Library";
+import { LibraryLoading } from "./LibraryKit";
 import { seedProblems, stages } from "./seed";
 import { useWorkspace, WorkspaceProvider } from "./store";
 
@@ -58,13 +60,14 @@ export function Shell() {
   );
 }
 function ShellContent() {
-  const { clients, ready, saving, reset } = useWorkspace();
+  const { clients, suggestions, ready, saving, reset, activeId, setActiveId } =
+    useWorkspace();
   const { signOut } = useAuthActions();
   const location = useLocation(),
     navigate = useNavigate();
   const [confirm, setConfirm] = useState(false),
     [shortcuts, setShortcuts] = useState(false);
-  const [activeId, setActiveId] = useState("northbeam");
+
   const requestedId = location.pathname.match(/^\/clients\/([^/]+)\//)?.[1];
   const active =
     clients.find(c => c.id === (requestedId || activeId)) ?? clients[0];
@@ -162,6 +165,26 @@ function ShellContent() {
                     <NavLink to={paths[i]} end={i === 1} className="cc-nav">
                       <Icon size={18} />
                       {name}
+                      {i === 4 &&
+                        suggestions.filter(
+                          s =>
+                            s.clientId === active?.id &&
+                            ["proposed", "agreed", "started"].includes(
+                              s.status,
+                            ),
+                        ).length > 0 && (
+                          <span className="cc-board-count">
+                            {
+                              suggestions.filter(
+                                s =>
+                                  s.clientId === active?.id &&
+                                  ["proposed", "agreed", "started"].includes(
+                                    s.status,
+                                  ),
+                              ).length
+                            }
+                          </span>
+                        )}
                     </NavLink>
                   )}
                 </div>
@@ -169,11 +192,7 @@ function ShellContent() {
             })}
           </nav>
           <div className="cc-sidebar-bottom">
-            <p className="small muted">
-              Listen first.
-              <br />
-              Start from proof.
-            </p>
+            <p className="small muted">Listen first. Start from proof.</p>
             <p className="disclaimer">
               Concept, built with Viktor. Not an official Viktor product.
             </p>
@@ -228,6 +247,7 @@ function ShellContent() {
                 </Menu>
               </div>
             )}
+            {index === 0 && <CopyLibraryLink />}
             {saving && (
               <span role="status" className="small muted">
                 Saving…
@@ -246,6 +266,8 @@ function ShellContent() {
               )}
             {ready ? (
               <Outlet />
+            ) : index === 0 ? (
+              <LibraryLoading />
             ) : (
               <div
                 className="cc-stack"

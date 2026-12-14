@@ -27,6 +27,7 @@ import {
   StageChip,
   Tip,
 } from "./kit";
+import { LibrarySpecimens } from "./LibrarySpecimens";
 import { stages } from "./seed";
 
 function Section({
@@ -57,6 +58,7 @@ export function Styleguide() {
   const [stage, setStage] = useState(8);
   return (
     <div className="cc-guide">
+      <LibrarySpecimens />
       <div className="cc-guide-intro">
         <span className="micro muted">Foundation / component system</span>
         <h1>Built for the conversation.</h1>

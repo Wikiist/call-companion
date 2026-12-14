@@ -1,9 +1,8 @@
-# M0 Foundation
-- [ ] Token system, fonts, app identity
-- [ ] Scoped records, seed validation, first-load flag, reset and retry
-- [ ] Six shell routes, shortcuts, switcher, narrow-screen notice
-- [ ] Styleguide components and states
-- [ ] Build, auth contracts, seed tests, browser checks at both sizes
-- [ ] Review screenshots, Preview deploy once, report
-
-Spec authority: consultant-call-companion references 01, 02, brand, 03, 04, 06, 07 M0. These explicit custom tokens supersede template DESIGN.md. No changes to src/engine.
+# M1 Library
+- [x] Read fixed spec and M0 architecture
+- [x] Reusable Library components in styleguide
+- [x] Filters, cards, deep-linked drawer, exact proof, drafts, pin persistence
+- [ ] Browser acceptance at 1440/1280, keyboard/states/screenshots
+- [ ] Full suite/lint/type check; design review
+- [ ] One Preview deploy and deployed smoke test
+- [ ] Published report referencing completed link check

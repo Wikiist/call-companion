@@ -1,4 +1,5 @@
 import { Navigate, Route } from "react-router";
+import { Library } from "@/cc/Library";
 import { Home, Placeholder } from "@/cc/Shell";
 import { Styleguide } from "@/cc/Styleguide";
 import { SettingsPage } from "@/pages";
@@ -11,11 +12,8 @@ export function signedInAppRoutes() {
     <>
       <Route path="/records" element={<RecordsPage />} />
       <Route path="/dashboard" element={<Home />} />
-      <Route path="/library" element={<Placeholder screen="Library" />} />
-      <Route
-        path="/library/:useCaseId"
-        element={<Placeholder screen="Library" />}
-      />
+      <Route path="/library" element={<Library />} />
+      <Route path="/library/:useCaseId" element={<Library />} />
       <Route path="/clients" element={<Placeholder screen="Clients" />} />
       <Route
         path="/clients/:clientId/intake"
