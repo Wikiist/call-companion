@@ -27,14 +27,18 @@ await runTest("M7 light — one Preview demo",async h=>{
   await expect(page.locator(".opening-question")).toHaveCount(3);
   // Reach a question with many options without modifying the seed or engine.
   const skip=page.getByRole("button",{name:"Skip",exact:true});
-  for(let i=0;i<3;i++){
-   await expect(skip).toBeEnabled();
-   await skip.click();
-  }
-  await expect(skip).toBeEnabled();
-  const question=page.locator(".chat-messages>.chat-bubble").last();
-  const box=await question.boundingBox(), list=await page.locator(".chat-messages").boundingBox();
-  expect(box&&list&&box.y>=list.y-1&&box.y+box.height<=list.y+list.height+1).toBeTruthy();
+  await page.getByText("Which tools does the team live in every day?",{exact:true}).waitFor();
+  await skip.click();
+  await page.getByText("Which teams will be on the call, or should benefit first?",{exact:true}).waitFor();
+  await skip.click();
+  const question=page.getByText("What did they say is most painful right now? Pick up to five.",{exact:true});
+  await expect(question).toBeVisible();
+  await expect.poll(async()=>page.evaluate(()=>{
+   const list=document.querySelector(".chat-messages"), q=list?.querySelector(":scope > .chat-bubble");
+   if(!list||!q||!q.textContent?.startsWith("What did they say"))return false;
+   const a=q.getBoundingClientRect(), b=list.getBoundingClientRect();
+   return a.height>0&&a.y>=b.y-1&&a.bottom<=b.bottom+1;
+  })).toBe(true);
   const chat=await page.locator(".chat-messages").evaluate(el=>({height:el.clientHeight,scroll:el.scrollHeight}));
   expect(chat.height).toBeGreaterThan(150);
   expect(await page.locator(".intake-track .cc-stage-label").evaluateAll(es=>es.every(e=>e.clientHeight<=18))).toBe(true);

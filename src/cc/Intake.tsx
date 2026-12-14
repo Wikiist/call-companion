@@ -61,7 +61,7 @@ function IntakeClient({ client: c }: { client: Client }) {
   const q = questions.questions.find(q => !history.some(a => a.questionId === q.id) && visible(q, c));
   const suggestion = suggestedStage(c.headcount), stage = stages.find(s => s.id === c.stageId) ?? suggestion;
   useEffect(() => { setTyping(true); const t = setTimeout(() => setTyping(false), 600); return () => clearTimeout(t); }, [q?.id]);
-  useEffect(() => { const panel = list.current, active = activeQuestion.current; if (panel) panel.scrollTo({ top: active ? active.offsetTop - panel.offsetTop : panel.scrollHeight, behavior: "instant" }); }, [q?.id, typing, history.length]);
+  useEffect(() => { const panel = list.current, active = activeQuestion.current; if (panel) panel.scrollTo({ top: active ? active.offsetTop : panel.scrollHeight, behavior: "instant" }); }, [q?.id, typing, history.length]);
   useEffect(() => { if (!saving) { setSaved(true); const t = setTimeout(() => setSaved(false), 1500); return () => clearTimeout(t); } setSaved(false); }, [saving]);
   const update = (patch: Partial<Client>, field = "") => { save({ ...c, ...patch, updatedAt: new Date().toISOString() }); if (field) { setFlash(field); setTimeout(() => setFlash(""), 600); } };
   const respond = (value: string, skipped = false) => {
