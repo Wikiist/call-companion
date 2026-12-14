@@ -117,7 +117,13 @@ export function useLiveStore(clients: Client[], suggestions: LiveSuggestion[], s
       const e = engine(s), proposals = e.workProposals();
       refs.current.suggestions = refs.current.suggestions.map(x => {
         const i = proposals.findIndex(p => p.useCaseId === x.useCaseId);
-        return x.clientId === s.clientId && i >= 0 ? { ...x, status: "proposed", ownerPersonId: proposals[i].ownerPersonId, boardOrder: i, pinnedAt: x.pinnedAt ?? new Date().toISOString() } : x;
+        if (x.clientId !== s.clientId || i < 0) return x;
+        const peers = refs.current.suggestions.filter(y => y.clientId === s.clientId && y.useCaseId === x.useCaseId);
+        const chosen = peers.find(y => ["proposed", "agreed", "started"].includes(y.status))
+          ?? peers.find(y => y.sessionId === s.id) ?? peers[0];
+        if (x.id !== chosen.id) return { ...x, status: "new", pinnedAt: null };
+        if (["proposed", "agreed", "started"].includes(x.status)) return x;
+        return { ...x, status: "proposed", ownerPersonId: proposals[i].ownerPersonId, boardOrder: i, pinnedAt: x.pinnedAt ?? new Date().toISOString() };
       });
       for (const p of proposals) e.setSuggestion(p);
       sync({ ...s, state: s.state === "running" ? "paused" : s.state });

@@ -24,6 +24,8 @@ await runTest("M5 and M6 deployed happy path",async h=>{
   await expect(cards.nth(0).locator(".work-drafts")).toContainText("Hi Anna");
   await cards.nth(0).getByRole("button",{name:"Edit Prompt for Viktor",exact:true}).click();
   await cards.nth(0).getByRole("textbox",{name:"Edit Prompt for Viktor",exact:true}).fill("Prepare the Northbeam Furniture revenue board. Demo edit.");
+  await cards.nth(0).scrollIntoViewIfNeeded();
+  await page.locator(".cc-content").evaluate(el=>{el.scrollTop=320;});
   await page.screenshot({path:`${out}/work-card-draft.png`});
   await cards.nth(0).getByRole("button",{name:"Save draft",exact:true}).click();
   await cards.nth(0).getByRole("button",{name:"Move",exact:true}).click();
