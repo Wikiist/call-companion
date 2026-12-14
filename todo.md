@@ -15,3 +15,12 @@ Deferred: microphone transcription, differing-stage switch controls and broader 
 - [x] People map, decision makers, private banner, stance rings, autosave panel and mention jump.
 - [ ] Typecheck/build, targeted engine tests and deployed acceptance.
 - [ ] Preview deploy and 1440x900 screenshots; no Production/auth/access changes.
+
+
+## M7 light
+- [x] Read fixed spec; preserve tokens, profile and stage content.
+- [x] Intake space/question alignment and single-line stage labels.
+- [x] Wrap people team columns; cap expanded draft scroll area.
+- [ ] Targeted engine tests, typecheck/build.
+- [ ] One Preview deployment; one 1440x900 demo run; three screenshots.
+- [ ] Final Reset demo and short report; no Production/access changes.

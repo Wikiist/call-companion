@@ -1,0 +1,92 @@
+import { expect } from "@playwright/test";
+import { runTest } from "./auth";
+const out="/work/bots/deep-we-re-building-call-companion-a/milestones/m7";
+await runTest("M7 light — one Preview demo",async h=>{
+ const {page}=h, errors:string[]=[];
+ page.on("pageerror",e=>errors.push(e.message));
+ await page.setViewportSize({width:1440,height:900});
+ const reset=async()=>{
+  await page.getByRole("button",{name:"Reset demo",exact:true}).click();
+  await page.getByRole("button",{name:"Reset",exact:true}).click();
+  await expect(page.locator(".work-card")).toHaveCount(0);
+ };
+ const fits=async()=>expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await h.goto("/clients");
+ try {
+  await reset();
+  await page.getByRole("link",{name:"Clients",exact:true}).click();
+  await expect(page.locator("tbody tr")).toHaveCount(1);
+  await expect(page.locator("tbody")).toContainText("Northbeam Furniture");
+  console.log("PASS 1: Reset → Clients; one Northbeam seed client.");
+  await page.getByRole("link",{name:"Library",exact:true}).click();
+  await expect(page.locator(".cc-compact-stages .cc-stage.selected")).toContainText("8");
+  await expect(page.locator(".cc-use-case").first()).toBeVisible();
+  console.log("PASS 2: Library stage 8 and proof cards.");
+  await page.getByRole("link",{name:"Intake",exact:true}).click();
+  await expect(page.getByText("Stage 8 · Getting organised",{exact:true})).toBeVisible();
+  await expect(page.locator(".opening-question")).toHaveCount(3);
+  // Reach a question with many options without modifying the seed or engine.
+  const skip=page.getByRole("button",{name:"Skip",exact:true});
+  for(let i=0;i<3;i++){
+   await expect(skip).toBeEnabled();
+   await skip.click();
+  }
+  await expect(skip).toBeEnabled();
+  const question=page.locator(".chat-messages>.chat-bubble").last();
+  const box=await question.boundingBox(), list=await page.locator(".chat-messages").boundingBox();
+  expect(box&&list&&box.y>=list.y-1&&box.y+box.height<=list.y+list.height+1).toBeTruthy();
+  const chat=await page.locator(".chat-messages").evaluate(el=>({height:el.clientHeight,scroll:el.scrollHeight}));
+  expect(chat.height).toBeGreaterThan(150);
+  expect(await page.locator(".intake-track .cc-stage-label").evaluateAll(es=>es.every(e=>e.clientHeight<=18))).toBe(true);
+  await fits();
+  await page.screenshot({path:`${out}/intake-chat.png`});
+  console.log("PASS 3: Intake stage/openers, single-line chips, active question visible; message panel",chat);
+  await page.getByRole("link",{name:"Live call",exact:true}).click();
+  await page.getByRole("button",{name:"Replay demo call",exact:true}).click();
+  await expect(page.locator(".suggestion-card").first()).toContainText("Live revenue board",{timeout:12000});
+  await expect(page.locator(".stage-hint")).toBeVisible();
+  await page.locator(".suggestion-card").first().locator(".evidence-quote").click();
+  await expect(page.locator(".transcript-line.flash")).toBeVisible();
+  await expect(page.getByTestId("call-clock")).toHaveText("5:16",{timeout:95000});
+  console.log("PASS 4: Replay at default 4x; first card, stage hint, quote jump; ended 5:16.");
+  await page.getByRole("button",{name:"Let's get to work",exact:true}).click();
+  const cards=page.locator(".work-card");
+  await expect(cards).toHaveCount(2);
+  await expect(cards.nth(0)).toContainText("Live revenue board");
+  await expect(cards.nth(1)).toContainText("Meeting actions");
+  await cards.nth(0).getByRole("button",{name:"Show drafts"}).click();
+  await expect(cards.nth(0).locator(".work-drafts")).toContainText("Northbeam Furniture");
+  await expect(cards.nth(0).locator(".work-drafts")).toContainText("Hi Anna");
+  const drafts=cards.nth(0).locator(".work-drafts");
+  expect(await drafts.evaluate(el=>el.clientHeight<=320&&el.scrollHeight>el.clientHeight)).toBe(true);
+  await drafts.evaluate(el=>{el.scrollTop=el.scrollHeight;});
+  expect(await drafts.evaluate(el=>el.scrollTop)).toBeGreaterThan(0);
+  await drafts.evaluate(el=>{el.scrollTop=0;});
+  await fits();
+  await page.screenshot({path:`${out}/work-board.png`});
+  console.log("PASS 5: Work board two filled drafts; capped internally scrolling area.");
+  await page.getByRole("link",{name:"People map",exact:true}).click();
+  await expect(page.locator(".person-node")).toHaveCount(6);
+  await expect(page.locator(".decision-makers")).toContainText("Anna");
+  await expect(page.locator(".decision-makers")).toContainText("Tomasz");
+  await page.locator(".person-node").filter({hasText:"Piotr"}).click();
+  await expect(page.getByRole("radio",{name:"Sceptic",exact:true})).toHaveAttribute("aria-checked","true");
+  await expect(page.getByRole("textbox",{name:"Concerns",exact:true})).toHaveValue(/tried a chatbot/);
+  expect(await page.locator(".team-map").evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+  await expect(page.locator('[data-team="finance"]')).toBeInViewport({ratio:1});
+  await fits();
+  await page.screenshot({path:`${out}/people-map.png`});
+  console.log("PASS 6: Six people; decision makers; Finance fully visible; Piotr Sceptic with concern.");
+  await page.getByRole("link",{name:"Work board",exact:true}).click();
+  await expect(cards).toHaveCount(2);
+  expect(errors).toEqual([]);
+  console.log("PASS 7: Return to work board; zero browser exceptions.");
+ } finally {
+  await reset();
+  await page.getByRole("link",{name:"Clients",exact:true}).click();
+  await expect(page.locator("tbody tr")).toHaveCount(1);
+  await page.getByRole("link",{name:"Work board",exact:true}).click();
+  await expect(page.locator(".work-card")).toHaveCount(0);
+  console.log("PASS cleanup: Reset demo; one client and empty work board.");
+ }
+});

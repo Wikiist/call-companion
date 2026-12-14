@@ -257,3 +257,5 @@ kbd {background:var(--c-bg-subtle);border:1px solid var(--c-line);padding:4px 8p
 .cc-team-filter-compact>.cc-chip {flex-shrink:0;}
 .cc-team-filter-compact>.cc-button {white-space:nowrap;}
 .cc-team-lane>.cc-button {flex-shrink:0;}
+
+.cc-stage>.cc-stage-label{width:auto;height:auto;display:inline;font-size:inherit;font-weight:inherit}

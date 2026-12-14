@@ -130,7 +130,7 @@ export function StageChip({
         aria-pressed={state === "selected" || state === "confirmed"}
       >
         <span>{id}</span>
-        {(!compact || state === "selected" || state === "confirmed") && name}
+        {(!compact || state === "selected" || state === "confirmed") && <span className="cc-stage-label">{name}</span>}
         {state === "confirmed" && <Check size={12} />}
       </button>
     </Tip>
