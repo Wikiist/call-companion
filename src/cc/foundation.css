@@ -304,3 +304,8 @@ kbd {background:var(--c-bg-subtle);border:1px solid var(--c-line);padding:4px 8p
 .client-view-switch{display:inline-grid;place-items:center;width:28px;height:28px;margin-left:auto;border:0;border-radius:var(--r-sm);background:transparent;color:var(--c-ink-3);cursor:pointer}.client-view-switch:hover{background:var(--c-bg-subtle);color:var(--c-ink-2)}.client-view-switch:focus-visible{outline:2px solid var(--c-accent);outline-offset:1px}
 .cc-live-pill{display:inline-flex;align-items:center;gap:8px;margin-left:16px;padding:4px 12px;border-radius:999px;background:var(--c-accent-soft);color:var(--c-accent);font-size:13px;font-weight:600;text-decoration:none;font-variant-numeric:tabular-nums}.cc-live-pill:hover{background:var(--c-accent-100)}.cc-live-pill .live-dot{width:8px;height:8px;border-radius:50%;background:var(--c-accent);animation:live-pulse 1.6s ease-in-out infinite}@keyframes live-pulse{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.cc-live-pill .live-dot{animation:none}}
 .cc-brand{display:flex;align-items:center;gap:10px}.cc-brand img{flex-shrink:0;border-radius:9px}
+/* The sidebar fits short laptop screens: tighter spacing, and it scrolls instead of cutting the bottom row off. */
+.cc-sidebar{padding:24px 20px 16px;overflow-y:auto}
+.cc-brand{padding-bottom:20px}
+.cc-sidebar-bottom{padding-top:12px;gap:6px}
+.cc-account{flex-wrap:wrap;align-items:center;row-gap:4px}
