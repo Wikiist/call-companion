@@ -33,3 +33,6 @@ test-results/
 playwright-report/
 # Raw voice recordings for scripts/demo-voices.ts
 recordings/
+
+# No-login demo build output (the single file goes to public/gift/app.html)
+demo/dist/

@@ -25,7 +25,9 @@ is only for the consultant before the screen is shared: other clients, the libra
 People map, stage guesses and stances. A running call, with captions or voices, keeps going while
 you move between screens.
 
-`/gift/` is a small standalone page with two presents: a short video and a link to the app.
+`/gift/` is a small standalone page with two presents: a short video and a no-login demo of the app
+(`public/gift/app.html`, built by `bun run build:demo` from `demo/`: the real app with
+`convex/workspace.ts` running in the browser on the made-up data), plus a link to the full app.
 
 ## How suggestions are picked
 

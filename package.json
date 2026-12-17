@@ -31,7 +31,8 @@
     "screenshot": "bun scripts/ensure-deps.ts && bun run --bun /work/.viktor-spaces-internal/call-companion-d9222445d8fe-522f69dc30275f48/screenshot.ts",
     "design:review": "bun scripts/ensure-deps.ts && bun run --bun scripts/design-review.ts",
     "env:get": "bunx convex env get",
-    "env:list": "bunx convex env list"
+    "env:list": "bunx convex env list",
+    "build:demo": "bun scripts/build-demo.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.3.0",
