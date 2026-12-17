@@ -1,0 +1,15 @@
+{
+  "id": "northbeam",
+  "isDemo": true,
+  "name": "Northbeam Furniture",
+  "headcount": 60,
+  "industry": "Furniture, e-commerce and wholesale",
+  "website": "",
+  "country": "Poland",
+  "tools": ["slack", "google-workspace", "hubspot", "shopify", "xero"],
+  "teams": ["leadership", "sales", "operations", "finance", "customer-service", "warehouse"],
+  "pains": ["manual-reporting", "late-orders", "late-payments", "lost-follow-ups", "slow-onboarding"],
+  "notes": "Made-up demo client. Online shop plus wholesale to furniture stores, warehouse in Łódź. Intro call booked with the COO, Head of Sales, Operations lead and Finance controller.",
+  "stageId": 8,
+  "stageConfirmed": true
+}

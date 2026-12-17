@@ -8,7 +8,7 @@ import {
   UseCaseCard,
   UseCaseDrawer,
 } from "./LibraryKit";
-import { useCases, vocab } from "./seed";
+import { menuTools, useCases, vocab } from "./seed";
 export function LibrarySpecimens() {
   const [stage, setStage] = useState<number | null>(8),
     [open, setOpen] = useState(false);
@@ -27,7 +27,7 @@ export function LibrarySpecimens() {
         <ComboBox
           id="specimen-library-tools"
           label="Library tools"
-          options={vocab.tools.map(t => t.label)}
+          options={menuTools.map(t => t.label)}
         />
         <input
           className="cc-input"

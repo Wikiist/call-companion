@@ -15,3 +15,48 @@
 .chat-messages{position:relative;overscroll-behavior:contain}
 .chat-messages>.chat-bubble,.chat-messages>.intake-chips,.chat-pair{flex-shrink:0}
 .intake-chat .chat-composer{padding-top:12px}
+
+/* Finish pass: stage names wrap to two lines instead of cutting off ("Getting or…"),
+   and the chat keeps its 560 px minimum (02-screens.md); the page scrolls when the window is short. */
+.intake-track .cc-stage{white-space:normal;min-height:62px;justify-content:center}
+.intake-track .cc-stage>.cc-stage-label{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip;line-height:15px;overflow-wrap:normal}
+.intake-page{height:auto;min-height:100%;grid-template-rows:auto minmax(560px,1fr)}
+.intake-columns{min-height:560px}
+.intake-columns>.cc-card{max-height:max(560px,calc(100dvh - 160px))}
+
+/* Finish pass: questions first, the rest folded; chip groups show what is chosen. */
+.intake-stage-band .stage-details{display:flex;flex-direction:column;gap:12px}
+.stage-details .stage-columns{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px}
+.stage-details .stage-columns .micro{margin:0 0 6px}
+.cc-more{margin-top:8px}
+.cc-more>summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--c-accent);list-style:none;display:inline-flex;align-items:center;gap:6px}
+.cc-more>summary::-webkit-details-marker{display:none}
+.cc-more>summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.cc-more[open]>summary::after{transform:rotate(225deg) translate(-2px,0)}
+.cc-more[open]>summary{margin-bottom:8px}
+.cc-more>p+.micro{margin-top:12px}
+.chip-group{display:flex;flex-direction:column;gap:8px}
+.chip-group h3{margin:0}
+.chip-group .cc-button.ghost{height:28px;min-height:28px;padding:0 8px;color:var(--c-accent)}
+.profile-panel{gap:20px}
+/* Finish pass: table headers in sentence case, like every other label. */
+.cc-table th,.clients-table th{text-transform:none;letter-spacing:0;font-weight:600}
+.intake-phases{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin-bottom:6px}
+.intake-phases span{font-size:12px;font-weight:600;color:var(--c-ink-2);border-bottom:1px solid var(--c-line);padding-bottom:4px}
+.intake-track .cc-stage{min-height:52px}
+.intake-track .cc-stage>.cc-stage-label{font-size:11.5px;line-height:14px}
+.from-call{display:inline-flex;align-items:center;gap:6px;color:var(--c-accent)}
+.from-call-icon{color:var(--c-accent);margin-left:4px;vertical-align:-1px}
+.stage-columns p:not(.micro)+.micro{margin-top:12px}
+.intake-track>div{border-radius:var(--r-sm)}
+.intake-track .cc-stage{border-top:4px solid var(--stage-bg)}
+.intake-track .cc-stage.selected,.intake-track .cc-stage.confirmed{background:var(--stage-bg);color:var(--stage-ink);border-color:var(--stage-bg)}
+.stage-link{color:var(--c-accent);text-decoration:none;font-weight:600}
+.stage-link:hover{text-decoration:underline}
+.tool-search{flex-basis:100%;height:36px;border:1px solid var(--c-line-strong);border-radius:var(--r-sm);padding:6px 10px;font:inherit;font-size:14px;background:var(--c-bg-raised)}
+.intake-page.sharing .intake-chat{display:none}.intake-page.sharing .intake-columns{grid-template-columns:minmax(0,1fr)}
+.intake-track>div{display:flex}
+.intake-track .cc-stage{height:58px;min-height:58px;justify-content:center}
+.intake-track .cc-stage>.cc-stage-label{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal}
+.stage-caption{margin:10px 0 0}
+.pain-patterns ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}.pain-patterns li{display:grid;gap:2px;padding:8px 0;border-top:1px solid var(--c-line)}

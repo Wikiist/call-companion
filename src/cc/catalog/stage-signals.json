@@ -1,0 +1,155 @@
+{
+  "note": "Consultant heuristics, not Viktor data. Two different phrases for the same stage, heard before any headcount, suggest that stage. A headcount still wins.",
+  "signals": [
+    {
+      "stageId": 1,
+      "phrases": [
+        "no customers yet",
+        "no paying customers",
+        "haven't launched",
+        "not launched yet",
+        "still building",
+        "pre-launch",
+        "prototype",
+        "just an idea",
+        "validating the idea",
+        "waitlist"
+      ]
+    },
+    {
+      "stageId": 2,
+      "phrases": [
+        "first customers",
+        "first paying customers",
+        "first paying customer",
+        "first few customers",
+        "first sale",
+        "first sales",
+        "just launched",
+        "early customers",
+        "a handful of customers",
+        "selling it myself"
+      ]
+    },
+    {
+      "stageId": 3,
+      "phrases": [
+        "freelancers",
+        "contractors",
+        "a virtual assistant",
+        "just me and",
+        "it's just me",
+        "word of mouth",
+        "referrals",
+        "feast or famine",
+        "leads come and go",
+        "lumpy months",
+        "i do the sales myself"
+      ]
+    },
+    {
+      "stageId": 4,
+      "phrases": [
+        "first hire",
+        "first employee",
+        "first employees",
+        "hired our first",
+        "small team",
+        "i do everything",
+        "doing everything myself",
+        "nothing is written down",
+        "it's all in my head",
+        "wearing every hat"
+      ]
+    },
+    {
+      "stageId": 5,
+      "phrases": [
+        "too many offers",
+        "too many products",
+        "serve everyone",
+        "anyone who pays",
+        "pick a niche",
+        "one ideal customer",
+        "say no to",
+        "too many projects at once",
+        "lose focus"
+      ]
+    },
+    {
+      "stageId": 6,
+      "phrases": [
+        "upsell",
+        "upsells",
+        "cross-sell",
+        "repeat customers",
+        "average order value",
+        "revenue per customer",
+        "lifetime value",
+        "raise prices",
+        "price increase",
+        "retention"
+      ]
+    },
+    {
+      "stageId": 7,
+      "phrases": [
+        "margins",
+        "costs keep growing",
+        "spending more",
+        "profitability",
+        "unit economics",
+        "cost per",
+        "efficiency",
+        "cut costs",
+        "overheads",
+        "not growing as fast"
+      ]
+    },
+    {
+      "stageId": 8,
+      "phrases": [
+        "between teams",
+        "messy systems",
+        "department heads",
+        "team leads",
+        "middle managers",
+        "managers",
+        "processes",
+        "nobody owns",
+        "leadership meeting",
+        "too many tools"
+      ]
+    },
+    {
+      "stageId": 9,
+      "phrases": [
+        "specialist teams",
+        "handoffs",
+        "hand-offs",
+        "several departments",
+        "regional teams",
+        "hr team",
+        "finance team",
+        "legal team",
+        "head of",
+        "reorg"
+      ]
+    },
+    {
+      "stageId": 10,
+      "phrases": [
+        "acquisition",
+        "acquire",
+        "new market",
+        "new country",
+        "new product line",
+        "expand into",
+        "raising a round",
+        "series b",
+        "private equity",
+        "next big bet"
+      ]
+    }
+  ]
+}

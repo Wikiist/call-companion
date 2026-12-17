@@ -1,0 +1,135 @@
+{
+  "rules": "Ask questions in this order. Skip a question when its showIf is false. showIf forms: null (always), \"empty:<field>\" (field is null, empty string or empty list), \"stageIn:<a>-<b>\" (client stageId between a and b inclusive), \"hasPain:<painId>\" (client pains contain it). parse: number = first integer in the answer; tools/teams/pains = every vocab term whose label or phrase appears in the answer (case-insensitive), added to the list; text = whole answer. Quick-reply options for tools, teams and pains questions come from vocab labels when options is empty. Headcount quick replies: a range sets headcount to its first number, which lands in the matching stage. \"Just the founder\" leaves headcount empty and adds \"Founder only\" to notes; the consultant then picks stage 1, 2 or 3. Questions that fill notes append the answer on a new line, prefixed with the question id, never overwrite. Northbeam starts with no intake answers. Questions whose field already has a value are still asked, with the current values shown as selected chips; the consultant can confirm, change or skip.",
+  "questions": [
+    {
+      "id": "q-headcount",
+      "text": "How many people work there today?",
+      "options": [
+        "Just the founder",
+        "1 to 4",
+        "5 to 9",
+        "10 to 19",
+        "20 to 49",
+        "50 to 99",
+        "100 to 249",
+        "250+"
+      ],
+      "fills": {
+        "field": "headcount",
+        "parse": "number"
+      },
+      "showIf": "empty:headcount"
+    },
+    {
+      "id": "q-industry",
+      "text": "What do they sell, and to whom?",
+      "options": [],
+      "fills": {
+        "field": "industry",
+        "parse": "text"
+      },
+      "showIf": "empty:industry"
+    },
+    {
+      "id": "q-tools",
+      "text": "Which tools does the team live in every day?",
+      "options": [],
+      "fills": {
+        "field": "tools",
+        "parse": "tools"
+      },
+      "showIf": null
+    },
+    {
+      "id": "q-teams",
+      "text": "Which teams will be on the call, or should benefit first?",
+      "options": [],
+      "fills": {
+        "field": "teams",
+        "parse": "teams"
+      },
+      "showIf": null
+    },
+    {
+      "id": "q-pains",
+      "text": "What did they say is most painful right now? Pick up to five.",
+      "options": [],
+      "fills": {
+        "field": "pains",
+        "parse": "pains"
+      },
+      "showIf": null
+    },
+    {
+      "id": "q-founder-time",
+      "text": "Which tasks take the founder's time that someone else could own?",
+      "options": [
+        "Sales follow-ups",
+        "Invoicing",
+        "Reporting",
+        "Hiring",
+        "Customer emails"
+      ],
+      "fills": {
+        "field": "notes",
+        "parse": "text"
+      },
+      "showIf": "stageIn:1-4"
+    },
+    {
+      "id": "q-reporting",
+      "text": "Who builds the weekly numbers, and how long does it take?",
+      "options": [
+        "Someone, by hand",
+        "A dashboard does it",
+        "Nobody tracks it"
+      ],
+      "fills": {
+        "field": "notes",
+        "parse": "text"
+      },
+      "showIf": "hasPain:manual-reporting"
+    },
+    {
+      "id": "q-handoffs",
+      "text": "What falls between teams most often?",
+      "options": [
+        "Meeting actions",
+        "Orders",
+        "Customer questions",
+        "Invoices"
+      ],
+      "fills": {
+        "field": "notes",
+        "parse": "text"
+      },
+      "showIf": "stageIn:7-10"
+    },
+    {
+      "id": "q-approvals",
+      "text": "Who must approve anything Viktor sends outside the company?",
+      "options": [
+        "Each team lead",
+        "Finance only",
+        "The founder",
+        "Not decided"
+      ],
+      "fills": {
+        "field": "notes",
+        "parse": "text"
+      },
+      "showIf": null
+    },
+    {
+      "id": "q-win",
+      "text": "What would make the first month a clear win for them?",
+      "options": [],
+      "fills": {
+        "field": "notes",
+        "parse": "text"
+      },
+      "showIf": null
+    }
+  ],
+  "closing": "That's enough to start. Open the live call when you're ready."
+}

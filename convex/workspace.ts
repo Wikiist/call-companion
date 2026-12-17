@@ -1,8 +1,11 @@
 import { v } from "convex/values";
 import demoClient from "../src/cc/assets/demo-client.json";
-import useCases from "../src/cc/assets/use-cases.json";
+import seedUseCases from "../src/cc/assets/use-cases.json";
+import moreUseCases from "../src/cc/catalog/use-cases-more.json";
 import { authenticatedMutation, authenticatedQuery } from "./functions";
 import { clientFields, callSessionsFields, transcriptLinesFields, suggestionsFields, peopleFields } from "./schema";
+
+const useCases = [...seedUseCases, ...moreUseCases];
 const { userId: _sessionUser, ...sessionFields } = callSessionsFields;
 const { userId: _lineUser, ...lineFields } = transcriptLinesFields;
 const { userId: _suggestionUser, ...suggestionFields } = suggestionsFields;

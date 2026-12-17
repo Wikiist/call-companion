@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two presents for Filip</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FAF5F1;--raised:#fff;--ink:#1A182B;--ink2:#716F7E;--accent:#6E47FF;--soft:#F1EDFF;--a200:#BCAAFF;--peach:#FFBB98;--deep:#150079;--line:rgba(26,24,43,.08)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,ui-sans-serif,system-ui,sans-serif;overflow-x:clip}
+body:before{content:"";position:fixed;left:-10%;right:-10%;bottom:-38vh;height:70vh;border-radius:50%;background:radial-gradient(closest-side,rgba(255,187,152,.45),rgba(158,132,255,.28) 55%,transparent);pointer-events:none;z-index:0}
+main{position:relative;z-index:1;min-height:100dvh;max-width:1180px;margin:0 auto;padding:40px 24px 28px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.from{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--accent);background:var(--soft);border:1px solid var(--a200);border-radius:999px;padding:6px 14px}
+h1{font:700 clamp(34px,5.2vw,54px)/1.05 "Inter Tight",ui-sans-serif,system-ui,sans-serif;letter-spacing:-.02em;margin:20px 0 12px;max-width:16ch;text-wrap:balance}
+.lede{color:var(--ink2);font-size:17px;max-width:52ch;margin:0}
+.gifts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,6vw,88px);width:100%;max-width:880px;margin:40px 0 24px;flex:1;align-items:center}
+.gift{appearance:none;border:0;background:none;padding:12px;cursor:pointer;font:inherit;color:inherit;display:grid;justify-items:center;gap:14px;border-radius:24px;transition:background .2s}
+.gift:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.gift:hover{background:rgba(110,71,255,.05)}
+.gift svg{width:min(100%,300px);height:auto;overflow:visible;filter:drop-shadow(0 18px 24px rgba(21,0,121,.18));transition:transform .25s ease}
+.gift:hover svg{animation:wiggle .7s ease-in-out}
+.gift .lid{transition:transform .55s cubic-bezier(.2,.9,.3,1.3);transform-origin:50% 100%;transform-box:fill-box}
+.gift.open .lid{transform:translate(18px,-70px) rotate(14deg)}
+.gift .glow{opacity:0;transition:opacity .4s .15s}
+.gift.open .glow{opacity:1}
+.tag{display:grid;gap:2px}
+.tag strong{font:700 22px/1.2 "Inter Tight",ui-sans-serif,system-ui,sans-serif}
+.tag span{color:var(--ink2);font-size:15px}
+.hint{font-size:13px;color:var(--ink2);margin:0 0 8px}
+footer{font-size:13px;color:var(--ink2);margin-top:8px}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg) translateY(-4px)}50%{transform:rotate(2.5deg) translateY(-6px)}75%{transform:rotate(-1.5deg) translateY(-3px)}}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.snow i{position:absolute;top:-12px;width:6px;height:6px;border-radius:50%;background:#D2C6FF;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--dx),105vh,0)}}
+.overlay{position:fixed;inset:0;z-index:10;background:rgba(13,6,30,.72);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:24px}
+.overlay.on{display:flex;animation:fade .25s ease-out}
+@keyframes fade{from{opacity:0}}
+.sheet{background:var(--raised);border-radius:18px;overflow:hidden;width:min(100%,1100px);box-shadow:0 30px 80px rgba(13,6,30,.45);display:flex;flex-direction:column}
+.sheet.app{width:100%;height:100%;max-width:none}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--line);text-align:left}
+.bar b{font:700 16px "Inter Tight",ui-sans-serif,system-ui,sans-serif}
+.bar small{color:var(--ink2);font-size:13px;margin-left:8px}
+.bar div{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;text-decoration:none;height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(26,24,43,.16);background:var(--raised);color:var(--ink);font:600 15px Figtree,ui-sans-serif,system-ui,sans-serif;cursor:pointer}
+.btn:hover{background:var(--soft)}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.dark:hover{background:#2A2740}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+video{display:block;width:100%;height:auto;max-height:calc(100dvh - 140px);background:#000}
+iframe{flex:1;width:100%;border:0;background:var(--bg)}
+@media(max-width:640px){main{padding-top:28px}.gifts{grid-template-columns:1fr;gap:16px;margin-top:24px}.gift svg{width:min(70%,240px)}.overlay{padding:8px}.bar small{display:none}}
+@media(prefers-reduced-motion:reduce){.snow{display:none}.gift:hover svg{animation:none}.gift .lid{transition:none}}
+</style>
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<main>
+  <span class="from">From Wiktor, for Filip</span>
+  <h1>Two presents for today's interview</h1>
+  <p class="lede">Open them in any order. One is a 42-second film. The other is Call Companion, the app I built for consultants on Viktor discovery calls.</p>
+
+  <section class="gifts" aria-label="Presents">
+    <button class="gift" id="g-video" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <radialGradient id="hero" cx="52%" cy="-4%" r="120%"><stop offset="0" stop-color="#FFBB98"/><stop offset=".07" stop-color="#FFBB98"/><stop offset=".5" stop-color="#9E84FF"/><stop offset=".8" stop-color="#6E47FF"/><stop offset="1" stop-color="#150079"/></radialGradient>
+          <radialGradient id="light" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFF8F5"/><stop offset="1" stop-color="#FFF8F5" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse class="glow" cx="150" cy="128" rx="120" ry="60" fill="url(#light)"/>
+        <rect x="46" y="128" width="208" height="150" rx="14" fill="url(#hero)"/>
+        <rect x="136" y="128" width="28" height="150" fill="#FAF5F1"/>
+        <rect x="46" y="186" width="208" height="22" fill="#FAF5F1" opacity=".9"/>
+        <g class="lid">
+          <rect x="34" y="96" width="232" height="40" rx="12" fill="url(#hero)"/>
+          <rect x="134" y="96" width="32" height="40" fill="#FAF5F1"/>
+          <path d="M150 96c-22-34-64-40-66-16-2 20 40 20 66 16Z" fill="#FFBB98"/>
+          <path d="M150 96c22-34 64-40 66-16 2 20-40 20-66 16Z" fill="#FFBB98"/>
+          <circle cx="150" cy="94" r="11" fill="#FAF5F1"/>
+        </g>
+      </svg>
+      <span class="tag"><strong>Surprise video</strong><span>42 seconds, sound on</span></span>
+    </button>
+
+    <button class="gift" id="g-app" type="button">
+      <svg viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <radialGradient id="cta" cx="50%" cy="0%" r="110%"><stop offset="0" stop-color="#6E47FF"/><stop offset="1" stop-color="#1A182B"/></radialGradient>
+          <radialGradient id="light2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F1EDFF"/><stop offset="1" stop-color="#F1EDFF" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse class="glow" cx="150" cy="128" rx="120" ry="60" fill="url(#light2)"/>
+        <rect x="46" y="128" width="208" height="150" rx="14" fill="url(#cta)"/>
+        <rect x="136" y="128" width="28" height="150" fill="#FFBB98"/>
+        <rect x="46" y="186" width="208" height="22" fill="#FFBB98" opacity=".95"/>
+        <g class="lid">
+          <rect x="34" y="96" width="232" height="40" rx="12" fill="url(#cta)"/>
+          <rect x="134" y="96" width="32" height="40" fill="#FFBB98"/>
+          <path d="M150 96c-22-34-64-40-66-16-2 20 40 20 66 16Z" fill="#BCAAFF"/>
+          <path d="M150 96c22-34 64-40 66-16 2 20-40 20-66 16Z" fill="#BCAAFF"/>
+          <circle cx="150" cy="94" r="11" fill="#FFBB98"/>
+        </g>
+        <rect x="104" y="226" width="92" height="30" rx="15" fill="#FAF5F1" opacity=".92"/>
+        <circle cx="122" cy="241" r="5" fill="#6E47FF"/>
+        <rect x="134" y="237" width="48" height="8" rx="4" fill="#6E47FF" opacity=".55"/>
+      </svg>
+      <span class="tag"><strong>The app: Call Companion</strong><span>Opens in a new tab · sign in or create an account · best on a laptop in Chrome</span></span>
+    </button>
+  </section>
+
+  <p class="hint">Click a present to open it.</p>
+  <footer>A job application by Wiktor. Concept, built with Viktor. Not an official Viktor product.</footer>
+</main>
+
+<div class="overlay" id="ov-video" role="dialog" aria-modal="true" aria-label="Surprise video">
+  <div class="sheet">
+    <div class="bar"><span><b>Surprise video</b><small>42 s</small></span><div><button class="btn dark" type="button" data-close>Close</button></div></div>
+    <video id="vid" controls playsinline preload="metadata" poster="./poster.jpg" src="./video.mp4"></video>
+  </div>
+</div>
+
+
+
+<script>
+{
+  const snow = document.querySelector(".snow");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    for (let i = 0; i < 36; i++) {
+      const f = document.createElement("i");
+      const s = 3 + Math.random() * 5;
+      f.style.cssText = `left:${Math.random() * 100}%;width:${s}px;height:${s}px;opacity:${0.5 + Math.random() * 0.5};--dx:${Math.random() * 60 - 30}px;animation-duration:${9 + Math.random() * 10}s;animation-delay:${-Math.random() * 18}s`;
+      snow.appendChild(f);
+    }
+  }
+  const vid = document.getElementById("vid");
+  let last = null;
+  const open = (gift, id, then) => {
+    last = gift;
+    gift.classList.add("open");
+    setTimeout(() => {
+      document.getElementById(id).classList.add("on");
+      then();
+      document.querySelector(`#${id} [data-close]`).focus();
+    }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 520);
+  };
+  const close = () => {
+    document.querySelectorAll(".overlay.on").forEach(o => o.classList.remove("on"));
+    vid.pause();
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    document.querySelectorAll(".gift.open").forEach(g => g.classList.remove("open"));
+    last?.focus();
+  };
+  document.getElementById("g-video").addEventListener("click", e =>
+    open(e.currentTarget, "ov-video", () => vid.play().catch(() => {})));
+  // The app needs a sign-in, so it opens in its own tab; each visitor gets their own demo client.
+  document.getElementById("g-app").addEventListener("click", e => {
+    const gift = e.currentTarget;
+    window.open("/dashboard", "_blank", "noopener");
+    gift.classList.add("open");
+    setTimeout(() => gift.classList.remove("open"), 1400);
+  });
+  document.querySelectorAll("[data-close]").forEach(b => b.addEventListener("click", close));
+  document.querySelectorAll(".overlay").forEach(o => o.addEventListener("click", e => { if (e.target === o) close(); }));
+  addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+}
+</script>
+</body>
+</html>

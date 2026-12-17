@@ -12,7 +12,14 @@ import {
   StageChip,
   Tip,
 } from "./kit";
-import { stages, type useCases, vocab } from "./seed";
+import {
+  categoryApps,
+  howItRuns,
+  integrationClaim,
+  stages,
+  type useCases,
+  vocab,
+} from "./seed";
 export type UseCase = (typeof useCases)[number];
 export const term = (group: "teams" | "tools", id: string) =>
   vocab[group].find(t => t.id === id)?.label ?? id;
@@ -98,8 +105,8 @@ export function UseCaseCard({
       aria-label={`Open ${item.title}`}
     >
       <div className="cc-case-top">
-        <Terms group="teams" ids={item.teams} max={2} />
         <ProofBadge type={item.proof.type} />
+        <span className="small muted">{stageRanges(item.stages)}</span>
       </div>
       <h3 title={item.title}>{item.title}</h3>
       <p className="cc-case-summary muted" title={item.summary}>
@@ -113,10 +120,9 @@ export function UseCaseCard({
           )}
         </div>
       )}
-      <div className="cc-case-bottom">
-        <Terms group="tools" ids={item.tools} max={3} />
-        <span className="micro muted">{stageRanges(item.stages)}</span>
-      </div>
+      <p className="cc-case-teams small muted">
+        {item.teams.map(t => term("teams", t)).join(" · ")}
+      </p>
     </button>
   );
 }
@@ -165,6 +171,33 @@ export function UseCaseContent({ item }: { item: UseCase }) {
       <section>
         <h3 className="micro muted">What Viktor does</h3>
         <p>{item.summary}</p>
+      </section>
+      <section>
+        <h3 className="micro muted">How Viktor runs it</h3>
+        <ul className="cc-runs">
+          {howItRuns(item).map(t => (
+            <li key={t}>{t}</li>
+          ))}
+        </ul>
+        {!!(item as { categories?: string[] }).categories?.length && (
+          <p className="small muted">
+            Works with the tools named below, and with any of{" "}
+            {(item as { categories?: string[] }).categories
+              ?.map(c => categoryApps(c))
+              .filter(c => c.count)
+              .map(c => `${c.count} ${c.label}`)
+              .join(", ")}{" "}
+            apps in{" "}
+            <a
+              href={integrationClaim.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Viktor's directory
+            </a>
+            .
+          </p>
+        )}
       </section>
       <section>
         <h3 className="micro muted">Proof</h3>

@@ -12,9 +12,7 @@ import {
 
 describe("Foundation seed assets", () => {
   test("all six files are byte-identical to the fixed spec", () => {
-    const source =
-      process.env.CC_SEED_SOURCE ??
-      "/work/skills/consultant-call-companion/assets";
+    const source = process.env.CC_SEED_SOURCE ?? "docs/spec/assets";
     for (const file of [
       "stages",
       "vocab",
@@ -57,7 +55,8 @@ describe("Foundation seed assets", () => {
     expect(demoClient.id).toBe("northbeam");
     expect(demoClient.stageId).toBe(8);
     expect(demoClient.stageConfirmed).toBe(true);
-    expect(useCases).toHaveLength(33);
+    // 33 seed use cases plus 28 from the catalog (src/cc/catalog/use-cases-more.json).
+    expect(useCases).toHaveLength(61);
     expect(stages).toHaveLength(10);
     expect(demoCall.lines).toHaveLength(39);
   });

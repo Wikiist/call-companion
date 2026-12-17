@@ -1,8 +1,20 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import * as Dropdown from "@radix-ui/react-dropdown-menu";
 import * as Tooltip from "@radix-ui/react-tooltip";
-import { Check, ChevronDown, Copy, LoaderCircle, X } from "lucide-react";
-import { type ButtonHTMLAttributes, type ReactNode, useState } from "react";
+import {
+  AlertTriangle,
+  Check,
+  ChevronDown,
+  Copy,
+  LoaderCircle,
+  X,
+} from "lucide-react";
+import {
+  type ButtonHTMLAttributes,
+  Component,
+  type ReactNode,
+  useState,
+} from "react";
 import { toast } from "sonner";
 
 export function Button({
@@ -130,7 +142,9 @@ export function StageChip({
         aria-pressed={state === "selected" || state === "confirmed"}
       >
         <span>{id}</span>
-        {(!compact || state === "selected" || state === "confirmed") && <span className="cc-stage-label">{name}</span>}
+        {(!compact || state === "selected" || state === "confirmed") && (
+          <span className="cc-stage-label">{name}</span>
+        )}
         {state === "confirmed" && <Check size={12} />}
       </button>
     </Tip>
@@ -230,6 +244,11 @@ export function Overlay({
       <Dialog.Portal>
         <Dialog.Overlay className="cc-overlay" />
         <Dialog.Content
+          onOpenAutoFocus={event => {
+            // Focus the dialog itself, so the close button's tooltip does not pop up on open.
+            event.preventDefault();
+            (event.currentTarget as HTMLElement | null)?.focus();
+          }}
           onKeyDown={event => {
             if (event.key === "Escape") {
               event.stopPropagation();
@@ -262,15 +281,18 @@ export function Overlay({
 }
 export function Menu({
   label,
+  ariaLabel,
   children,
 }: {
   label: ReactNode;
+  /** Spoken name when the visible label is short, for example an icon and a first name. */
+  ariaLabel?: string;
   children: ReactNode;
 }) {
   return (
     <Dropdown.Root>
       <Dropdown.Trigger asChild>
-        <Button variant="ghost">
+        <Button variant="ghost" aria-label={ariaLabel}>
           {label}
           <ChevronDown size={16} />
         </Button>
@@ -278,6 +300,68 @@ export function Menu({
       <Dropdown.Portal>
         <Dropdown.Content className="cc-menu" sideOffset={8}>
           {children}
+        </Dropdown.Content>
+      </Dropdown.Portal>
+    </Dropdown.Root>
+  );
+}
+/** A filter as one compact button; its options open in a menu (single or multiple choice). */
+export function FilterMenu({
+  label,
+  summary,
+  options,
+  selected,
+  onToggle,
+  multiple = false,
+}: {
+  label: string;
+  /** What is chosen, shown on the button; null shows "All". */
+  summary: string | null;
+  options: { id: string; label: string; hint?: string }[];
+  selected: string[];
+  onToggle: (id: string) => void;
+  multiple?: boolean;
+}) {
+  return (
+    <Dropdown.Root>
+      <Dropdown.Trigger asChild>
+        <Button
+          className={`cc-filter ${summary ? "active" : ""}`}
+          aria-label={`${label}: ${summary ?? "All"}`}
+        >
+          <span className="cc-filter-label">{label}</span>
+          <span className="cc-filter-value">{summary ?? "All"}</span>
+          <ChevronDown size={16} />
+        </Button>
+      </Dropdown.Trigger>
+      <Dropdown.Portal>
+        <Dropdown.Content
+          className="cc-menu cc-filter-menu"
+          sideOffset={8}
+          align="start"
+        >
+          {options.map(o => {
+            const on = selected.includes(o.id);
+            return (
+              <Dropdown.CheckboxItem
+                key={o.id}
+                className="cc-menu-item"
+                checked={on}
+                onCheckedChange={() => onToggle(o.id)}
+                onSelect={e => {
+                  if (multiple) e.preventDefault();
+                }}
+              >
+                <span className="cc-filter-option">
+                  <span className="cc-filter-check">
+                    {on && <Check size={14} />}
+                  </span>
+                  {o.label}
+                </span>
+                {o.hint && <span className="small muted">{o.hint}</span>}
+              </Dropdown.CheckboxItem>
+            );
+          })}
         </Dropdown.Content>
       </Dropdown.Portal>
     </Dropdown.Root>
@@ -300,13 +384,15 @@ export function Segmented({
   options,
   value,
   onChange,
+  label = "Select option",
 }: {
   options: string[];
   value: string;
   onChange: (value: string) => void;
+  label?: string;
 }) {
   return (
-    <div role="radiogroup" aria-label="Select option" className="cc-segmented">
+    <div role="radiogroup" aria-label={label} className="cc-segmented">
       {options.map((option, index) => (
         <button
           type="button"
@@ -489,4 +575,41 @@ export function ComboBox({
       )}
     </div>
   );
+}
+
+/** Error state for one screen (03-design-system.md: every screen has loading, empty and error states). */
+export class ScreenBoundary extends Component<
+  { children: ReactNode; title?: string; fullPage?: boolean },
+  { error: Error | null }
+> {
+  state = { error: null as Error | null };
+  static getDerivedStateFromError(error: Error) {
+    return { error };
+  }
+  render() {
+    if (!this.state.error) return this.props.children;
+    const card = (
+      <div className="cc-card cc-empty cc-error-state" role="alert">
+        <AlertTriangle size={32} />
+        <h2>{this.props.title ?? "This screen couldn't load"}</h2>
+        <p>Your data is safe. Try again, or reload the page.</p>
+        <div className="cc-row">
+          <Button
+            variant="primary"
+            onClick={() => this.setState({ error: null })}
+          >
+            Try again
+          </Button>
+          <Button variant="ghost" onClick={() => window.location.reload()}>
+            Reload page
+          </Button>
+        </div>
+      </div>
+    );
+    return this.props.fullPage ? (
+      <div className="cc-error-page">{card}</div>
+    ) : (
+      card
+    );
+  }
 }

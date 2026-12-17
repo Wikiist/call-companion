@@ -96,7 +96,7 @@ button.cc-chip:active,button.cc-stage:active {background:var(--c-accent-100);}
 .cc-error svg {color:var(--c-bad);}
 .cc-banner {padding:14px 20px;background:var(--c-bad-soft);border:1px solid var(--c-bad);border-radius:var(--r-sm);margin-bottom:24px;}
 .cc-tooltip {z-index:100;background:var(--c-ink);color:var(--c-bg-raised);font-size:13px;line-height:18px;padding:6px 10px;border-radius:var(--r-sm);box-shadow:var(--s-pop);max-width:300px;}
-.cc-overlay {position:fixed;inset:0;background:rgba(26,24,43,.24);z-index:50;animation:fade-in 200ms;}
+.cc-overlay {position:fixed;inset:0;background:color-mix(in srgb,var(--c-ink) 24%,transparent);z-index:50;animation:fade-in 200ms;}
 .cc-dialog {position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:480px;max-width:calc(100vw - 48px);max-height:calc(100dvh - 48px);overflow:auto;z-index:51;padding:24px;background:var(--c-bg-raised);border:1px solid var(--c-line);border-radius:var(--r-lg);box-shadow:var(--s-pop);display:grid;gap:20px;animation:modal-in 200ms;}
 .cc-dialog.drawer {inset:0 0 0 auto;transform:none;width:560px;max-height:100dvh;max-width:100%;border-radius:var(--r-lg) 0 0 var(--r-lg);align-content:start;animation:drawer-in 200ms;}
 .cc-dialog,.cc-overlay {animation-timing-function:cubic-bezier(.2,.8,.2,1);}
@@ -259,3 +259,48 @@ kbd {background:var(--c-bg-subtle);border:1px solid var(--c-line);padding:4px 8p
 .cc-team-lane>.cc-button {flex-shrink:0;}
 
 .cc-stage>.cc-stage-label{width:auto;height:auto;display:inline;font-size:inherit;font-weight:inherit}
+
+/* Finish pass: per-screen loading shapes and the error state. */
+.cc-loading-stack{display:grid;gap:24px}
+.cc-loading-split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px}
+.cc-loading-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cc-loading-row{min-height:52px}
+.cc-loading-band{min-height:120px;border-radius:var(--r-lg)}
+.cc-loading-strip{min-height:72px;border-radius:var(--r-lg)}
+.cc-loading-panel{min-height:320px;border-radius:var(--r-lg);align-content:start}
+.cc-loading-panel.tall{min-height:520px}
+.cc-error-state>svg{color:var(--c-bad)}
+.cc-error-state .cc-row{justify-content:center}
+.cc-save-state{height:18px;margin:0;opacity:0;transition:opacity .2s}.cc-save-state.show{opacity:1}
+.cc-group.loading{position:relative}
+.cc-group.loading::after{content:"";position:absolute;left:0;bottom:0;width:120px;height:12px;border-radius:var(--r-sm);background:linear-gradient(100deg,var(--c-bg-subtle) 35%,var(--c-line) 50%,var(--c-bg-subtle) 65%);background-size:200% 100%;animation:shimmer 1.6s infinite}
+.cc-error-page{min-height:100dvh;display:grid;place-items:center;padding:32px;background:var(--c-bg)}
+.cc-error-page>.cc-error-state{width:min(480px,100%)}
+
+/* ---- Finish pass: calmer, unified UI ---- */
+/* Section labels in sentence case (no shouting caps), one style everywhere. */
+.micro{text-transform:none;letter-spacing:0;font-weight:600;font-size:12px;line-height:16px;color:var(--c-ink-2)}
+/* Library: one filter row; options live in menus. */
+.cc-library-filters .cc-filter-row{min-height:64px;flex-wrap:nowrap;gap:8px}
+.cc-filter{gap:6px;padding:0 12px;font-weight:500}
+.cc-filter .cc-filter-label{color:var(--c-ink-2)}
+.cc-filter .cc-filter-value{font-weight:600;max-width:220px;overflow:hidden;text-overflow:ellipsis}
+.cc-filter.active{border-color:var(--c-accent-200);background:var(--c-accent-soft)}
+.cc-filter.active .cc-filter-value{color:var(--c-accent)}
+.cc-filter-menu{max-height:min(420px,70dvh);overflow:auto;min-width:240px}
+.cc-filter-option{display:flex;align-items:center;gap:8px}
+.cc-filter-check{width:16px;display:inline-flex;color:var(--c-accent)}
+.cc-library-filters .cc-search{width:220px;margin-left:8px}
+/* Library cards: badge, title, summary, proof, teams. Tools live in the drawer. */
+.cc-use-case .cc-case-top{display:flex;align-items:center;justify-content:space-between;min-height:0;gap:8px}
+.cc-use-case .cc-case-top .cc-proof{margin-left:0}
+.cc-use-case{min-height:0;gap:10px}
+.cc-case-summary{-webkit-line-clamp:2}
+.cc-case-teams{margin:auto 0 0;padding-top:4px}
+.cc-proof{text-transform:none;letter-spacing:0}
+/* Menus and dialogs take focus when they open; their own outline is the shadow, not a focus ring. */
+.cc-menu:focus-visible,[role=dialog]:focus-visible{box-shadow:var(--s-pop)!important;outline:0}
+.cc-runs{margin:0 0 8px;padding-left:18px;display:grid;gap:2px}.cc-runs li{font-size:14px}
+.client-view-switch{display:inline-grid;place-items:center;width:28px;height:28px;margin-left:auto;border:0;border-radius:var(--r-sm);background:transparent;color:var(--c-ink-3);cursor:pointer}.client-view-switch:hover{background:var(--c-bg-subtle);color:var(--c-ink-2)}.client-view-switch:focus-visible{outline:2px solid var(--c-accent);outline-offset:1px}
+.cc-live-pill{display:inline-flex;align-items:center;gap:8px;margin-left:16px;padding:4px 12px;border-radius:999px;background:var(--c-accent-soft);color:var(--c-accent);font-size:13px;font-weight:600;text-decoration:none;font-variant-numeric:tabular-nums}.cc-live-pill:hover{background:var(--c-accent-100)}.cc-live-pill .live-dot{width:8px;height:8px;border-radius:50%;background:var(--c-accent);animation:live-pulse 1.6s ease-in-out infinite}@keyframes live-pulse{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.cc-live-pill .live-dot{animation:none}}
+.cc-brand{display:flex;align-items:center;gap:10px}.cc-brand img{flex-shrink:0;border-radius:9px}

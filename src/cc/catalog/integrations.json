@@ -1,0 +1,4587 @@
+{
+  "source": "Public viktor.com integration directory, crawled 14 Dec 2026",
+  "claim": "\"27+ native integrations plus 9,800+ tools via managed connectors.\"",
+  "claimUrl": "https://viktor.com/integrations",
+  "seedCategories": {
+    "slack": "chat",
+    "google-workspace": "docs",
+    "hubspot": "crm",
+    "shopify": "ecommerce",
+    "xero": "accounting",
+    "stripe": "payments",
+    "salesforce": "crm",
+    "airtable": "spreadsheets",
+    "notion": "docs",
+    "linear": "project-management",
+    "jira": "project-management",
+    "google-ads": "ads",
+    "meta-ads": "ads",
+    "posthog": "analytics",
+    "apollo": "outbound",
+    "quickbooks": "accounting",
+    "fireflies": "meetings",
+    "clickup": "project-management",
+    "bamboohr": "hr",
+    "amazon": "ecommerce",
+    "github": "engineering"
+  },
+  "tools": [
+    {
+      "id": "acuity-scheduling",
+      "label": "Acuity Scheduling",
+      "category": "calendar",
+      "phrases": ["acuity scheduling"],
+      "url": "https://viktor.com/integrations/acuity-scheduling",
+      "tier": "Native"
+    },
+    {
+      "id": "baremetrics",
+      "label": "Baremetrics",
+      "category": "payments",
+      "phrases": ["baremetrics"],
+      "url": "https://viktor.com/integrations/baremetrics",
+      "tier": "Native"
+    },
+    {
+      "id": "bing-webmaster-tools",
+      "label": "Bing Webmaster Tools",
+      "category": "seo-web",
+      "phrases": ["bing webmaster tools"],
+      "url": "https://viktor.com/integrations/bing-webmaster-tools",
+      "tier": "Native"
+    },
+    {
+      "id": "bright-data-social",
+      "label": "Bright Data Social",
+      "category": "social",
+      "phrases": ["bright data social"],
+      "url": "https://viktor.com/integrations/bright-data-social",
+      "tier": "Native"
+    },
+    {
+      "id": "circle",
+      "label": "Circle",
+      "category": "chat",
+      "phrases": ["circle so", "circle community"],
+      "url": "https://viktor.com/integrations/circle",
+      "tier": "Native"
+    },
+    {
+      "id": "close",
+      "label": "Close",
+      "category": "crm",
+      "phrases": ["close crm", "close com"],
+      "url": "https://viktor.com/integrations/close",
+      "tier": "Native"
+    },
+    {
+      "id": "confluence",
+      "label": "Confluence",
+      "category": "docs",
+      "phrases": ["confluence"],
+      "url": "https://viktor.com/integrations/confluence",
+      "tier": "Native"
+    },
+    {
+      "id": "customer-io",
+      "label": "Customer.io",
+      "category": "marketing",
+      "phrases": ["customer io"],
+      "url": "https://viktor.com/integrations/customer-io",
+      "tier": "Native"
+    },
+    {
+      "id": "deepwiki",
+      "label": "DeepWiki",
+      "category": "docs",
+      "phrases": ["deepwiki"],
+      "url": "https://viktor.com/integrations/deepwiki",
+      "tier": "Native"
+    },
+    {
+      "id": "granola",
+      "label": "Granola",
+      "category": "meetings",
+      "phrases": ["granola notes", "granola app"],
+      "url": "https://viktor.com/integrations/granola",
+      "tier": "Native"
+    },
+    {
+      "id": "help-scout",
+      "label": "Help Scout",
+      "category": "support",
+      "phrases": ["help scout"],
+      "url": "https://viktor.com/integrations/help-scout",
+      "tier": "Native"
+    },
+    {
+      "id": "kit",
+      "label": "Kit",
+      "category": "marketing",
+      "phrases": ["convertkit", "kit newsletter"],
+      "url": "https://viktor.com/integrations/kit",
+      "tier": "Native"
+    },
+    {
+      "id": "monday-com",
+      "label": "monday.com",
+      "category": "project-management",
+      "phrases": [
+        "monday com",
+        "monday dot com",
+        "monday board",
+        "monday boards"
+      ],
+      "url": "https://viktor.com/integrations/monday-com",
+      "tier": "Native"
+    },
+    {
+      "id": "moz-seo",
+      "label": "Moz SEO",
+      "category": "seo-web",
+      "phrases": ["moz seo"],
+      "url": "https://viktor.com/integrations/moz-seo",
+      "tier": "Native"
+    },
+    {
+      "id": "neon",
+      "label": "Neon",
+      "category": "data",
+      "phrases": ["neon database", "neon postgres"],
+      "url": "https://viktor.com/integrations/neon",
+      "tier": "Native"
+    },
+    {
+      "id": "onedrive",
+      "label": "OneDrive",
+      "category": "files",
+      "phrases": ["onedrive"],
+      "url": "https://viktor.com/integrations/onedrive",
+      "tier": "Native"
+    },
+    {
+      "id": "paypal",
+      "label": "PayPal",
+      "category": "payments",
+      "phrases": ["paypal"],
+      "url": "https://viktor.com/integrations/paypal",
+      "tier": "Native"
+    },
+    {
+      "id": "pricelabs",
+      "label": "PriceLabs",
+      "category": "field-ops",
+      "phrases": ["pricelabs"],
+      "url": "https://viktor.com/integrations/pricelabs",
+      "tier": "Native"
+    },
+    {
+      "id": "sage-accounting",
+      "label": "Sage Accounting",
+      "category": "accounting",
+      "phrases": ["sage accounting"],
+      "url": "https://viktor.com/integrations/sage-accounting",
+      "tier": "Native"
+    },
+    {
+      "id": "sentry",
+      "label": "Sentry",
+      "category": "engineering",
+      "phrases": ["sentry"],
+      "url": "https://viktor.com/integrations/sentry",
+      "tier": "Native"
+    },
+    {
+      "id": "smartsheet",
+      "label": "Smartsheet",
+      "category": "project-management",
+      "phrases": ["smartsheet"],
+      "url": "https://viktor.com/integrations/smartsheet",
+      "tier": "Native"
+    },
+    {
+      "id": "square",
+      "label": "Square",
+      "category": "payments",
+      "phrases": ["square pos", "square payments", "squareup"],
+      "url": "https://viktor.com/integrations/square",
+      "tier": "Native"
+    },
+    {
+      "id": "typeform",
+      "label": "Typeform",
+      "category": "docs",
+      "phrases": ["typeform"],
+      "url": "https://viktor.com/integrations/typeform",
+      "tier": "Native"
+    },
+    {
+      "id": "webflow",
+      "label": "Webflow",
+      "category": "seo-web",
+      "phrases": ["webflow"],
+      "url": "https://viktor.com/integrations/webflow",
+      "tier": "Native"
+    },
+    {
+      "id": "wix",
+      "label": "Wix",
+      "category": "seo-web",
+      "phrases": ["wix"],
+      "url": "https://viktor.com/integrations/wix",
+      "tier": "Native"
+    },
+    {
+      "id": "2chat",
+      "label": "2Chat",
+      "category": "chat",
+      "phrases": ["2chat"],
+      "url": "https://viktor.com/integrations/2chat",
+      "tier": "Connector"
+    },
+    {
+      "id": "302-ai",
+      "label": "302.AI",
+      "category": "ai",
+      "phrases": ["302 ai"],
+      "url": "https://viktor.com/integrations/302-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "accelo",
+      "label": "Accelo",
+      "category": "project-management",
+      "phrases": ["accelo"],
+      "url": "https://viktor.com/integrations/accelo",
+      "tier": "Connector"
+    },
+    {
+      "id": "accuranker",
+      "label": "Accuranker",
+      "category": "seo-web",
+      "phrases": ["accuranker"],
+      "url": "https://viktor.com/integrations/accuranker",
+      "tier": "Connector"
+    },
+    {
+      "id": "activecampaign",
+      "label": "ActiveCampaign",
+      "category": "crm",
+      "phrases": ["activecampaign"],
+      "url": "https://viktor.com/integrations/activecampaign",
+      "tier": "Connector"
+    },
+    {
+      "id": "add-to-calendar-pro",
+      "label": "Add to Calendar PRO",
+      "category": "calendar",
+      "phrases": ["add to calendar pro"],
+      "url": "https://viktor.com/integrations/add-to-calendar-pro",
+      "tier": "Connector"
+    },
+    {
+      "id": "addevent",
+      "label": "addevent",
+      "category": "calendar",
+      "phrases": ["addevent"],
+      "url": "https://viktor.com/integrations/addevent",
+      "tier": "Connector"
+    },
+    {
+      "id": "adobe-pdf-services",
+      "label": "Adobe PDF Services",
+      "category": "productivity",
+      "phrases": ["adobe pdf services"],
+      "url": "https://viktor.com/integrations/adobe-pdf-services",
+      "tier": "Connector"
+    },
+    {
+      "id": "adroll",
+      "label": "AdRoll",
+      "category": "ads",
+      "phrases": ["adroll"],
+      "url": "https://viktor.com/integrations/adroll",
+      "tier": "Connector"
+    },
+    {
+      "id": "adyntel",
+      "label": "Adyntel",
+      "category": "ads",
+      "phrases": ["adyntel"],
+      "url": "https://viktor.com/integrations/adyntel",
+      "tier": "Connector"
+    },
+    {
+      "id": "aero-workflow",
+      "label": "Aero Workflow",
+      "category": "accounting",
+      "phrases": ["aero workflow"],
+      "url": "https://viktor.com/integrations/aero-workflow",
+      "tier": "Connector"
+    },
+    {
+      "id": "aftership",
+      "label": "AfterShip",
+      "category": "logistics",
+      "phrases": ["aftership"],
+      "url": "https://viktor.com/integrations/aftership",
+      "tier": "Connector"
+    },
+    {
+      "id": "agentset",
+      "label": "Agentset",
+      "category": "ai",
+      "phrases": ["agentset"],
+      "url": "https://viktor.com/integrations/agentset",
+      "tier": "Connector"
+    },
+    {
+      "id": "agile-crm",
+      "label": "Agile CRM",
+      "category": "crm",
+      "phrases": ["agile crm"],
+      "url": "https://viktor.com/integrations/agile-crm",
+      "tier": "Connector"
+    },
+    {
+      "id": "ahrefs",
+      "label": "Ahrefs",
+      "category": "seo-web",
+      "phrases": ["ahrefs"],
+      "url": "https://viktor.com/integrations/ahrefs",
+      "tier": "Connector"
+    },
+    {
+      "id": "aircall",
+      "label": "Aircall",
+      "category": "phone-sms",
+      "phrases": ["aircall"],
+      "url": "https://viktor.com/integrations/aircall",
+      "tier": "Connector"
+    },
+    {
+      "id": "airweave",
+      "label": "Airweave",
+      "category": "ai",
+      "phrases": ["airweave"],
+      "url": "https://viktor.com/integrations/airweave",
+      "tier": "Connector"
+    },
+    {
+      "id": "aitable-ai",
+      "label": "AITable.ai",
+      "category": "spreadsheets",
+      "phrases": ["aitable ai", "aitable"],
+      "url": "https://viktor.com/integrations/aitable-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "akeneo",
+      "label": "Akeneo",
+      "category": "logistics",
+      "phrases": ["akeneo"],
+      "url": "https://viktor.com/integrations/akeneo",
+      "tier": "Connector"
+    },
+    {
+      "id": "alegra",
+      "label": "Alegra",
+      "category": "accounting",
+      "phrases": ["alegra"],
+      "url": "https://viktor.com/integrations/alegra",
+      "tier": "Connector"
+    },
+    {
+      "id": "algolia",
+      "label": "Algolia",
+      "category": "data",
+      "phrases": ["algolia"],
+      "url": "https://viktor.com/integrations/algolia",
+      "tier": "Connector"
+    },
+    {
+      "id": "all-images-ai",
+      "label": "All-Images.ai",
+      "category": "design",
+      "phrases": ["all-images ai"],
+      "url": "https://viktor.com/integrations/all-images-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "alpaca",
+      "label": "Alpaca",
+      "category": "crm",
+      "phrases": ["alpaca"],
+      "url": "https://viktor.com/integrations/alpaca",
+      "tier": "Connector"
+    },
+    {
+      "id": "amara",
+      "label": "Amara",
+      "category": "productivity",
+      "phrases": ["amara"],
+      "url": "https://viktor.com/integrations/amara",
+      "tier": "Connector"
+    },
+    {
+      "id": "amazon-advertising",
+      "label": "Amazon Advertising",
+      "category": "ads",
+      "phrases": ["amazon advertising"],
+      "url": "https://viktor.com/integrations/amazon-advertising",
+      "tier": "Connector"
+    },
+    {
+      "id": "amazon-ses",
+      "label": "Amazon SES",
+      "category": "ecommerce",
+      "phrases": ["amazon ses"],
+      "url": "https://viktor.com/integrations/amazon-ses",
+      "tier": "Connector"
+    },
+    {
+      "id": "americommerce",
+      "label": "AmeriCommerce",
+      "category": "ecommerce",
+      "phrases": ["americommerce"],
+      "url": "https://viktor.com/integrations/americommerce",
+      "tier": "Connector"
+    },
+    {
+      "id": "amplitude",
+      "label": "Amplitude",
+      "category": "analytics",
+      "phrases": ["amplitude"],
+      "url": "https://viktor.com/integrations/amplitude",
+      "tier": "Connector"
+    },
+    {
+      "id": "anchor-browser",
+      "label": "Anchor Browser",
+      "category": "ai",
+      "phrases": ["anchor browser"],
+      "url": "https://viktor.com/integrations/anchor-browser",
+      "tier": "Connector"
+    },
+    {
+      "id": "anymail-finder",
+      "label": "Anymail Finder",
+      "category": "outbound",
+      "phrases": ["anymail finder"],
+      "url": "https://viktor.com/integrations/anymail-finder",
+      "tier": "Connector"
+    },
+    {
+      "id": "apify",
+      "label": "Apify",
+      "category": "data",
+      "phrases": ["apify"],
+      "url": "https://viktor.com/integrations/apify",
+      "tier": "Connector"
+    },
+    {
+      "id": "apitemplate-io",
+      "label": "APITemplate.io",
+      "category": "productivity",
+      "phrases": ["apitemplate io"],
+      "url": "https://viktor.com/integrations/apitemplate-io",
+      "tier": "Connector"
+    },
+    {
+      "id": "apollo-io",
+      "label": "Apollo.io",
+      "category": "outbound",
+      "phrases": ["apollo io"],
+      "url": "https://viktor.com/integrations/apollo-io",
+      "tier": "Connector"
+    },
+    {
+      "id": "appsflyer",
+      "label": "AppsFlyer",
+      "category": "ads",
+      "phrases": ["appsflyer"],
+      "url": "https://viktor.com/integrations/appsflyer",
+      "tier": "Connector"
+    },
+    {
+      "id": "appwrite",
+      "label": "Appwrite",
+      "category": "chat",
+      "phrases": ["appwrite"],
+      "url": "https://viktor.com/integrations/appwrite",
+      "tier": "Connector"
+    },
+    {
+      "id": "asana",
+      "label": "Asana",
+      "category": "project-management",
+      "phrases": ["asana"],
+      "url": "https://viktor.com/integrations/asana",
+      "tier": "OAuth"
+    },
+    {
+      "id": "ashby",
+      "label": "Ashby",
+      "category": "recruiting",
+      "phrases": ["ashby"],
+      "url": "https://viktor.com/integrations/ashby",
+      "tier": "Connector"
+    },
+    {
+      "id": "assemblyai",
+      "label": "AssemblyAI",
+      "category": "meetings",
+      "phrases": ["assemblyai"],
+      "url": "https://viktor.com/integrations/assemblyai",
+      "tier": "Connector"
+    },
+    {
+      "id": "attio",
+      "label": "Attio",
+      "category": "crm",
+      "phrases": ["attio"],
+      "url": "https://viktor.com/integrations/attio",
+      "tier": "Connector"
+    },
+    {
+      "id": "autotask-psa",
+      "label": "Autotask PSA",
+      "category": "support",
+      "phrases": ["autotask psa"],
+      "url": "https://viktor.com/integrations/autotask-psa",
+      "tier": "Connector"
+    },
+    {
+      "id": "aweber",
+      "label": "AWeber",
+      "category": "marketing",
+      "phrases": ["aweber"],
+      "url": "https://viktor.com/integrations/aweber",
+      "tier": "Connector"
+    },
+    {
+      "id": "awork",
+      "label": "awork",
+      "category": "project-management",
+      "phrases": ["awork"],
+      "url": "https://viktor.com/integrations/awork",
+      "tier": "Connector"
+    },
+    {
+      "id": "aws",
+      "label": "AWS",
+      "category": "engineering",
+      "phrases": ["aws"],
+      "url": "https://viktor.com/integrations/aws",
+      "tier": "Connector"
+    },
+    {
+      "id": "ayrshare",
+      "label": "Ayrshare",
+      "category": "social",
+      "phrases": ["ayrshare"],
+      "url": "https://viktor.com/integrations/ayrshare",
+      "tier": "Connector"
+    },
+    {
+      "id": "azure-devops",
+      "label": "Azure DevOps",
+      "category": "project-management",
+      "phrases": ["azure devops"],
+      "url": "https://viktor.com/integrations/azure-devops",
+      "tier": "Connector"
+    },
+    {
+      "id": "bannerbear",
+      "label": "Bannerbear",
+      "category": "design",
+      "phrases": ["bannerbear"],
+      "url": "https://viktor.com/integrations/bannerbear",
+      "tier": "Connector"
+    },
+    {
+      "id": "basecamp",
+      "label": "Basecamp",
+      "category": "project-management",
+      "phrases": ["basecamp"],
+      "url": "https://viktor.com/integrations/basecamp",
+      "tier": "OAuth"
+    },
+    {
+      "id": "baselinker",
+      "label": "BaseLinker",
+      "category": "logistics",
+      "phrases": ["baselinker"],
+      "url": "https://viktor.com/integrations/baselinker",
+      "tier": "Connector"
+    },
+    {
+      "id": "baserow",
+      "label": "Baserow",
+      "category": "spreadsheets",
+      "phrases": ["baserow"],
+      "url": "https://viktor.com/integrations/baserow",
+      "tier": "Connector"
+    },
+    {
+      "id": "beehiiv",
+      "label": "Beehiiv",
+      "category": "marketing",
+      "phrases": ["beehiiv"],
+      "url": "https://viktor.com/integrations/beehiiv",
+      "tier": "Connector"
+    },
+    {
+      "id": "belco",
+      "label": "Belco",
+      "category": "support",
+      "phrases": ["belco"],
+      "url": "https://viktor.com/integrations/belco",
+      "tier": "Connector"
+    },
+    {
+      "id": "better-stack",
+      "label": "Better Stack",
+      "category": "engineering",
+      "phrases": ["better stack"],
+      "url": "https://viktor.com/integrations/better-stack",
+      "tier": "Connector"
+    },
+    {
+      "id": "bigcommerce",
+      "label": "BigCommerce",
+      "category": "ecommerce",
+      "phrases": ["bigcommerce"],
+      "url": "https://viktor.com/integrations/bigcommerce",
+      "tier": "Connector"
+    },
+    {
+      "id": "billbee",
+      "label": "Billbee",
+      "category": "logistics",
+      "phrases": ["billbee"],
+      "url": "https://viktor.com/integrations/billbee",
+      "tier": "Connector"
+    },
+    {
+      "id": "bingx",
+      "label": "BingX",
+      "category": "other",
+      "phrases": ["bingx"],
+      "url": "https://viktor.com/integrations/bingx",
+      "tier": "Connector"
+    },
+    {
+      "id": "bitbucket",
+      "label": "Bitbucket",
+      "category": "engineering",
+      "phrases": ["bitbucket"],
+      "url": "https://viktor.com/integrations/bitbucket",
+      "tier": "Connector"
+    },
+    {
+      "id": "bitget",
+      "label": "Bitget",
+      "category": "accounting",
+      "phrases": ["bitget"],
+      "url": "https://viktor.com/integrations/bitget",
+      "tier": "Connector"
+    },
+    {
+      "id": "bitly",
+      "label": "Bitly",
+      "category": "marketing",
+      "phrases": ["bitly"],
+      "url": "https://viktor.com/integrations/bitly",
+      "tier": "Connector"
+    },
+    {
+      "id": "bland-ai",
+      "label": "Bland AI",
+      "category": "phone-sms",
+      "phrases": ["bland ai"],
+      "url": "https://viktor.com/integrations/bland-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "blogger",
+      "label": "Blogger",
+      "category": "seo-web",
+      "phrases": ["blogger"],
+      "url": "https://viktor.com/integrations/blogger",
+      "tier": "Connector"
+    },
+    {
+      "id": "bloom-growth",
+      "label": "Bloom Growth",
+      "category": "project-management",
+      "phrases": ["bloom growth"],
+      "url": "https://viktor.com/integrations/bloom-growth",
+      "tier": "Connector"
+    },
+    {
+      "id": "blotato",
+      "label": "Blotato",
+      "category": "social",
+      "phrases": ["blotato"],
+      "url": "https://viktor.com/integrations/blotato",
+      "tier": "Connector"
+    },
+    {
+      "id": "bluesky",
+      "label": "Bluesky",
+      "category": "social",
+      "phrases": ["bluesky"],
+      "url": "https://viktor.com/integrations/bluesky",
+      "tier": "Connector"
+    },
+    {
+      "id": "bol-com",
+      "label": "Bol.com",
+      "category": "ecommerce",
+      "phrases": ["bol com"],
+      "url": "https://viktor.com/integrations/bol-com",
+      "tier": "Connector"
+    },
+    {
+      "id": "boldsign",
+      "label": "BoldSign",
+      "category": "e-signature",
+      "phrases": ["boldsign"],
+      "url": "https://viktor.com/integrations/boldsign",
+      "tier": "Connector"
+    },
+    {
+      "id": "booking-experts",
+      "label": "Booking Experts",
+      "category": "field-ops",
+      "phrases": ["booking experts"],
+      "url": "https://viktor.com/integrations/booking-experts",
+      "tier": "Connector"
+    },
+    {
+      "id": "bot9",
+      "label": "bot9",
+      "category": "support",
+      "phrases": ["bot9"],
+      "url": "https://viktor.com/integrations/bot9",
+      "tier": "Connector"
+    },
+    {
+      "id": "botcake",
+      "label": "Botcake",
+      "category": "marketing",
+      "phrases": ["botcake"],
+      "url": "https://viktor.com/integrations/botcake",
+      "tier": "Connector"
+    },
+    {
+      "id": "botconversa",
+      "label": "BotConversa",
+      "category": "ecommerce",
+      "phrases": ["botconversa"],
+      "url": "https://viktor.com/integrations/botconversa",
+      "tier": "Connector"
+    },
+    {
+      "id": "botpenguin",
+      "label": "BotPenguin",
+      "category": "chat",
+      "phrases": ["botpenguin"],
+      "url": "https://viktor.com/integrations/botpenguin",
+      "tier": "Connector"
+    },
+    {
+      "id": "botpress",
+      "label": "Botpress",
+      "category": "engineering",
+      "phrases": ["botpress"],
+      "url": "https://viktor.com/integrations/botpress",
+      "tier": "Connector"
+    },
+    {
+      "id": "box",
+      "label": "Box",
+      "category": "files",
+      "phrases": ["box com", "box drive"],
+      "url": "https://viktor.com/integrations/box",
+      "tier": "Connector"
+    },
+    {
+      "id": "brainbase-labs",
+      "label": "Brainbase Labs",
+      "category": "hr",
+      "phrases": ["brainbase labs"],
+      "url": "https://viktor.com/integrations/brainbase-labs",
+      "tier": "Connector"
+    },
+    {
+      "id": "breezy-hr",
+      "label": "Breezy HR",
+      "category": "recruiting",
+      "phrases": ["breezy hr"],
+      "url": "https://viktor.com/integrations/breezy-hr",
+      "tier": "Connector"
+    },
+    {
+      "id": "brevo",
+      "label": "Brevo",
+      "category": "crm",
+      "phrases": ["brevo"],
+      "url": "https://viktor.com/integrations/brevo",
+      "tier": "Connector"
+    },
+    {
+      "id": "brex",
+      "label": "Brex",
+      "category": "spend",
+      "phrases": ["brex"],
+      "url": "https://viktor.com/integrations/brex",
+      "tier": "Connector"
+    },
+    {
+      "id": "bright-data",
+      "label": "Bright Data",
+      "category": "engineering",
+      "phrases": ["bright data"],
+      "url": "https://viktor.com/integrations/bright-data",
+      "tier": "Connector"
+    },
+    {
+      "id": "brilliant-directories",
+      "label": "Brilliant Directories",
+      "category": "other",
+      "phrases": ["brilliant directories"],
+      "url": "https://viktor.com/integrations/brilliant-directories",
+      "tier": "Connector"
+    },
+    {
+      "id": "browse-ai",
+      "label": "Browse AI",
+      "category": "ai",
+      "phrases": ["browse ai"],
+      "url": "https://viktor.com/integrations/browse-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "browser-use",
+      "label": "Browser Use",
+      "category": "ai",
+      "phrases": ["browser use"],
+      "url": "https://viktor.com/integrations/browser-use",
+      "tier": "Connector"
+    },
+    {
+      "id": "browserbase",
+      "label": "Browserbase",
+      "category": "ai",
+      "phrases": ["browserbase"],
+      "url": "https://viktor.com/integrations/browserbase",
+      "tier": "Connector"
+    },
+    {
+      "id": "browserless",
+      "label": "Browserless",
+      "category": "hr",
+      "phrases": ["browserless"],
+      "url": "https://viktor.com/integrations/browserless",
+      "tier": "Connector"
+    },
+    {
+      "id": "browserstack",
+      "label": "BrowserStack",
+      "category": "engineering",
+      "phrases": ["browserstack"],
+      "url": "https://viktor.com/integrations/browserstack",
+      "tier": "Connector"
+    },
+    {
+      "id": "bubble",
+      "label": "Bubble",
+      "category": "engineering",
+      "phrases": ["bubble io"],
+      "url": "https://viktor.com/integrations/bubble",
+      "tier": "Connector"
+    },
+    {
+      "id": "buddee",
+      "label": "Buddee",
+      "category": "hr",
+      "phrases": ["buddee"],
+      "url": "https://viktor.com/integrations/buddee",
+      "tier": "Connector"
+    },
+    {
+      "id": "bugherd",
+      "label": "BugHerd",
+      "category": "project-management",
+      "phrases": ["bugherd"],
+      "url": "https://viktor.com/integrations/bugherd",
+      "tier": "Connector"
+    },
+    {
+      "id": "buildkite",
+      "label": "Buildkite",
+      "category": "engineering",
+      "phrases": ["buildkite"],
+      "url": "https://viktor.com/integrations/buildkite",
+      "tier": "Connector"
+    },
+    {
+      "id": "builtwith",
+      "label": "BuiltWith",
+      "category": "seo-web",
+      "phrases": ["builtwith"],
+      "url": "https://viktor.com/integrations/builtwith",
+      "tier": "Connector"
+    },
+    {
+      "id": "cal-com",
+      "label": "Cal.com",
+      "category": "calendar",
+      "phrases": ["cal com"],
+      "url": "https://viktor.com/integrations/cal-com",
+      "tier": "Connector"
+    },
+    {
+      "id": "calendly",
+      "label": "Calendly",
+      "category": "calendar",
+      "phrases": ["calendly"],
+      "url": "https://viktor.com/integrations/calendly",
+      "tier": "OAuth"
+    },
+    {
+      "id": "campaign-monitor",
+      "label": "Campaign Monitor",
+      "category": "marketing",
+      "phrases": ["campaign monitor"],
+      "url": "https://viktor.com/integrations/campaign-monitor",
+      "tier": "Connector"
+    },
+    {
+      "id": "canny",
+      "label": "Canny",
+      "category": "project-management",
+      "phrases": ["canny"],
+      "url": "https://viktor.com/integrations/canny",
+      "tier": "Connector"
+    },
+    {
+      "id": "canva",
+      "label": "Canva",
+      "category": "design",
+      "phrases": ["canva"],
+      "url": "https://viktor.com/integrations/canva",
+      "tier": "Connector"
+    },
+    {
+      "id": "canvas",
+      "label": "Canvas",
+      "category": "content",
+      "phrases": ["canvas lms"],
+      "url": "https://viktor.com/integrations/canvas",
+      "tier": "Connector"
+    },
+    {
+      "id": "cerebras",
+      "label": "Cerebras",
+      "category": "ai",
+      "phrases": ["cerebras"],
+      "url": "https://viktor.com/integrations/cerebras",
+      "tier": "Connector"
+    },
+    {
+      "id": "channable",
+      "label": "Channable",
+      "category": "logistics",
+      "phrases": ["channable"],
+      "url": "https://viktor.com/integrations/channable",
+      "tier": "Connector"
+    },
+    {
+      "id": "chargebee",
+      "label": "Chargebee",
+      "category": "payments",
+      "phrases": ["chargebee"],
+      "url": "https://viktor.com/integrations/chargebee",
+      "tier": "Connector"
+    },
+    {
+      "id": "chartmogul",
+      "label": "ChartMogul",
+      "category": "payments",
+      "phrases": ["chartmogul"],
+      "url": "https://viktor.com/integrations/chartmogul",
+      "tier": "Connector"
+    },
+    {
+      "id": "chatbot-builder",
+      "label": "Chatbot Builder",
+      "category": "marketing",
+      "phrases": ["chatbot builder"],
+      "url": "https://viktor.com/integrations/chatbot-builder",
+      "tier": "Connector"
+    },
+    {
+      "id": "chatbotkit",
+      "label": "ChatBotKit",
+      "category": "chat",
+      "phrases": ["chatbotkit"],
+      "url": "https://viktor.com/integrations/chatbotkit",
+      "tier": "Connector"
+    },
+    {
+      "id": "chatpdf",
+      "label": "ChatPDF",
+      "category": "chat",
+      "phrases": ["chatpdf"],
+      "url": "https://viktor.com/integrations/chatpdf",
+      "tier": "Connector"
+    },
+    {
+      "id": "circleci",
+      "label": "CircleCI",
+      "category": "engineering",
+      "phrases": ["circleci"],
+      "url": "https://viktor.com/integrations/circleci",
+      "tier": "Connector"
+    },
+    {
+      "id": "cisco-meraki",
+      "label": "Cisco Meraki",
+      "category": "field-ops",
+      "phrases": ["cisco meraki"],
+      "url": "https://viktor.com/integrations/cisco-meraki",
+      "tier": "Connector"
+    },
+    {
+      "id": "claap",
+      "label": "Claap",
+      "category": "meetings",
+      "phrases": ["claap"],
+      "url": "https://viktor.com/integrations/claap",
+      "tier": "Connector"
+    },
+    {
+      "id": "clearout",
+      "label": "Clearout",
+      "category": "outbound",
+      "phrases": ["clearout"],
+      "url": "https://viktor.com/integrations/clearout",
+      "tier": "Connector"
+    },
+    {
+      "id": "clerk",
+      "label": "Clerk",
+      "category": "engineering",
+      "phrases": ["clerk com", "clerk auth"],
+      "url": "https://viktor.com/integrations/clerk",
+      "tier": "Connector"
+    },
+    {
+      "id": "clickfunnels",
+      "label": "ClickFunnels",
+      "category": "seo-web",
+      "phrases": ["clickfunnels"],
+      "url": "https://viktor.com/integrations/clickfunnels",
+      "tier": "Connector"
+    },
+    {
+      "id": "clio-us",
+      "label": "Clio - US",
+      "category": "legal",
+      "phrases": ["clio"],
+      "url": "https://viktor.com/integrations/clio-us",
+      "tier": "Connector"
+    },
+    {
+      "id": "clockify",
+      "label": "Clockify",
+      "category": "time-tracking",
+      "phrases": ["clockify"],
+      "url": "https://viktor.com/integrations/clockify",
+      "tier": "Connector"
+    },
+    {
+      "id": "clockwork-recruiting",
+      "label": "Clockwork Recruiting",
+      "category": "recruiting",
+      "phrases": ["clockwork recruiting"],
+      "url": "https://viktor.com/integrations/clockwork-recruiting",
+      "tier": "Connector"
+    },
+    {
+      "id": "cloud-convert",
+      "label": "Cloud Convert",
+      "category": "data",
+      "phrases": ["cloud convert"],
+      "url": "https://viktor.com/integrations/cloud-convert",
+      "tier": "Connector"
+    },
+    {
+      "id": "cloudflare",
+      "label": "Cloudflare",
+      "category": "engineering",
+      "phrases": ["cloudflare"],
+      "url": "https://viktor.com/integrations/cloudflare",
+      "tier": "Connector"
+    },
+    {
+      "id": "cloudflare-browser-rendering",
+      "label": "Cloudflare Browser Rendering",
+      "category": "data",
+      "phrases": ["cloudflare browser rendering"],
+      "url": "https://viktor.com/integrations/cloudflare-browser-rendering",
+      "tier": "Connector"
+    },
+    {
+      "id": "cloudinary",
+      "label": "Cloudinary",
+      "category": "design",
+      "phrases": ["cloudinary"],
+      "url": "https://viktor.com/integrations/cloudinary",
+      "tier": "Connector"
+    },
+    {
+      "id": "coda",
+      "label": "Coda",
+      "category": "docs",
+      "phrases": ["coda"],
+      "url": "https://viktor.com/integrations/coda",
+      "tier": "Connector"
+    },
+    {
+      "id": "codereadr",
+      "label": "CodeREADr",
+      "category": "field-ops",
+      "phrases": ["codereadr"],
+      "url": "https://viktor.com/integrations/codereadr",
+      "tier": "Connector"
+    },
+    {
+      "id": "coinbase",
+      "label": "Coinbase",
+      "category": "accounting",
+      "phrases": ["coinbase"],
+      "url": "https://viktor.com/integrations/coinbase",
+      "tier": "Connector"
+    },
+    {
+      "id": "coincatch",
+      "label": "CoinCatch",
+      "category": "accounting",
+      "phrases": ["coincatch"],
+      "url": "https://viktor.com/integrations/coincatch",
+      "tier": "Connector"
+    },
+    {
+      "id": "coingecko",
+      "label": "CoinGecko",
+      "category": "accounting",
+      "phrases": ["coingecko"],
+      "url": "https://viktor.com/integrations/coingecko",
+      "tier": "Connector"
+    },
+    {
+      "id": "coinmarketcap",
+      "label": "CoinMarketCap",
+      "category": "accounting",
+      "phrases": ["coinmarketcap"],
+      "url": "https://viktor.com/integrations/coinmarketcap",
+      "tier": "Connector"
+    },
+    {
+      "id": "companycam",
+      "label": "CompanyCam",
+      "category": "field-ops",
+      "phrases": ["companycam"],
+      "url": "https://viktor.com/integrations/companycam",
+      "tier": "Connector"
+    },
+    {
+      "id": "connecteam",
+      "label": "Connecteam",
+      "category": "time-tracking",
+      "phrases": ["connecteam"],
+      "url": "https://viktor.com/integrations/connecteam",
+      "tier": "Connector"
+    },
+    {
+      "id": "connectwise-psa",
+      "label": "Connectwise PSA",
+      "category": "support",
+      "phrases": ["connectwise psa"],
+      "url": "https://viktor.com/integrations/connectwise-psa",
+      "tier": "Connector"
+    },
+    {
+      "id": "constant-contact",
+      "label": "Constant Contact",
+      "category": "marketing",
+      "phrases": ["constant contact"],
+      "url": "https://viktor.com/integrations/constant-contact",
+      "tier": "Connector"
+    },
+    {
+      "id": "contactout",
+      "label": "ContactOut",
+      "category": "outbound",
+      "phrases": ["contactout"],
+      "url": "https://viktor.com/integrations/contactout",
+      "tier": "Connector"
+    },
+    {
+      "id": "copper",
+      "label": "Copper",
+      "category": "crm",
+      "phrases": ["copper crm"],
+      "url": "https://viktor.com/integrations/copper",
+      "tier": "Connector"
+    },
+    {
+      "id": "crisp",
+      "label": "Crisp",
+      "category": "support",
+      "phrases": ["crisp chat"],
+      "url": "https://viktor.com/integrations/crisp",
+      "tier": "Connector"
+    },
+    {
+      "id": "crove",
+      "label": "Crove",
+      "category": "productivity",
+      "phrases": ["crove"],
+      "url": "https://viktor.com/integrations/crove",
+      "tier": "Connector"
+    },
+    {
+      "id": "cursor",
+      "label": "Cursor",
+      "category": "engineering",
+      "phrases": ["cursor ide", "cursor editor"],
+      "url": "https://viktor.com/integrations/cursor",
+      "tier": "Connector"
+    },
+    {
+      "id": "dart",
+      "label": "Dart",
+      "category": "project-management",
+      "phrases": ["dart ai", "dart app"],
+      "url": "https://viktor.com/integrations/dart",
+      "tier": "Connector"
+    },
+    {
+      "id": "databox",
+      "label": "Databox",
+      "category": "bi",
+      "phrases": ["databox"],
+      "url": "https://viktor.com/integrations/databox",
+      "tier": "Connector"
+    },
+    {
+      "id": "databricks",
+      "label": "Databricks",
+      "category": "data",
+      "phrases": ["databricks"],
+      "url": "https://viktor.com/integrations/databricks",
+      "tier": "Connector"
+    },
+    {
+      "id": "datadog",
+      "label": "Datadog",
+      "category": "engineering",
+      "phrases": ["datadog"],
+      "url": "https://viktor.com/integrations/datadog",
+      "tier": "Connector"
+    },
+    {
+      "id": "dataforseo",
+      "label": "DataForSEO",
+      "category": "seo-web",
+      "phrases": ["dataforseo"],
+      "url": "https://viktor.com/integrations/dataforseo",
+      "tier": "Connector"
+    },
+    {
+      "id": "daytona",
+      "label": "Daytona",
+      "category": "ai",
+      "phrases": ["daytona"],
+      "url": "https://viktor.com/integrations/daytona",
+      "tier": "Connector"
+    },
+    {
+      "id": "dealmachine",
+      "label": "DealMachine",
+      "category": "outbound",
+      "phrases": ["dealmachine"],
+      "url": "https://viktor.com/integrations/dealmachine",
+      "tier": "Connector"
+    },
+    {
+      "id": "deel",
+      "label": "Deel",
+      "category": "hr",
+      "phrases": ["deel"],
+      "url": "https://viktor.com/integrations/deel",
+      "tier": "Connector"
+    },
+    {
+      "id": "deepgram",
+      "label": "Deepgram",
+      "category": "meetings",
+      "phrases": ["deepgram"],
+      "url": "https://viktor.com/integrations/deepgram",
+      "tier": "Connector"
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "category": "analytics",
+      "phrases": ["deepseek"],
+      "url": "https://viktor.com/integrations/deepseek",
+      "tier": "Connector"
+    },
+    {
+      "id": "deputy",
+      "label": "Deputy",
+      "category": "time-tracking",
+      "phrases": ["deputy app"],
+      "url": "https://viktor.com/integrations/deputy",
+      "tier": "Connector"
+    },
+    {
+      "id": "descript",
+      "label": "Descript",
+      "category": "design",
+      "phrases": ["descript"],
+      "url": "https://viktor.com/integrations/descript",
+      "tier": "Connector"
+    },
+    {
+      "id": "devin",
+      "label": "Devin",
+      "category": "engineering",
+      "phrases": ["devin ai"],
+      "url": "https://viktor.com/integrations/devin",
+      "tier": "Connector"
+    },
+    {
+      "id": "digitalocean",
+      "label": "DigitalOcean",
+      "category": "engineering",
+      "phrases": ["digitalocean"],
+      "url": "https://viktor.com/integrations/digitalocean",
+      "tier": "Connector"
+    },
+    {
+      "id": "discord",
+      "label": "Discord",
+      "category": "chat",
+      "phrases": ["discord"],
+      "url": "https://viktor.com/integrations/discord",
+      "tier": "Chat surface (page has no catalog record)"
+    },
+    {
+      "id": "dixa",
+      "label": "Dixa",
+      "category": "support",
+      "phrases": ["dixa"],
+      "url": "https://viktor.com/integrations/dixa",
+      "tier": "Connector"
+    },
+    {
+      "id": "docusign",
+      "label": "Docusign",
+      "category": "e-signature",
+      "phrases": ["docusign"],
+      "url": "https://viktor.com/integrations/docusign",
+      "tier": "Connector"
+    },
+    {
+      "id": "drata",
+      "label": "Drata",
+      "category": "legal",
+      "phrases": ["drata"],
+      "url": "https://viktor.com/integrations/drata",
+      "tier": "Connector"
+    },
+    {
+      "id": "drip",
+      "label": "Drip",
+      "category": "marketing",
+      "phrases": ["drip email"],
+      "url": "https://viktor.com/integrations/drip",
+      "tier": "Connector"
+    },
+    {
+      "id": "dropbox",
+      "label": "Dropbox",
+      "category": "files",
+      "phrases": ["dropbox"],
+      "url": "https://viktor.com/integrations/dropbox",
+      "tier": "Connector"
+    },
+    {
+      "id": "dub",
+      "label": "Dub",
+      "category": "data",
+      "phrases": ["dub co"],
+      "url": "https://viktor.com/integrations/dub",
+      "tier": "Connector"
+    },
+    {
+      "id": "egnyte",
+      "label": "Egnyte",
+      "category": "files",
+      "phrases": ["egnyte"],
+      "url": "https://viktor.com/integrations/egnyte",
+      "tier": "Connector"
+    },
+    {
+      "id": "elastic-email",
+      "label": "Elastic Email",
+      "category": "ecommerce",
+      "phrases": ["elastic email"],
+      "url": "https://viktor.com/integrations/elastic-email",
+      "tier": "Connector"
+    },
+    {
+      "id": "elastic-security",
+      "label": "Elastic Security",
+      "category": "hr",
+      "phrases": ["elastic security"],
+      "url": "https://viktor.com/integrations/elastic-security",
+      "tier": "Connector"
+    },
+    {
+      "id": "elevenlabs",
+      "label": "ElevenLabs",
+      "category": "productivity",
+      "phrases": ["elevenlabs"],
+      "url": "https://viktor.com/integrations/elevenlabs",
+      "tier": "Connector"
+    },
+    {
+      "id": "encharge",
+      "label": "Encharge",
+      "category": "marketing",
+      "phrases": ["encharge"],
+      "url": "https://viktor.com/integrations/encharge",
+      "tier": "Connector"
+    },
+    {
+      "id": "enrich-layer",
+      "label": "Enrich Layer",
+      "category": "outbound",
+      "phrases": ["enrich layer"],
+      "url": "https://viktor.com/integrations/enrich-layer",
+      "tier": "Connector"
+    },
+    {
+      "id": "esignatures-io",
+      "label": "eSignatures.io",
+      "category": "e-signature",
+      "phrases": ["esignatures io"],
+      "url": "https://viktor.com/integrations/esignatures-io",
+      "tier": "Connector"
+    },
+    {
+      "id": "etrusted",
+      "label": "eTrusted",
+      "category": "support",
+      "phrases": ["etrusted"],
+      "url": "https://viktor.com/integrations/etrusted",
+      "tier": "Connector"
+    },
+    {
+      "id": "eventbrite",
+      "label": "Eventbrite",
+      "category": "support",
+      "phrases": ["eventbrite"],
+      "url": "https://viktor.com/integrations/eventbrite",
+      "tier": "Connector"
+    },
+    {
+      "id": "everhour",
+      "label": "Everhour",
+      "category": "time-tracking",
+      "phrases": ["everhour"],
+      "url": "https://viktor.com/integrations/everhour",
+      "tier": "Connector"
+    },
+    {
+      "id": "everstox",
+      "label": "Everstox",
+      "category": "logistics",
+      "phrases": ["everstox"],
+      "url": "https://viktor.com/integrations/everstox",
+      "tier": "Connector"
+    },
+    {
+      "id": "exa",
+      "label": "Exa",
+      "category": "marketing",
+      "phrases": ["exa search"],
+      "url": "https://viktor.com/integrations/exa",
+      "tier": "Connector"
+    },
+    {
+      "id": "expensify",
+      "label": "Expensify",
+      "category": "spend",
+      "phrases": ["expensify"],
+      "url": "https://viktor.com/integrations/expensify",
+      "tier": "Connector"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "category": "social",
+      "phrases": ["facebook page", "facebook pages", "facebook messenger"],
+      "url": "https://viktor.com/integrations/facebook",
+      "tier": "OAuth"
+    },
+    {
+      "id": "fal-ai",
+      "label": "fal.ai",
+      "category": "design",
+      "phrases": ["fal ai"],
+      "url": "https://viktor.com/integrations/fal-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "fathom",
+      "label": "Fathom",
+      "category": "meetings",
+      "phrases": ["fathom", "fathom notes", "fathom recorder"],
+      "url": "https://viktor.com/integrations/fathom",
+      "tier": "Connector"
+    },
+    {
+      "id": "fedex",
+      "label": "FedEx",
+      "category": "logistics",
+      "phrases": ["fedex"],
+      "url": "https://viktor.com/integrations/fedex",
+      "tier": "Connector"
+    },
+    {
+      "id": "feedbin",
+      "label": "Feedbin",
+      "category": "content",
+      "phrases": ["feedbin"],
+      "url": "https://viktor.com/integrations/feedbin",
+      "tier": "Connector"
+    },
+    {
+      "id": "fellow",
+      "label": "Fellow",
+      "category": "meetings",
+      "phrases": ["fellow app"],
+      "url": "https://viktor.com/integrations/fellow",
+      "tier": "Connector"
+    },
+    {
+      "id": "fibery",
+      "label": "Fibery",
+      "category": "project-management",
+      "phrases": ["fibery"],
+      "url": "https://viktor.com/integrations/fibery",
+      "tier": "Connector"
+    },
+    {
+      "id": "figma",
+      "label": "Figma",
+      "category": "design",
+      "phrases": ["figma"],
+      "url": "https://viktor.com/integrations/figma",
+      "tier": "Connector"
+    },
+    {
+      "id": "findymail",
+      "label": "Findymail",
+      "category": "outbound",
+      "phrases": ["findymail"],
+      "url": "https://viktor.com/integrations/findymail",
+      "tier": "Connector"
+    },
+    {
+      "id": "firecrawl",
+      "label": "FireCrawl",
+      "category": "ai",
+      "phrases": ["firecrawl"],
+      "url": "https://viktor.com/integrations/firecrawl",
+      "tier": "Connector"
+    },
+    {
+      "id": "float",
+      "label": "Float",
+      "category": "project-management",
+      "phrases": ["float app"],
+      "url": "https://viktor.com/integrations/float",
+      "tier": "Connector"
+    },
+    {
+      "id": "flodesk",
+      "label": "Flodesk",
+      "category": "marketing",
+      "phrases": ["flodesk"],
+      "url": "https://viktor.com/integrations/flodesk",
+      "tier": "Connector"
+    },
+    {
+      "id": "fly-io",
+      "label": "Fly.io",
+      "category": "engineering",
+      "phrases": ["fly io"],
+      "url": "https://viktor.com/integrations/fly-io",
+      "tier": "Connector"
+    },
+    {
+      "id": "fogbugz",
+      "label": "FogBugz",
+      "category": "project-management",
+      "phrases": ["fogbugz"],
+      "url": "https://viktor.com/integrations/fogbugz",
+      "tier": "Connector"
+    },
+    {
+      "id": "formstack",
+      "label": "Formstack",
+      "category": "docs",
+      "phrases": ["formstack"],
+      "url": "https://viktor.com/integrations/formstack",
+      "tier": "Connector"
+    },
+    {
+      "id": "fortnox",
+      "label": "Fortnox",
+      "category": "accounting",
+      "phrases": ["fortnox"],
+      "url": "https://viktor.com/integrations/fortnox",
+      "tier": "Connector"
+    },
+    {
+      "id": "freeagent",
+      "label": "FreeAgent",
+      "category": "accounting",
+      "phrases": ["freeagent"],
+      "url": "https://viktor.com/integrations/freeagent",
+      "tier": "Connector"
+    },
+    {
+      "id": "freshbooks",
+      "label": "FreshBooks",
+      "category": "accounting",
+      "phrases": ["freshbooks"],
+      "url": "https://viktor.com/integrations/freshbooks",
+      "tier": "Connector"
+    },
+    {
+      "id": "freshchat",
+      "label": "Freshchat",
+      "category": "support",
+      "phrases": ["freshchat"],
+      "url": "https://viktor.com/integrations/freshchat",
+      "tier": "Connector"
+    },
+    {
+      "id": "freshdesk",
+      "label": "Freshdesk",
+      "category": "support",
+      "phrases": ["freshdesk"],
+      "url": "https://viktor.com/integrations/freshdesk",
+      "tier": "Connector"
+    },
+    {
+      "id": "freshsales",
+      "label": "Freshsales",
+      "category": "crm",
+      "phrases": ["freshsales"],
+      "url": "https://viktor.com/integrations/freshsales",
+      "tier": "Connector"
+    },
+    {
+      "id": "freshservice",
+      "label": "Freshservice",
+      "category": "support",
+      "phrases": ["freshservice"],
+      "url": "https://viktor.com/integrations/freshservice",
+      "tier": "Connector"
+    },
+    {
+      "id": "front",
+      "label": "Front",
+      "category": "support",
+      "phrases": ["front app", "frontapp"],
+      "url": "https://viktor.com/integrations/front",
+      "tier": "Connector"
+    },
+    {
+      "id": "fullenrich",
+      "label": "FullEnrich",
+      "category": "outbound",
+      "phrases": ["fullenrich"],
+      "url": "https://viktor.com/integrations/fullenrich",
+      "tier": "Connector"
+    },
+    {
+      "id": "getresponse",
+      "label": "GetResponse",
+      "category": "marketing",
+      "phrases": ["getresponse"],
+      "url": "https://viktor.com/integrations/getresponse",
+      "tier": "Connector"
+    },
+    {
+      "id": "ghost-org-admin-api",
+      "label": "Ghost.org",
+      "category": "seo-web",
+      "phrases": ["ghost org"],
+      "url": "https://viktor.com/integrations/ghost-org-admin-api",
+      "tier": "Connector"
+    },
+    {
+      "id": "gitlab",
+      "label": "GitLab",
+      "category": "engineering",
+      "phrases": ["gitlab"],
+      "url": "https://viktor.com/integrations/gitlab",
+      "tier": "Connector"
+    },
+    {
+      "id": "godaddy",
+      "label": "GoDaddy",
+      "category": "other",
+      "phrases": ["godaddy"],
+      "url": "https://viktor.com/integrations/godaddy",
+      "tier": "Connector"
+    },
+    {
+      "id": "gong",
+      "label": "Gong",
+      "category": "meetings",
+      "phrases": ["gong"],
+      "url": "https://viktor.com/integrations/gong",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-ad-manager",
+      "label": "Google Ad Manager",
+      "category": "ads",
+      "phrases": ["google ad manager"],
+      "url": "https://viktor.com/integrations/google-ad-manager",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-analytics",
+      "label": "Google Analytics",
+      "category": "analytics",
+      "phrases": ["google analytics"],
+      "url": "https://viktor.com/integrations/google-analytics",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-appsheet",
+      "label": "Google Appsheet",
+      "category": "engineering",
+      "phrases": ["google appsheet"],
+      "url": "https://viktor.com/integrations/google-appsheet",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-bigquery",
+      "label": "Google BigQuery",
+      "category": "data",
+      "phrases": ["google bigquery"],
+      "url": "https://viktor.com/integrations/google-bigquery",
+      "tier": "OAuth"
+    },
+    {
+      "id": "google-calendar",
+      "label": "Google Calendar",
+      "category": "calendar",
+      "phrases": ["google calendar"],
+      "url": "https://viktor.com/integrations/google-calendar",
+      "tier": "OAuth"
+    },
+    {
+      "id": "google-chat",
+      "label": "Google Chat",
+      "category": "chat",
+      "phrases": ["google chat"],
+      "url": "https://viktor.com/integrations/google-chat",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-classroom",
+      "label": "Google Classroom",
+      "category": "hr",
+      "phrases": ["google classroom"],
+      "url": "https://viktor.com/integrations/google-classroom",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-cloud",
+      "label": "Google Cloud",
+      "category": "engineering",
+      "phrases": ["google cloud"],
+      "url": "https://viktor.com/integrations/google-cloud",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-contacts",
+      "label": "Google Contacts",
+      "category": "crm",
+      "phrases": ["google contacts"],
+      "url": "https://viktor.com/integrations/google-contacts",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-dialogflow",
+      "label": "Google Dialogflow",
+      "category": "other",
+      "phrases": ["google dialogflow"],
+      "url": "https://viktor.com/integrations/google-dialogflow",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-directory",
+      "label": "Google Directory",
+      "category": "hr",
+      "phrases": ["google directory"],
+      "url": "https://viktor.com/integrations/google-directory",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-forms",
+      "label": "Google Forms",
+      "category": "docs",
+      "phrases": ["google forms"],
+      "url": "https://viktor.com/integrations/google-forms",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-gemini",
+      "label": "Google Gemini",
+      "category": "content",
+      "phrases": ["google gemini"],
+      "url": "https://viktor.com/integrations/google-gemini",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-meet",
+      "label": "Google Meet",
+      "category": "meetings",
+      "phrases": ["google meet"],
+      "url": "https://viktor.com/integrations/google-meet",
+      "tier": "OAuth"
+    },
+    {
+      "id": "google-merchant-center",
+      "label": "Google Merchant Center",
+      "category": "ecommerce",
+      "phrases": ["google merchant center"],
+      "url": "https://viktor.com/integrations/google-merchant-center",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-photos",
+      "label": "Google Photos",
+      "category": "files",
+      "phrases": ["google photos"],
+      "url": "https://viktor.com/integrations/google-photos",
+      "tier": "OAuth"
+    },
+    {
+      "id": "google-search-console",
+      "label": "Google Search Console",
+      "category": "seo-web",
+      "phrases": ["google search console"],
+      "url": "https://viktor.com/integrations/google-search-console",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-slides",
+      "label": "Google Slides",
+      "category": "docs",
+      "phrases": ["google slides"],
+      "url": "https://viktor.com/integrations/google-slides",
+      "tier": "OAuth"
+    },
+    {
+      "id": "google-tag-manager",
+      "label": "Google Tag Manager",
+      "category": "seo-web",
+      "phrases": ["google tag manager"],
+      "url": "https://viktor.com/integrations/google-tag-manager",
+      "tier": "Connector"
+    },
+    {
+      "id": "google-tasks",
+      "label": "Google Tasks",
+      "category": "project-management",
+      "phrases": ["google tasks"],
+      "url": "https://viktor.com/integrations/google-tasks",
+      "tier": "OAuth"
+    },
+    {
+      "id": "google-vertex-ai",
+      "label": "Google Vertex AI",
+      "category": "ai",
+      "phrases": ["google vertex ai"],
+      "url": "https://viktor.com/integrations/google-vertex-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "gorgias",
+      "label": "Gorgias",
+      "category": "support",
+      "phrases": ["gorgias"],
+      "url": "https://viktor.com/integrations/gorgias",
+      "tier": "OAuth"
+    },
+    {
+      "id": "grafana",
+      "label": "Grafana",
+      "category": "bi",
+      "phrases": ["grafana"],
+      "url": "https://viktor.com/integrations/grafana",
+      "tier": "Connector"
+    },
+    {
+      "id": "grain",
+      "label": "Grain",
+      "category": "meetings",
+      "phrases": ["grain com", "grain recorder"],
+      "url": "https://viktor.com/integrations/grain",
+      "tier": "Connector"
+    },
+    {
+      "id": "greenhouse",
+      "label": "Greenhouse",
+      "category": "recruiting",
+      "phrases": ["greenhouse ats", "greenhouse hiring"],
+      "url": "https://viktor.com/integrations/greenhouse",
+      "tier": "Connector"
+    },
+    {
+      "id": "groq-cloud",
+      "label": "Groq Cloud",
+      "category": "ai",
+      "phrases": ["groq cloud"],
+      "url": "https://viktor.com/integrations/groq-cloud",
+      "tier": "Connector"
+    },
+    {
+      "id": "gtmetrix",
+      "label": "GTmetrix",
+      "category": "seo-web",
+      "phrases": ["gtmetrix"],
+      "url": "https://viktor.com/integrations/gtmetrix",
+      "tier": "Connector"
+    },
+    {
+      "id": "guru",
+      "label": "Guru",
+      "category": "docs",
+      "phrases": ["guru wiki", "getguru"],
+      "url": "https://viktor.com/integrations/guru",
+      "tier": "Connector"
+    },
+    {
+      "id": "happy-scribe",
+      "label": "Happy Scribe",
+      "category": "meetings",
+      "phrases": ["happy scribe"],
+      "url": "https://viktor.com/integrations/happy-scribe",
+      "tier": "Connector"
+    },
+    {
+      "id": "harpa-ai",
+      "label": "HARPA AI",
+      "category": "ai",
+      "phrases": ["harpa ai"],
+      "url": "https://viktor.com/integrations/harpa-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "harvest",
+      "label": "Harvest",
+      "category": "time-tracking",
+      "phrases": ["harvest app", "harvest time tracking"],
+      "url": "https://viktor.com/integrations/harvest",
+      "tier": "Connector"
+    },
+    {
+      "id": "heartbeat",
+      "label": "Heartbeat",
+      "category": "other",
+      "phrases": ["heartbeat chat"],
+      "url": "https://viktor.com/integrations/heartbeat",
+      "tier": "Connector"
+    },
+    {
+      "id": "helpdocs",
+      "label": "HelpDocs",
+      "category": "docs",
+      "phrases": ["helpdocs"],
+      "url": "https://viktor.com/integrations/helpdocs",
+      "tier": "Connector"
+    },
+    {
+      "id": "helpspot",
+      "label": "HelpSpot",
+      "category": "support",
+      "phrases": ["helpspot"],
+      "url": "https://viktor.com/integrations/helpspot",
+      "tier": "Connector"
+    },
+    {
+      "id": "hex",
+      "label": "Hex",
+      "category": "bi",
+      "phrases": ["hex"],
+      "url": "https://viktor.com/integrations/hex",
+      "tier": "Connector"
+    },
+    {
+      "id": "heygen",
+      "label": "HeyGen",
+      "category": "design",
+      "phrases": ["heygen"],
+      "url": "https://viktor.com/integrations/heygen",
+      "tier": "Connector"
+    },
+    {
+      "id": "highlevel",
+      "label": "HighLevel",
+      "category": "crm",
+      "phrases": ["highlevel"],
+      "url": "https://viktor.com/integrations/highlevel",
+      "tier": "Connector"
+    },
+    {
+      "id": "hive",
+      "label": "Hive",
+      "category": "project-management",
+      "phrases": ["hive app"],
+      "url": "https://viktor.com/integrations/hive",
+      "tier": "Connector"
+    },
+    {
+      "id": "hiver",
+      "label": "Hiver",
+      "category": "support",
+      "phrases": ["hiver"],
+      "url": "https://viktor.com/integrations/hiver",
+      "tier": "Connector"
+    },
+    {
+      "id": "holded",
+      "label": "Holded",
+      "category": "accounting",
+      "phrases": ["holded"],
+      "url": "https://viktor.com/integrations/holded",
+      "tier": "Connector"
+    },
+    {
+      "id": "hookdeck",
+      "label": "Hookdeck",
+      "category": "engineering",
+      "phrases": ["hookdeck"],
+      "url": "https://viktor.com/integrations/hookdeck",
+      "tier": "Connector"
+    },
+    {
+      "id": "hootsuite",
+      "label": "Hootsuite",
+      "category": "social",
+      "phrases": ["hootsuite"],
+      "url": "https://viktor.com/integrations/hootsuite",
+      "tier": "Connector"
+    },
+    {
+      "id": "hostaway",
+      "label": "Hostaway",
+      "category": "field-ops",
+      "phrases": ["hostaway"],
+      "url": "https://viktor.com/integrations/hostaway",
+      "tier": "Connector"
+    },
+    {
+      "id": "hotmart",
+      "label": "Hotmart",
+      "category": "payments",
+      "phrases": ["hotmart"],
+      "url": "https://viktor.com/integrations/hotmart",
+      "tier": "Connector"
+    },
+    {
+      "id": "hubstaff",
+      "label": "Hubstaff",
+      "category": "time-tracking",
+      "phrases": ["hubstaff"],
+      "url": "https://viktor.com/integrations/hubstaff",
+      "tier": "Connector"
+    },
+    {
+      "id": "hugging-face",
+      "label": "Hugging Face",
+      "category": "hr",
+      "phrases": ["hugging face"],
+      "url": "https://viktor.com/integrations/hugging-face",
+      "tier": "Connector"
+    },
+    {
+      "id": "hunter",
+      "label": "Hunter",
+      "category": "outbound",
+      "phrases": ["hunter io"],
+      "url": "https://viktor.com/integrations/hunter",
+      "tier": "Connector"
+    },
+    {
+      "id": "hyros",
+      "label": "Hyros",
+      "category": "ads",
+      "phrases": ["hyros"],
+      "url": "https://viktor.com/integrations/hyros",
+      "tier": "Connector"
+    },
+    {
+      "id": "ical",
+      "label": "iCal",
+      "category": "calendar",
+      "phrases": ["ical"],
+      "url": "https://viktor.com/integrations/ical",
+      "tier": "Connector"
+    },
+    {
+      "id": "icontact",
+      "label": "iContact",
+      "category": "marketing",
+      "phrases": ["icontact"],
+      "url": "https://viktor.com/integrations/icontact",
+      "tier": "Connector"
+    },
+    {
+      "id": "icypeas",
+      "label": "Icypeas",
+      "category": "outbound",
+      "phrases": ["icypeas"],
+      "url": "https://viktor.com/integrations/icypeas",
+      "tier": "Connector"
+    },
+    {
+      "id": "ifttt",
+      "label": "IFTTT",
+      "category": "engineering",
+      "phrases": ["ifttt"],
+      "url": "https://viktor.com/integrations/ifttt",
+      "tier": "Connector"
+    },
+    {
+      "id": "infinity",
+      "label": "Infinity",
+      "category": "productivity",
+      "phrases": ["infinity app"],
+      "url": "https://viktor.com/integrations/infinity",
+      "tier": "Connector"
+    },
+    {
+      "id": "instantly",
+      "label": "Instantly",
+      "category": "outbound",
+      "phrases": ["instantly ai"],
+      "url": "https://viktor.com/integrations/instantly",
+      "tier": "Connector"
+    },
+    {
+      "id": "intercom",
+      "label": "Intercom",
+      "category": "support",
+      "phrases": ["intercom"],
+      "url": "https://viktor.com/integrations/intercom",
+      "tier": "Connector"
+    },
+    {
+      "id": "ironclad",
+      "label": "Ironclad",
+      "category": "e-signature",
+      "phrases": ["ironclad"],
+      "url": "https://viktor.com/integrations/ironclad",
+      "tier": "Connector"
+    },
+    {
+      "id": "jibble",
+      "label": "Jibble",
+      "category": "time-tracking",
+      "phrases": ["jibble"],
+      "url": "https://viktor.com/integrations/jibble",
+      "tier": "Connector"
+    },
+    {
+      "id": "jira-service-desk",
+      "label": "Jira Service Desk",
+      "category": "support",
+      "phrases": ["jira service desk"],
+      "url": "https://viktor.com/integrations/jira-service-desk",
+      "tier": "Connector"
+    },
+    {
+      "id": "jobnimbus",
+      "label": "Jobnimbus",
+      "category": "field-ops",
+      "phrases": ["jobnimbus"],
+      "url": "https://viktor.com/integrations/jobnimbus",
+      "tier": "Connector"
+    },
+    {
+      "id": "jotform",
+      "label": "Jotform",
+      "category": "docs",
+      "phrases": ["jotform"],
+      "url": "https://viktor.com/integrations/jotform",
+      "tier": "Connector"
+    },
+    {
+      "id": "judge-me",
+      "label": "Judge.me",
+      "category": "support",
+      "phrases": ["judge me"],
+      "url": "https://viktor.com/integrations/judge-me",
+      "tier": "Connector"
+    },
+    {
+      "id": "justcall",
+      "label": "JustCall",
+      "category": "phone-sms",
+      "phrases": ["justcall"],
+      "url": "https://viktor.com/integrations/justcall",
+      "tier": "Connector"
+    },
+    {
+      "id": "kanban-tool",
+      "label": "Kanban Tool",
+      "category": "project-management",
+      "phrases": ["kanban tool"],
+      "url": "https://viktor.com/integrations/kanban-tool",
+      "tier": "Connector"
+    },
+    {
+      "id": "keap-infusionsoft",
+      "label": "Keap (Infusionsoft)",
+      "category": "crm",
+      "phrases": ["keap", "infusionsoft"],
+      "url": "https://viktor.com/integrations/keap-infusionsoft",
+      "tier": "Connector"
+    },
+    {
+      "id": "klaviyo",
+      "label": "Klaviyo",
+      "category": "marketing",
+      "phrases": ["klaviyo"],
+      "url": "https://viktor.com/integrations/klaviyo",
+      "tier": "Connector"
+    },
+    {
+      "id": "klipfolio",
+      "label": "Klipfolio",
+      "category": "bi",
+      "phrases": ["klipfolio"],
+      "url": "https://viktor.com/integrations/klipfolio",
+      "tier": "Connector"
+    },
+    {
+      "id": "knack",
+      "label": "Knack",
+      "category": "spreadsheets",
+      "phrases": ["knack"],
+      "url": "https://viktor.com/integrations/knack",
+      "tier": "Connector"
+    },
+    {
+      "id": "kustomer",
+      "label": "Kustomer",
+      "category": "support",
+      "phrases": ["kustomer"],
+      "url": "https://viktor.com/integrations/kustomer",
+      "tier": "Connector"
+    },
+    {
+      "id": "langfuse",
+      "label": "Langfuse",
+      "category": "engineering",
+      "phrases": ["langfuse"],
+      "url": "https://viktor.com/integrations/langfuse",
+      "tier": "Connector"
+    },
+    {
+      "id": "launchdarkly",
+      "label": "LaunchDarkly",
+      "category": "engineering",
+      "phrases": ["launchdarkly"],
+      "url": "https://viktor.com/integrations/launchdarkly",
+      "tier": "Connector"
+    },
+    {
+      "id": "lawmatics",
+      "label": "Lawmatics",
+      "category": "legal",
+      "phrases": ["lawmatics"],
+      "url": "https://viktor.com/integrations/lawmatics",
+      "tier": "Connector"
+    },
+    {
+      "id": "lemlist",
+      "label": "lemlist",
+      "category": "outbound",
+      "phrases": ["lemlist"],
+      "url": "https://viktor.com/integrations/lemlist",
+      "tier": "Connector"
+    },
+    {
+      "id": "lemon-squeezy",
+      "label": "Lemon Squeezy",
+      "category": "payments",
+      "phrases": ["lemon squeezy"],
+      "url": "https://viktor.com/integrations/lemon-squeezy",
+      "tier": "Connector"
+    },
+    {
+      "id": "leonardo-ai",
+      "label": "Leonardo AI",
+      "category": "design",
+      "phrases": ["leonardo ai"],
+      "url": "https://viktor.com/integrations/leonardo-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "lever",
+      "label": "Lever",
+      "category": "recruiting",
+      "phrases": ["lever ats", "lever hiring"],
+      "url": "https://viktor.com/integrations/lever",
+      "tier": "Connector"
+    },
+    {
+      "id": "lightspeed-ecom-c-series",
+      "label": "Lightspeed eCom (C-Series)",
+      "category": "ecommerce",
+      "phrases": ["lightspeed ecom", "c-series"],
+      "url": "https://viktor.com/integrations/lightspeed-ecom-c-series",
+      "tier": "Connector"
+    },
+    {
+      "id": "limitless-ai",
+      "label": "Limitless.ai",
+      "category": "meetings",
+      "phrases": ["limitless ai", "limitless"],
+      "url": "https://viktor.com/integrations/limitless-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "limoexpress",
+      "label": "LimoExpress",
+      "category": "field-ops",
+      "phrases": ["limoexpress"],
+      "url": "https://viktor.com/integrations/limoexpress",
+      "tier": "Connector"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "category": "social",
+      "phrases": ["linkedin"],
+      "url": "https://viktor.com/integrations/linkedin",
+      "tier": "Connector"
+    },
+    {
+      "id": "linkedin-ads",
+      "label": "LinkedIn Ads",
+      "category": "ads",
+      "phrases": ["linkedin ads"],
+      "url": "https://viktor.com/integrations/linkedin-ads",
+      "tier": "Connector"
+    },
+    {
+      "id": "linkupapi-for-linkedin",
+      "label": "LinkupAPI for LinkedIn",
+      "category": "outbound",
+      "phrases": ["linkupapi for linkedin"],
+      "url": "https://viktor.com/integrations/linkupapi-for-linkedin",
+      "tier": "Connector"
+    },
+    {
+      "id": "liveagent",
+      "label": "LiveAgent",
+      "category": "support",
+      "phrases": ["liveagent"],
+      "url": "https://viktor.com/integrations/liveagent",
+      "tier": "Connector"
+    },
+    {
+      "id": "lob",
+      "label": "Lob",
+      "category": "engineering",
+      "phrases": ["lob com"],
+      "url": "https://viktor.com/integrations/lob",
+      "tier": "Connector"
+    },
+    {
+      "id": "loop-returns",
+      "label": "Loop Returns",
+      "category": "logistics",
+      "phrases": ["loop returns"],
+      "url": "https://viktor.com/integrations/loop-returns",
+      "tier": "Connector"
+    },
+    {
+      "id": "loops-so",
+      "label": "Loops.so",
+      "category": "marketing",
+      "phrases": ["loops so"],
+      "url": "https://viktor.com/integrations/loops-so",
+      "tier": "Connector"
+    },
+    {
+      "id": "lusha",
+      "label": "Lusha",
+      "category": "outbound",
+      "phrases": ["lusha"],
+      "url": "https://viktor.com/integrations/lusha",
+      "tier": "Connector"
+    },
+    {
+      "id": "mailchimp",
+      "label": "Mailchimp",
+      "category": "marketing",
+      "phrases": ["mailchimp"],
+      "url": "https://viktor.com/integrations/mailchimp",
+      "tier": "Connector"
+    },
+    {
+      "id": "mailerlite",
+      "label": "MailerLite",
+      "category": "marketing",
+      "phrases": ["mailerlite"],
+      "url": "https://viktor.com/integrations/mailerlite",
+      "tier": "Connector"
+    },
+    {
+      "id": "mailgun",
+      "label": "Mailgun",
+      "category": "marketing",
+      "phrases": ["mailgun"],
+      "url": "https://viktor.com/integrations/mailgun",
+      "tier": "Connector"
+    },
+    {
+      "id": "mailjet",
+      "label": "Mailjet",
+      "category": "marketing",
+      "phrases": ["mailjet"],
+      "url": "https://viktor.com/integrations/mailjet",
+      "tier": "Connector"
+    },
+    {
+      "id": "manychat",
+      "label": "ManyChat",
+      "category": "marketing",
+      "phrases": ["manychat"],
+      "url": "https://viktor.com/integrations/manychat",
+      "tier": "Connector"
+    },
+    {
+      "id": "mastodon",
+      "label": "Mastodon",
+      "category": "social",
+      "phrases": ["mastodon"],
+      "url": "https://viktor.com/integrations/mastodon",
+      "tier": "Connector"
+    },
+    {
+      "id": "mautic",
+      "label": "Mautic",
+      "category": "marketing",
+      "phrases": ["mautic"],
+      "url": "https://viktor.com/integrations/mautic",
+      "tier": "Connector"
+    },
+    {
+      "id": "meistertask",
+      "label": "MeisterTask",
+      "category": "project-management",
+      "phrases": ["meistertask"],
+      "url": "https://viktor.com/integrations/meistertask",
+      "tier": "Connector"
+    },
+    {
+      "id": "mem",
+      "label": "Mem",
+      "category": "docs",
+      "phrases": ["mem ai"],
+      "url": "https://viktor.com/integrations/mem",
+      "tier": "Connector"
+    },
+    {
+      "id": "memberstack",
+      "label": "Memberstack",
+      "category": "payments",
+      "phrases": ["memberstack"],
+      "url": "https://viktor.com/integrations/memberstack",
+      "tier": "Connector"
+    },
+    {
+      "id": "mercury",
+      "label": "Mercury",
+      "category": "payments",
+      "phrases": ["mercury bank"],
+      "url": "https://viktor.com/integrations/mercury",
+      "tier": "Connector"
+    },
+    {
+      "id": "metabase",
+      "label": "Metabase",
+      "category": "bi",
+      "phrases": ["metabase"],
+      "url": "https://viktor.com/integrations/metabase",
+      "tier": "Connector"
+    },
+    {
+      "id": "metricool",
+      "label": "Metricool",
+      "category": "social",
+      "phrases": ["metricool"],
+      "url": "https://viktor.com/integrations/metricool",
+      "tier": "Connector"
+    },
+    {
+      "id": "mews",
+      "label": "Mews",
+      "category": "field-ops",
+      "phrases": ["mews"],
+      "url": "https://viktor.com/integrations/mews",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-365",
+      "label": "Microsoft 365",
+      "category": "data",
+      "phrases": ["microsoft 365"],
+      "url": "https://viktor.com/integrations/microsoft-365",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-365-planner",
+      "label": "Microsoft 365 Planner",
+      "category": "project-management",
+      "phrases": ["microsoft 365 planner"],
+      "url": "https://viktor.com/integrations/microsoft-365-planner",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-bookings",
+      "label": "Microsoft Bookings",
+      "category": "calendar",
+      "phrases": ["microsoft bookings"],
+      "url": "https://viktor.com/integrations/microsoft-bookings",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-dynamics-365-sales",
+      "label": "Microsoft Dynamics 365 Sales",
+      "category": "crm",
+      "phrases": ["microsoft dynamics 365 sales"],
+      "url": "https://viktor.com/integrations/microsoft-dynamics-365-sales",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-entra-id",
+      "label": "Microsoft Entra ID",
+      "category": "hr",
+      "phrases": ["microsoft entra id"],
+      "url": "https://viktor.com/integrations/microsoft-entra-id",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-excel",
+      "label": "Microsoft Excel",
+      "category": "spreadsheets",
+      "phrases": ["microsoft excel"],
+      "url": "https://viktor.com/integrations/microsoft-excel",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-onenote",
+      "label": "Microsoft OneNote",
+      "category": "docs",
+      "phrases": ["microsoft onenote"],
+      "url": "https://viktor.com/integrations/microsoft-onenote",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-outlook-calendar",
+      "label": "Microsoft Outlook Calendar",
+      "category": "calendar",
+      "phrases": ["microsoft outlook calendar"],
+      "url": "https://viktor.com/integrations/microsoft-outlook-calendar",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-outlook-email",
+      "label": "Microsoft Outlook Email",
+      "category": "email",
+      "phrases": ["microsoft outlook email"],
+      "url": "https://viktor.com/integrations/microsoft-outlook-email",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-power-bi",
+      "label": "Microsoft Power BI",
+      "category": "bi",
+      "phrases": ["microsoft power bi"],
+      "url": "https://viktor.com/integrations/microsoft-power-bi",
+      "tier": "Connector"
+    },
+    {
+      "id": "microsoft-teams",
+      "label": "Microsoft Teams",
+      "category": "chat",
+      "phrases": ["microsoft teams"],
+      "url": "https://viktor.com/integrations/microsoft-teams",
+      "tier": "Chat surface (page has no catalog record)"
+    },
+    {
+      "id": "microsoft-to-do",
+      "label": "Microsoft To Do",
+      "category": "project-management",
+      "phrases": ["microsoft to do"],
+      "url": "https://viktor.com/integrations/microsoft-to-do",
+      "tier": "Connector"
+    },
+    {
+      "id": "mindbody",
+      "label": "Mindbody",
+      "category": "field-ops",
+      "phrases": ["mindbody"],
+      "url": "https://viktor.com/integrations/mindbody",
+      "tier": "Connector"
+    },
+    {
+      "id": "miro",
+      "label": "Miro",
+      "category": "docs",
+      "phrases": ["miro"],
+      "url": "https://viktor.com/integrations/miro",
+      "tier": "OAuth"
+    },
+    {
+      "id": "missive",
+      "label": "Missive",
+      "category": "email",
+      "phrases": ["missive app"],
+      "url": "https://viktor.com/integrations/missive",
+      "tier": "Connector"
+    },
+    {
+      "id": "mistral-ai",
+      "label": "Mistral AI",
+      "category": "ai",
+      "phrases": ["mistral ai"],
+      "url": "https://viktor.com/integrations/mistral-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "mixpanel",
+      "label": "Mixpanel",
+      "category": "analytics",
+      "phrases": ["mixpanel"],
+      "url": "https://viktor.com/integrations/mixpanel",
+      "tier": "Connector"
+    },
+    {
+      "id": "mode",
+      "label": "Mode",
+      "category": "bi",
+      "phrases": ["mode analytics"],
+      "url": "https://viktor.com/integrations/mode",
+      "tier": "Connector"
+    },
+    {
+      "id": "moneybird",
+      "label": "Moneybird",
+      "category": "accounting",
+      "phrases": ["moneybird"],
+      "url": "https://viktor.com/integrations/moneybird",
+      "tier": "Connector"
+    },
+    {
+      "id": "mongodb",
+      "label": "MongoDB",
+      "category": "data",
+      "phrases": ["mongodb"],
+      "url": "https://viktor.com/integrations/mongodb",
+      "tier": "Connector"
+    },
+    {
+      "id": "monta",
+      "label": "Monta",
+      "category": "logistics",
+      "phrases": ["monta"],
+      "url": "https://viktor.com/integrations/monta",
+      "tier": "Connector"
+    },
+    {
+      "id": "moodle",
+      "label": "Moodle",
+      "category": "hr",
+      "phrases": ["moodle"],
+      "url": "https://viktor.com/integrations/moodle",
+      "tier": "Connector"
+    },
+    {
+      "id": "moosend",
+      "label": "Moosend",
+      "category": "marketing",
+      "phrases": ["moosend"],
+      "url": "https://viktor.com/integrations/moosend",
+      "tier": "Connector"
+    },
+    {
+      "id": "motion",
+      "label": "Motion",
+      "category": "project-management",
+      "phrases": ["motion app", "usemotion"],
+      "url": "https://viktor.com/integrations/motion",
+      "tier": "Connector"
+    },
+    {
+      "id": "mural",
+      "label": "Mural",
+      "category": "docs",
+      "phrases": ["mural board"],
+      "url": "https://viktor.com/integrations/mural",
+      "tier": "Connector"
+    },
+    {
+      "id": "mysql",
+      "label": "MySQL",
+      "category": "data",
+      "phrases": ["mysql"],
+      "url": "https://viktor.com/integrations/mysql",
+      "tier": "Connector"
+    },
+    {
+      "id": "nango",
+      "label": "Nango",
+      "category": "engineering",
+      "phrases": ["nango"],
+      "url": "https://viktor.com/integrations/nango",
+      "tier": "Connector"
+    },
+    {
+      "id": "nationbuilder",
+      "label": "NationBuilder",
+      "category": "marketing",
+      "phrases": ["nationbuilder"],
+      "url": "https://viktor.com/integrations/nationbuilder",
+      "tier": "Connector"
+    },
+    {
+      "id": "netlify",
+      "label": "Netlify",
+      "category": "engineering",
+      "phrases": ["netlify"],
+      "url": "https://viktor.com/integrations/netlify",
+      "tier": "Connector"
+    },
+    {
+      "id": "neuronwriter",
+      "label": "NEURONWriter",
+      "category": "seo-web",
+      "phrases": ["neuronwriter"],
+      "url": "https://viktor.com/integrations/neuronwriter",
+      "tier": "Connector"
+    },
+    {
+      "id": "new-relic",
+      "label": "New Relic",
+      "category": "engineering",
+      "phrases": ["new relic"],
+      "url": "https://viktor.com/integrations/new-relic",
+      "tier": "Connector"
+    },
+    {
+      "id": "nextcloud",
+      "label": "Nextcloud",
+      "category": "files",
+      "phrases": ["nextcloud"],
+      "url": "https://viktor.com/integrations/nextcloud",
+      "tier": "Connector"
+    },
+    {
+      "id": "ngrok",
+      "label": "ngrok",
+      "category": "engineering",
+      "phrases": ["ngrok"],
+      "url": "https://viktor.com/integrations/ngrok",
+      "tier": "Connector"
+    },
+    {
+      "id": "nifty",
+      "label": "Nifty",
+      "category": "project-management",
+      "phrases": ["niftypm", "nifty pm"],
+      "url": "https://viktor.com/integrations/nifty",
+      "tier": "Connector"
+    },
+    {
+      "id": "nuclino",
+      "label": "Nuclino",
+      "category": "docs",
+      "phrases": ["nuclino"],
+      "url": "https://viktor.com/integrations/nuclino",
+      "tier": "Connector"
+    },
+    {
+      "id": "nutshell",
+      "label": "Nutshell",
+      "category": "crm",
+      "phrases": ["nutshell crm"],
+      "url": "https://viktor.com/integrations/nutshell",
+      "tier": "Connector"
+    },
+    {
+      "id": "oanda",
+      "label": "OANDA",
+      "category": "crm",
+      "phrases": ["oanda"],
+      "url": "https://viktor.com/integrations/oanda",
+      "tier": "Connector"
+    },
+    {
+      "id": "odoo",
+      "label": "Odoo",
+      "category": "crm",
+      "phrases": ["odoo"],
+      "url": "https://viktor.com/integrations/odoo",
+      "tier": "Connector"
+    },
+    {
+      "id": "offorte",
+      "label": "Offorte",
+      "category": "e-signature",
+      "phrases": ["offorte"],
+      "url": "https://viktor.com/integrations/offorte",
+      "tier": "Connector"
+    },
+    {
+      "id": "ollama",
+      "label": "Ollama",
+      "category": "ai",
+      "phrases": ["ollama"],
+      "url": "https://viktor.com/integrations/ollama",
+      "tier": "Connector"
+    },
+    {
+      "id": "omnisend",
+      "label": "Omnisend",
+      "category": "ecommerce",
+      "phrases": ["omnisend"],
+      "url": "https://viktor.com/integrations/omnisend",
+      "tier": "Connector"
+    },
+    {
+      "id": "onesignal-rest-api",
+      "label": "OneSignal",
+      "category": "chat",
+      "phrases": ["onesignal"],
+      "url": "https://viktor.com/integrations/onesignal-rest-api",
+      "tier": "Connector"
+    },
+    {
+      "id": "onlinecheckwriter",
+      "label": "OnlineCheckWriter",
+      "category": "payments",
+      "phrases": ["onlinecheckwriter"],
+      "url": "https://viktor.com/integrations/onlinecheckwriter",
+      "tier": "Connector"
+    },
+    {
+      "id": "ontraport",
+      "label": "Ontraport",
+      "category": "crm",
+      "phrases": ["ontraport"],
+      "url": "https://viktor.com/integrations/ontraport",
+      "tier": "Connector"
+    },
+    {
+      "id": "openai-chatgpt",
+      "label": "OpenAI (ChatGPT)",
+      "category": "ai",
+      "phrases": ["openai", "chatgpt"],
+      "url": "https://viktor.com/integrations/openai-chatgpt",
+      "tier": "Connector"
+    },
+    {
+      "id": "openrouter",
+      "label": "OpenRouter",
+      "category": "ai",
+      "phrases": ["openrouter"],
+      "url": "https://viktor.com/integrations/openrouter",
+      "tier": "Connector"
+    },
+    {
+      "id": "oracle-cloud-infrastructure",
+      "label": "Oracle Cloud Infrastructure",
+      "category": "engineering",
+      "phrases": ["oracle cloud infrastructure"],
+      "url": "https://viktor.com/integrations/oracle-cloud-infrastructure",
+      "tier": "Connector"
+    },
+    {
+      "id": "orderspace",
+      "label": "Orderspace",
+      "category": "other",
+      "phrases": ["orderspace"],
+      "url": "https://viktor.com/integrations/orderspace",
+      "tier": "Connector"
+    },
+    {
+      "id": "outlook",
+      "label": "Outlook",
+      "category": "email",
+      "phrases": ["outlook"],
+      "url": "https://viktor.com/integrations/outlook",
+      "tier": "OAuth"
+    },
+    {
+      "id": "outscraper",
+      "label": "Outscraper",
+      "category": "outbound",
+      "phrases": ["outscraper"],
+      "url": "https://viktor.com/integrations/outscraper",
+      "tier": "Connector"
+    },
+    {
+      "id": "overloop",
+      "label": "Overloop",
+      "category": "outbound",
+      "phrases": ["overloop"],
+      "url": "https://viktor.com/integrations/overloop",
+      "tier": "Connector"
+    },
+    {
+      "id": "paazl",
+      "label": "Paazl",
+      "category": "logistics",
+      "phrases": ["paazl"],
+      "url": "https://viktor.com/integrations/paazl",
+      "tier": "Connector"
+    },
+    {
+      "id": "paddle",
+      "label": "Paddle",
+      "category": "payments",
+      "phrases": ["paddle billing", "paddle com"],
+      "url": "https://viktor.com/integrations/paddle",
+      "tier": "Connector"
+    },
+    {
+      "id": "pagerduty",
+      "label": "PagerDuty",
+      "category": "engineering",
+      "phrases": ["pagerduty"],
+      "url": "https://viktor.com/integrations/pagerduty",
+      "tier": "Connector"
+    },
+    {
+      "id": "pandadoc",
+      "label": "PandaDoc",
+      "category": "e-signature",
+      "phrases": ["pandadoc"],
+      "url": "https://viktor.com/integrations/pandadoc",
+      "tier": "Connector"
+    },
+    {
+      "id": "payhip",
+      "label": "Payhip",
+      "category": "payments",
+      "phrases": ["payhip"],
+      "url": "https://viktor.com/integrations/payhip",
+      "tier": "Connector"
+    },
+    {
+      "id": "paystack",
+      "label": "Paystack",
+      "category": "payments",
+      "phrases": ["paystack"],
+      "url": "https://viktor.com/integrations/paystack",
+      "tier": "Connector"
+    },
+    {
+      "id": "pcloud",
+      "label": "pCloud",
+      "category": "files",
+      "phrases": ["pcloud"],
+      "url": "https://viktor.com/integrations/pcloud",
+      "tier": "Connector"
+    },
+    {
+      "id": "pdf-co",
+      "label": "PDF.co",
+      "category": "productivity",
+      "phrases": ["pdf co"],
+      "url": "https://viktor.com/integrations/pdf-co",
+      "tier": "Connector"
+    },
+    {
+      "id": "pdffiller",
+      "label": "pdfFiller",
+      "category": "e-signature",
+      "phrases": ["pdffiller"],
+      "url": "https://viktor.com/integrations/pdffiller",
+      "tier": "Connector"
+    },
+    {
+      "id": "pennylane",
+      "label": "Pennylane",
+      "category": "accounting",
+      "phrases": ["pennylane"],
+      "url": "https://viktor.com/integrations/pennylane",
+      "tier": "Connector"
+    },
+    {
+      "id": "people-data-labs",
+      "label": "People Data Labs",
+      "category": "outbound",
+      "phrases": ["people data labs"],
+      "url": "https://viktor.com/integrations/people-data-labs",
+      "tier": "Connector"
+    },
+    {
+      "id": "perplexity",
+      "label": "Perplexity",
+      "category": "ai",
+      "phrases": ["perplexity"],
+      "url": "https://viktor.com/integrations/perplexity",
+      "tier": "Connector"
+    },
+    {
+      "id": "pexels",
+      "label": "Pexels",
+      "category": "design",
+      "phrases": ["pexels"],
+      "url": "https://viktor.com/integrations/pexels",
+      "tier": "Connector"
+    },
+    {
+      "id": "phantombuster",
+      "label": "Phantombuster",
+      "category": "outbound",
+      "phrases": ["phantombuster"],
+      "url": "https://viktor.com/integrations/phantombuster",
+      "tier": "Connector"
+    },
+    {
+      "id": "phoneburner",
+      "label": "PhoneBurner",
+      "category": "phone-sms",
+      "phrases": ["phoneburner"],
+      "url": "https://viktor.com/integrations/phoneburner",
+      "tier": "Connector"
+    },
+    {
+      "id": "picqer",
+      "label": "Picqer",
+      "category": "logistics",
+      "phrases": ["picqer"],
+      "url": "https://viktor.com/integrations/picqer",
+      "tier": "Connector"
+    },
+    {
+      "id": "pinecone",
+      "label": "Pinecone",
+      "category": "data",
+      "phrases": ["pinecone"],
+      "url": "https://viktor.com/integrations/pinecone",
+      "tier": "Connector"
+    },
+    {
+      "id": "pinterest",
+      "label": "Pinterest",
+      "category": "social",
+      "phrases": ["pinterest"],
+      "url": "https://viktor.com/integrations/pinterest",
+      "tier": "Connector"
+    },
+    {
+      "id": "pipedrive",
+      "label": "Pipedrive",
+      "category": "crm",
+      "phrases": ["pipedrive"],
+      "url": "https://viktor.com/integrations/pipedrive",
+      "tier": "Connector"
+    },
+    {
+      "id": "pipefy",
+      "label": "Pipefy",
+      "category": "project-management",
+      "phrases": ["pipefy"],
+      "url": "https://viktor.com/integrations/pipefy",
+      "tier": "Connector"
+    },
+    {
+      "id": "pipeline",
+      "label": "Pipeline",
+      "category": "crm",
+      "phrases": ["pipeline crm"],
+      "url": "https://viktor.com/integrations/pipeline",
+      "tier": "Connector"
+    },
+    {
+      "id": "plaid",
+      "label": "Plaid",
+      "category": "payments",
+      "phrases": ["plaid api"],
+      "url": "https://viktor.com/integrations/plaid",
+      "tier": "Connector"
+    },
+    {
+      "id": "plain",
+      "label": "Plain",
+      "category": "support",
+      "phrases": ["plain com"],
+      "url": "https://viktor.com/integrations/plain",
+      "tier": "Connector"
+    },
+    {
+      "id": "planview-leankit",
+      "label": "Planview Leankit",
+      "category": "project-management",
+      "phrases": ["leankit"],
+      "url": "https://viktor.com/integrations/planview-leankit",
+      "tier": "Connector"
+    },
+    {
+      "id": "plecto",
+      "label": "Plecto",
+      "category": "bi",
+      "phrases": ["plecto"],
+      "url": "https://viktor.com/integrations/plecto",
+      "tier": "Connector"
+    },
+    {
+      "id": "plentyone",
+      "label": "PlentyONE",
+      "category": "logistics",
+      "phrases": ["plentyone"],
+      "url": "https://viktor.com/integrations/plentyone",
+      "tier": "Connector"
+    },
+    {
+      "id": "podio",
+      "label": "Podio",
+      "category": "project-management",
+      "phrases": ["podio"],
+      "url": "https://viktor.com/integrations/podio",
+      "tier": "Connector"
+    },
+    {
+      "id": "polar",
+      "label": "Polar",
+      "category": "payments",
+      "phrases": ["polar sh"],
+      "url": "https://viktor.com/integrations/polar",
+      "tier": "Connector"
+    },
+    {
+      "id": "postgresql",
+      "label": "PostgreSQL",
+      "category": "data",
+      "phrases": ["postgresql"],
+      "url": "https://viktor.com/integrations/postgresql",
+      "tier": "Connector"
+    },
+    {
+      "id": "postman",
+      "label": "Postman",
+      "category": "engineering",
+      "phrases": ["postman api"],
+      "url": "https://viktor.com/integrations/postman",
+      "tier": "Connector"
+    },
+    {
+      "id": "postmark",
+      "label": "Postmark",
+      "category": "ecommerce",
+      "phrases": ["postmark"],
+      "url": "https://viktor.com/integrations/postmark",
+      "tier": "Connector"
+    },
+    {
+      "id": "printavo",
+      "label": "Printavo",
+      "category": "field-ops",
+      "phrases": ["printavo"],
+      "url": "https://viktor.com/integrations/printavo",
+      "tier": "Connector"
+    },
+    {
+      "id": "printful",
+      "label": "Printful",
+      "category": "logistics",
+      "phrases": ["printful"],
+      "url": "https://viktor.com/integrations/printful",
+      "tier": "Connector"
+    },
+    {
+      "id": "printify",
+      "label": "Printify",
+      "category": "logistics",
+      "phrases": ["printify"],
+      "url": "https://viktor.com/integrations/printify",
+      "tier": "Connector"
+    },
+    {
+      "id": "prisma",
+      "label": "Prisma",
+      "category": "data",
+      "phrases": ["prisma orm"],
+      "url": "https://viktor.com/integrations/prisma",
+      "tier": "OAuth"
+    },
+    {
+      "id": "procore",
+      "label": "Procore",
+      "category": "field-ops",
+      "phrases": ["procore"],
+      "url": "https://viktor.com/integrations/procore",
+      "tier": "Connector"
+    },
+    {
+      "id": "prodpad",
+      "label": "ProdPad",
+      "category": "project-management",
+      "phrases": ["prodpad"],
+      "url": "https://viktor.com/integrations/prodpad",
+      "tier": "Connector"
+    },
+    {
+      "id": "productboard",
+      "label": "Productboard",
+      "category": "project-management",
+      "phrases": ["productboard"],
+      "url": "https://viktor.com/integrations/productboard",
+      "tier": "Connector"
+    },
+    {
+      "id": "productive-io",
+      "label": "Productive.io",
+      "category": "project-management",
+      "phrases": ["productive io", "productive"],
+      "url": "https://viktor.com/integrations/productive-io",
+      "tier": "Connector"
+    },
+    {
+      "id": "profitwell",
+      "label": "ProfitWell",
+      "category": "payments",
+      "phrases": ["profitwell"],
+      "url": "https://viktor.com/integrations/profitwell",
+      "tier": "Connector"
+    },
+    {
+      "id": "prospeo",
+      "label": "Prospeo",
+      "category": "outbound",
+      "phrases": ["prospeo"],
+      "url": "https://viktor.com/integrations/prospeo",
+      "tier": "Connector"
+    },
+    {
+      "id": "proworkflow",
+      "label": "ProWorkflow",
+      "category": "project-management",
+      "phrases": ["proworkflow"],
+      "url": "https://viktor.com/integrations/proworkflow",
+      "tier": "Connector"
+    },
+    {
+      "id": "quickbase",
+      "label": "Quickbase",
+      "category": "spreadsheets",
+      "phrases": ["quickbase"],
+      "url": "https://viktor.com/integrations/quickbase",
+      "tier": "Connector"
+    },
+    {
+      "id": "quo",
+      "label": "Quo",
+      "category": "phone-sms",
+      "phrases": ["openphone"],
+      "url": "https://viktor.com/integrations/quo",
+      "tier": "Connector"
+    },
+    {
+      "id": "railway",
+      "label": "Railway",
+      "category": "engineering",
+      "phrases": ["railway app"],
+      "url": "https://viktor.com/integrations/railway",
+      "tier": "Connector"
+    },
+    {
+      "id": "raindrop",
+      "label": "Raindrop",
+      "category": "docs",
+      "phrases": ["raindrop"],
+      "url": "https://viktor.com/integrations/raindrop",
+      "tier": "Connector"
+    },
+    {
+      "id": "ramp",
+      "label": "Ramp",
+      "category": "spend",
+      "phrases": ["ramp card", "ramp cards", "ramp com"],
+      "url": "https://viktor.com/integrations/ramp",
+      "tier": "Connector"
+    },
+    {
+      "id": "readwise",
+      "label": "Readwise",
+      "category": "docs",
+      "phrases": ["readwise"],
+      "url": "https://viktor.com/integrations/readwise",
+      "tier": "Connector"
+    },
+    {
+      "id": "rebrandly",
+      "label": "Rebrandly",
+      "category": "marketing",
+      "phrases": ["rebrandly"],
+      "url": "https://viktor.com/integrations/rebrandly",
+      "tier": "Connector"
+    },
+    {
+      "id": "recharge",
+      "label": "Recharge",
+      "category": "payments",
+      "phrases": ["recharge subscriptions", "rechargeapps"],
+      "url": "https://viktor.com/integrations/recharge",
+      "tier": "Connector"
+    },
+    {
+      "id": "recruiterflow",
+      "label": "Recruiterflow",
+      "category": "recruiting",
+      "phrases": ["recruiterflow"],
+      "url": "https://viktor.com/integrations/recruiterflow",
+      "tier": "Connector"
+    },
+    {
+      "id": "reddit",
+      "label": "Reddit",
+      "category": "social",
+      "phrases": ["reddit"],
+      "url": "https://viktor.com/integrations/reddit",
+      "tier": "Connector"
+    },
+    {
+      "id": "rentman",
+      "label": "Rentman",
+      "category": "field-ops",
+      "phrases": ["rentman"],
+      "url": "https://viktor.com/integrations/rentman",
+      "tier": "Connector"
+    },
+    {
+      "id": "repairshopr",
+      "label": "RepairShopr",
+      "category": "support",
+      "phrases": ["repairshopr"],
+      "url": "https://viktor.com/integrations/repairshopr",
+      "tier": "Connector"
+    },
+    {
+      "id": "reply-io",
+      "label": "Reply.io",
+      "category": "outbound",
+      "phrases": ["reply io"],
+      "url": "https://viktor.com/integrations/reply-io",
+      "tier": "Connector"
+    },
+    {
+      "id": "resend",
+      "label": "Resend",
+      "category": "chat",
+      "phrases": ["resend com"],
+      "url": "https://viktor.com/integrations/resend",
+      "tier": "Connector"
+    },
+    {
+      "id": "retool",
+      "label": "Retool",
+      "category": "engineering",
+      "phrases": ["retool"],
+      "url": "https://viktor.com/integrations/retool",
+      "tier": "Connector"
+    },
+    {
+      "id": "returnista",
+      "label": "Returnista",
+      "category": "logistics",
+      "phrases": ["returnista"],
+      "url": "https://viktor.com/integrations/returnista",
+      "tier": "Connector"
+    },
+    {
+      "id": "returnless",
+      "label": "Returnless",
+      "category": "logistics",
+      "phrases": ["returnless"],
+      "url": "https://viktor.com/integrations/returnless",
+      "tier": "Connector"
+    },
+    {
+      "id": "rhombus",
+      "label": "Rhombus",
+      "category": "field-ops",
+      "phrases": ["rhombus"],
+      "url": "https://viktor.com/integrations/rhombus",
+      "tier": "Connector"
+    },
+    {
+      "id": "richpanel",
+      "label": "Richpanel",
+      "category": "support",
+      "phrases": ["richpanel"],
+      "url": "https://viktor.com/integrations/richpanel",
+      "tier": "Connector"
+    },
+    {
+      "id": "ringcentral",
+      "label": "RingCentral",
+      "category": "phone-sms",
+      "phrases": ["ringcentral"],
+      "url": "https://viktor.com/integrations/ringcentral",
+      "tier": "Connector"
+    },
+    {
+      "id": "rippling",
+      "label": "Rippling",
+      "category": "hr",
+      "phrases": ["rippling"],
+      "url": "https://viktor.com/integrations/rippling",
+      "tier": "Connector"
+    },
+    {
+      "id": "roam",
+      "label": "Roam",
+      "category": "chat",
+      "phrases": ["ro am"],
+      "url": "https://viktor.com/integrations/roam",
+      "tier": "OAuth"
+    },
+    {
+      "id": "roam-research",
+      "label": "Roam Research",
+      "category": "docs",
+      "phrases": ["roam research"],
+      "url": "https://viktor.com/integrations/roam-research",
+      "tier": "Connector"
+    },
+    {
+      "id": "rocketreach",
+      "label": "RocketReach",
+      "category": "outbound",
+      "phrases": ["rocketreach"],
+      "url": "https://viktor.com/integrations/rocketreach",
+      "tier": "Connector"
+    },
+    {
+      "id": "rollbar",
+      "label": "Rollbar",
+      "category": "engineering",
+      "phrases": ["rollbar"],
+      "url": "https://viktor.com/integrations/rollbar",
+      "tier": "Connector"
+    },
+    {
+      "id": "rydoo",
+      "label": "Rydoo",
+      "category": "spend",
+      "phrases": ["rydoo"],
+      "url": "https://viktor.com/integrations/rydoo",
+      "tier": "Connector"
+    },
+    {
+      "id": "salesflare",
+      "label": "Salesflare",
+      "category": "crm",
+      "phrases": ["salesflare"],
+      "url": "https://viktor.com/integrations/salesflare",
+      "tier": "Connector"
+    },
+    {
+      "id": "salesloft",
+      "label": "Salesloft",
+      "category": "outbound",
+      "phrases": ["salesloft"],
+      "url": "https://viktor.com/integrations/salesloft",
+      "tier": "Connector"
+    },
+    {
+      "id": "salesmate",
+      "label": "Salesmate",
+      "category": "crm",
+      "phrases": ["salesmate"],
+      "url": "https://viktor.com/integrations/salesmate",
+      "tier": "Connector"
+    },
+    {
+      "id": "salesmsg",
+      "label": "Salesmsg",
+      "category": "phone-sms",
+      "phrases": ["salesmsg"],
+      "url": "https://viktor.com/integrations/salesmsg",
+      "tier": "Connector"
+    },
+    {
+      "id": "samsara",
+      "label": "Samsara",
+      "category": "field-ops",
+      "phrases": ["samsara"],
+      "url": "https://viktor.com/integrations/samsara",
+      "tier": "Connector"
+    },
+    {
+      "id": "sanity",
+      "label": "Sanity",
+      "category": "seo-web",
+      "phrases": ["sanity io", "sanity cms"],
+      "url": "https://viktor.com/integrations/sanity",
+      "tier": "Connector"
+    },
+    {
+      "id": "scrapecreators",
+      "label": "ScrapeCreators",
+      "category": "social",
+      "phrases": ["scrapecreators"],
+      "url": "https://viktor.com/integrations/scrapecreators",
+      "tier": "Connector"
+    },
+    {
+      "id": "segment",
+      "label": "Segment",
+      "category": "data",
+      "phrases": ["segment com", "twilio segment"],
+      "url": "https://viktor.com/integrations/segment",
+      "tier": "Connector"
+    },
+    {
+      "id": "segmetrics",
+      "label": "SegMetrics",
+      "category": "crm",
+      "phrases": ["segmetrics"],
+      "url": "https://viktor.com/integrations/segmetrics",
+      "tier": "Connector"
+    },
+    {
+      "id": "semrush",
+      "label": "Semrush",
+      "category": "seo-web",
+      "phrases": ["semrush"],
+      "url": "https://viktor.com/integrations/semrush",
+      "tier": "Connector"
+    },
+    {
+      "id": "sendblue",
+      "label": "Sendblue",
+      "category": "phone-sms",
+      "phrases": ["sendblue"],
+      "url": "https://viktor.com/integrations/sendblue",
+      "tier": "Connector"
+    },
+    {
+      "id": "sendcloud",
+      "label": "Sendcloud",
+      "category": "logistics",
+      "phrases": ["sendcloud"],
+      "url": "https://viktor.com/integrations/sendcloud",
+      "tier": "Connector"
+    },
+    {
+      "id": "sendoso",
+      "label": "Sendoso",
+      "category": "outbound",
+      "phrases": ["sendoso"],
+      "url": "https://viktor.com/integrations/sendoso",
+      "tier": "Connector"
+    },
+    {
+      "id": "servicem8",
+      "label": "ServiceM8",
+      "category": "field-ops",
+      "phrases": ["servicem8"],
+      "url": "https://viktor.com/integrations/servicem8",
+      "tier": "Connector"
+    },
+    {
+      "id": "servicenow",
+      "label": "ServiceNow",
+      "category": "support",
+      "phrases": ["servicenow"],
+      "url": "https://viktor.com/integrations/servicenow",
+      "tier": "Connector"
+    },
+    {
+      "id": "sevdesk",
+      "label": "sevDesk",
+      "category": "accounting",
+      "phrases": ["sevdesk"],
+      "url": "https://viktor.com/integrations/sevdesk",
+      "tier": "Connector"
+    },
+    {
+      "id": "sharepoint",
+      "label": "SharePoint",
+      "category": "files",
+      "phrases": ["sharepoint"],
+      "url": "https://viktor.com/integrations/sharepoint",
+      "tier": "OAuth"
+    },
+    {
+      "id": "shiphero",
+      "label": "ShipHero",
+      "category": "logistics",
+      "phrases": ["shiphero"],
+      "url": "https://viktor.com/integrations/shiphero",
+      "tier": "Connector"
+    },
+    {
+      "id": "shipstation",
+      "label": "ShipStation",
+      "category": "logistics",
+      "phrases": ["shipstation"],
+      "url": "https://viktor.com/integrations/shipstation",
+      "tier": "Connector"
+    },
+    {
+      "id": "shopware",
+      "label": "Shopware",
+      "category": "ecommerce",
+      "phrases": ["shopware"],
+      "url": "https://viktor.com/integrations/shopware",
+      "tier": "Connector"
+    },
+    {
+      "id": "shortcut",
+      "label": "Shortcut",
+      "category": "project-management",
+      "phrases": ["shortcut app", "shortcut com"],
+      "url": "https://viktor.com/integrations/shortcut",
+      "tier": "Connector"
+    },
+    {
+      "id": "shotstack",
+      "label": "Shotstack",
+      "category": "design",
+      "phrases": ["shotstack"],
+      "url": "https://viktor.com/integrations/shotstack",
+      "tier": "Connector"
+    },
+    {
+      "id": "slab",
+      "label": "Slab",
+      "category": "docs",
+      "phrases": ["slab wiki"],
+      "url": "https://viktor.com/integrations/slab",
+      "tier": "Connector"
+    },
+    {
+      "id": "slicktext",
+      "label": "SlickText",
+      "category": "phone-sms",
+      "phrases": ["slicktext"],
+      "url": "https://viktor.com/integrations/slicktext",
+      "tier": "Connector"
+    },
+    {
+      "id": "slite",
+      "label": "Slite",
+      "category": "docs",
+      "phrases": ["slite"],
+      "url": "https://viktor.com/integrations/slite",
+      "tier": "Connector"
+    },
+    {
+      "id": "smartsuite",
+      "label": "SmartSuite",
+      "category": "project-management",
+      "phrases": ["smartsuite"],
+      "url": "https://viktor.com/integrations/smartsuite",
+      "tier": "Connector"
+    },
+    {
+      "id": "snipe-it",
+      "label": "Snipe-IT",
+      "category": "field-ops",
+      "phrases": ["snipe-it"],
+      "url": "https://viktor.com/integrations/snipe-it",
+      "tier": "Connector"
+    },
+    {
+      "id": "snowflake",
+      "label": "Snowflake",
+      "category": "data",
+      "phrases": ["snowflake"],
+      "url": "https://viktor.com/integrations/snowflake",
+      "tier": "Connector"
+    },
+    {
+      "id": "softr",
+      "label": "Softr",
+      "category": "engineering",
+      "phrases": ["softr"],
+      "url": "https://viktor.com/integrations/softr",
+      "tier": "Connector"
+    },
+    {
+      "id": "splitwise",
+      "label": "Splitwise",
+      "category": "spend",
+      "phrases": ["splitwise"],
+      "url": "https://viktor.com/integrations/splitwise",
+      "tier": "OAuth"
+    },
+    {
+      "id": "squarespace",
+      "label": "Squarespace",
+      "category": "seo-web",
+      "phrases": ["squarespace"],
+      "url": "https://viktor.com/integrations/squarespace",
+      "tier": "Connector"
+    },
+    {
+      "id": "starshipit",
+      "label": "Starshipit",
+      "category": "logistics",
+      "phrases": ["starshipit"],
+      "url": "https://viktor.com/integrations/starshipit",
+      "tier": "Connector"
+    },
+    {
+      "id": "streak",
+      "label": "Streak",
+      "category": "crm",
+      "phrases": ["streak crm"],
+      "url": "https://viktor.com/integrations/streak",
+      "tier": "Connector"
+    },
+    {
+      "id": "suitedash",
+      "label": "SuiteDash",
+      "category": "project-management",
+      "phrases": ["suitedash"],
+      "url": "https://viktor.com/integrations/suitedash",
+      "tier": "Connector"
+    },
+    {
+      "id": "sumup",
+      "label": "SumUp",
+      "category": "payments",
+      "phrases": ["sumup"],
+      "url": "https://viktor.com/integrations/sumup",
+      "tier": "Connector"
+    },
+    {
+      "id": "supabase",
+      "label": "Supabase",
+      "category": "data",
+      "phrases": ["supabase"],
+      "url": "https://viktor.com/integrations/supabase",
+      "tier": "Connector"
+    },
+    {
+      "id": "surecart",
+      "label": "SureCart",
+      "category": "payments",
+      "phrases": ["surecart"],
+      "url": "https://viktor.com/integrations/surecart",
+      "tier": "Connector"
+    },
+    {
+      "id": "surveymonkey",
+      "label": "SurveyMonkey",
+      "category": "docs",
+      "phrases": ["surveymonkey"],
+      "url": "https://viktor.com/integrations/surveymonkey",
+      "tier": "Connector"
+    },
+    {
+      "id": "symbl-ai",
+      "label": "Symbl.ai",
+      "category": "meetings",
+      "phrases": ["symbl ai", "symbl"],
+      "url": "https://viktor.com/integrations/symbl-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "taiga",
+      "label": "Taiga",
+      "category": "project-management",
+      "phrases": ["taiga"],
+      "url": "https://viktor.com/integrations/taiga",
+      "tier": "Connector"
+    },
+    {
+      "id": "tailscale",
+      "label": "Tailscale",
+      "category": "engineering",
+      "phrases": ["tailscale"],
+      "url": "https://viktor.com/integrations/tailscale",
+      "tier": "Connector"
+    },
+    {
+      "id": "talenthr",
+      "label": "TalentHR",
+      "category": "hr",
+      "phrases": ["talenthr"],
+      "url": "https://viktor.com/integrations/talenthr",
+      "tier": "Connector"
+    },
+    {
+      "id": "tally",
+      "label": "Tally",
+      "category": "docs",
+      "phrases": ["tally forms", "tally so"],
+      "url": "https://viktor.com/integrations/tally",
+      "tier": "Connector"
+    },
+    {
+      "id": "teachable",
+      "label": "Teachable",
+      "category": "productivity",
+      "phrases": ["teachable"],
+      "url": "https://viktor.com/integrations/teachable",
+      "tier": "Connector"
+    },
+    {
+      "id": "teamgate",
+      "label": "Teamgate",
+      "category": "crm",
+      "phrases": ["teamgate"],
+      "url": "https://viktor.com/integrations/teamgate",
+      "tier": "Connector"
+    },
+    {
+      "id": "teamleader-focus",
+      "label": "Teamleader Focus",
+      "category": "crm",
+      "phrases": ["teamleader focus"],
+      "url": "https://viktor.com/integrations/teamleader-focus",
+      "tier": "Connector"
+    },
+    {
+      "id": "teamwork",
+      "label": "Teamwork",
+      "category": "project-management",
+      "phrases": ["teamwork com", "teamwork projects"],
+      "url": "https://viktor.com/integrations/teamwork",
+      "tier": "Connector"
+    },
+    {
+      "id": "teamwork-desk",
+      "label": "Teamwork Desk",
+      "category": "support",
+      "phrases": ["teamwork desk"],
+      "url": "https://viktor.com/integrations/teamwork-desk",
+      "tier": "Connector"
+    },
+    {
+      "id": "telegram",
+      "label": "Telegram",
+      "category": "chat",
+      "phrases": ["telegram"],
+      "url": "https://viktor.com/integrations/telegram",
+      "tier": "Connector"
+    },
+    {
+      "id": "telnyx",
+      "label": "Telnyx",
+      "category": "phone-sms",
+      "phrases": ["telnyx"],
+      "url": "https://viktor.com/integrations/telnyx",
+      "tier": "Connector"
+    },
+    {
+      "id": "thinkific",
+      "label": "Thinkific",
+      "category": "hr",
+      "phrases": ["thinkific"],
+      "url": "https://viktor.com/integrations/thinkific",
+      "tier": "Connector"
+    },
+    {
+      "id": "ticktick",
+      "label": "TickTick",
+      "category": "project-management",
+      "phrases": ["ticktick"],
+      "url": "https://viktor.com/integrations/ticktick",
+      "tier": "Connector"
+    },
+    {
+      "id": "tidycal",
+      "label": "TidyCal",
+      "category": "calendar",
+      "phrases": ["tidycal"],
+      "url": "https://viktor.com/integrations/tidycal",
+      "tier": "Connector"
+    },
+    {
+      "id": "todoist",
+      "label": "Todoist",
+      "category": "project-management",
+      "phrases": ["todoist"],
+      "url": "https://viktor.com/integrations/todoist",
+      "tier": "Connector"
+    },
+    {
+      "id": "toggl-track",
+      "label": "Toggl Track",
+      "category": "time-tracking",
+      "phrases": ["toggl track"],
+      "url": "https://viktor.com/integrations/toggl-track",
+      "tier": "Connector"
+    },
+    {
+      "id": "tomba",
+      "label": "Tomba",
+      "category": "outbound",
+      "phrases": ["tomba"],
+      "url": "https://viktor.com/integrations/tomba",
+      "tier": "Connector"
+    },
+    {
+      "id": "topdesk",
+      "label": "TOPdesk",
+      "category": "support",
+      "phrases": ["topdesk"],
+      "url": "https://viktor.com/integrations/topdesk",
+      "tier": "Connector"
+    },
+    {
+      "id": "transistor-fm",
+      "label": "Transistor.fm",
+      "category": "content",
+      "phrases": ["transistor fm"],
+      "url": "https://viktor.com/integrations/transistor-fm",
+      "tier": "Connector"
+    },
+    {
+      "id": "trello",
+      "label": "Trello",
+      "category": "project-management",
+      "phrases": ["trello"],
+      "url": "https://viktor.com/integrations/trello",
+      "tier": "Connector"
+    },
+    {
+      "id": "trengo",
+      "label": "Trengo",
+      "category": "support",
+      "phrases": ["trengo"],
+      "url": "https://viktor.com/integrations/trengo",
+      "tier": "Connector"
+    },
+    {
+      "id": "tricentis-qtest",
+      "label": "Tricentis qTest",
+      "category": "engineering",
+      "phrases": ["tricentis qtest"],
+      "url": "https://viktor.com/integrations/tricentis-qtest",
+      "tier": "Connector"
+    },
+    {
+      "id": "twenty",
+      "label": "Twenty",
+      "category": "crm",
+      "phrases": ["twenty crm"],
+      "url": "https://viktor.com/integrations/twenty",
+      "tier": "Connector"
+    },
+    {
+      "id": "twilio",
+      "label": "Twilio",
+      "category": "phone-sms",
+      "phrases": ["twilio"],
+      "url": "https://viktor.com/integrations/twilio",
+      "tier": "Connector"
+    },
+    {
+      "id": "twilio-sendgrid",
+      "label": "Twilio SendGrid",
+      "category": "ecommerce",
+      "phrases": ["twilio sendgrid"],
+      "url": "https://viktor.com/integrations/twilio-sendgrid",
+      "tier": "Connector"
+    },
+    {
+      "id": "twitch",
+      "label": "Twitch",
+      "category": "social",
+      "phrases": ["twitch"],
+      "url": "https://viktor.com/integrations/twitch",
+      "tier": "Connector"
+    },
+    {
+      "id": "typefully",
+      "label": "Typefully",
+      "category": "social",
+      "phrases": ["typefully"],
+      "url": "https://viktor.com/integrations/typefully",
+      "tier": "Connector"
+    },
+    {
+      "id": "unbounce",
+      "label": "Unbounce",
+      "category": "seo-web",
+      "phrases": ["unbounce"],
+      "url": "https://viktor.com/integrations/unbounce",
+      "tier": "Connector"
+    },
+    {
+      "id": "unleashed-software",
+      "label": "Unleashed Software",
+      "category": "logistics",
+      "phrases": ["unleashed software"],
+      "url": "https://viktor.com/integrations/unleashed-software",
+      "tier": "Connector"
+    },
+    {
+      "id": "unsplash",
+      "label": "Unsplash",
+      "category": "design",
+      "phrases": ["unsplash"],
+      "url": "https://viktor.com/integrations/unsplash",
+      "tier": "Connector"
+    },
+    {
+      "id": "upkeep",
+      "label": "UpKeep",
+      "category": "field-ops",
+      "phrases": ["upkeep"],
+      "url": "https://viktor.com/integrations/upkeep",
+      "tier": "Connector"
+    },
+    {
+      "id": "ups",
+      "label": "UPS",
+      "category": "logistics",
+      "phrases": ["ups shipping", "ups label", "ups labels"],
+      "url": "https://viktor.com/integrations/ups",
+      "tier": "Connector"
+    },
+    {
+      "id": "upsales",
+      "label": "Upsales",
+      "category": "crm",
+      "phrases": ["upsales"],
+      "url": "https://viktor.com/integrations/upsales",
+      "tier": "Connector"
+    },
+    {
+      "id": "upstash-redis",
+      "label": "Upstash Redis",
+      "category": "data",
+      "phrases": ["upstash redis"],
+      "url": "https://viktor.com/integrations/upstash-redis",
+      "tier": "Connector"
+    },
+    {
+      "id": "uptimerobot",
+      "label": "UptimeRobot",
+      "category": "engineering",
+      "phrases": ["uptimerobot"],
+      "url": "https://viktor.com/integrations/uptimerobot",
+      "tier": "Connector"
+    },
+    {
+      "id": "vapi",
+      "label": "Vapi",
+      "category": "phone-sms",
+      "phrases": ["vapi"],
+      "url": "https://viktor.com/integrations/vapi",
+      "tier": "Connector"
+    },
+    {
+      "id": "vbout",
+      "label": "VBOUT",
+      "category": "crm",
+      "phrases": ["vbout"],
+      "url": "https://viktor.com/integrations/vbout",
+      "tier": "Connector"
+    },
+    {
+      "id": "vercel",
+      "label": "Vercel",
+      "category": "engineering",
+      "phrases": ["vercel"],
+      "url": "https://viktor.com/integrations/vercel",
+      "tier": "Connector"
+    },
+    {
+      "id": "videoask",
+      "label": "VideoAsk",
+      "category": "design",
+      "phrases": ["videoask"],
+      "url": "https://viktor.com/integrations/videoask",
+      "tier": "Connector"
+    },
+    {
+      "id": "vimeo",
+      "label": "Vimeo",
+      "category": "design",
+      "phrases": ["vimeo"],
+      "url": "https://viktor.com/integrations/vimeo",
+      "tier": "Connector"
+    },
+    {
+      "id": "visma-e-conomic",
+      "label": "Visma E-conomic",
+      "category": "accounting",
+      "phrases": ["visma e-conomic"],
+      "url": "https://viktor.com/integrations/visma-e-conomic",
+      "tier": "Connector"
+    },
+    {
+      "id": "waitwhile",
+      "label": "Waitwhile",
+      "category": "calendar",
+      "phrases": ["waitwhile"],
+      "url": "https://viktor.com/integrations/waitwhile",
+      "tier": "Connector"
+    },
+    {
+      "id": "wati",
+      "label": "WATI",
+      "category": "phone-sms",
+      "phrases": ["wati"],
+      "url": "https://viktor.com/integrations/wati",
+      "tier": "Connector"
+    },
+    {
+      "id": "wave",
+      "label": "Wave",
+      "category": "accounting",
+      "phrases": ["wave accounting", "waveapps"],
+      "url": "https://viktor.com/integrations/wave",
+      "tier": "Connector"
+    },
+    {
+      "id": "wealthbox",
+      "label": "Wealthbox",
+      "category": "crm",
+      "phrases": ["wealthbox"],
+      "url": "https://viktor.com/integrations/wealthbox",
+      "tier": "Connector"
+    },
+    {
+      "id": "webinarkit",
+      "label": "WebinarKit",
+      "category": "engineering",
+      "phrases": ["webinarkit"],
+      "url": "https://viktor.com/integrations/webinarkit",
+      "tier": "Connector"
+    },
+    {
+      "id": "whatconverts",
+      "label": "WhatConverts",
+      "category": "crm",
+      "phrases": ["whatconverts"],
+      "url": "https://viktor.com/integrations/whatconverts",
+      "tier": "Connector"
+    },
+    {
+      "id": "whatsapp-business",
+      "label": "WhatsApp Business",
+      "category": "chat",
+      "phrases": ["whatsapp business"],
+      "url": "https://viktor.com/integrations/whatsapp-business",
+      "tier": "Connector"
+    },
+    {
+      "id": "whop",
+      "label": "Whop",
+      "category": "payments",
+      "phrases": ["whop"],
+      "url": "https://viktor.com/integrations/whop",
+      "tier": "Connector"
+    },
+    {
+      "id": "wildapricot",
+      "label": "WildApricot",
+      "category": "data",
+      "phrases": ["wildapricot"],
+      "url": "https://viktor.com/integrations/wildapricot",
+      "tier": "Connector"
+    },
+    {
+      "id": "wise",
+      "label": "Wise",
+      "category": "payments",
+      "phrases": ["wise transfer", "wise business", "wise account"],
+      "url": "https://viktor.com/integrations/wise",
+      "tier": "Connector"
+    },
+    {
+      "id": "wistia",
+      "label": "Wistia",
+      "category": "design",
+      "phrases": ["wistia"],
+      "url": "https://viktor.com/integrations/wistia",
+      "tier": "Connector"
+    },
+    {
+      "id": "wit-ai",
+      "label": "wit.ai",
+      "category": "ai",
+      "phrases": ["wit ai"],
+      "url": "https://viktor.com/integrations/wit-ai",
+      "tier": "Connector"
+    },
+    {
+      "id": "woocommerce",
+      "label": "WooCommerce",
+      "category": "ecommerce",
+      "phrases": ["woocommerce"],
+      "url": "https://viktor.com/integrations/woocommerce",
+      "tier": "Connector"
+    },
+    {
+      "id": "woodpecker-co",
+      "label": "Woodpecker.co",
+      "category": "outbound",
+      "phrases": ["woodpecker co", "woodpecker"],
+      "url": "https://viktor.com/integrations/woodpecker-co",
+      "tier": "Connector"
+    },
+    {
+      "id": "wordpress-com",
+      "label": "WordPress.com",
+      "category": "seo-web",
+      "phrases": ["wordpress com", "wordpress"],
+      "url": "https://viktor.com/integrations/wordpress-com",
+      "tier": "Connector"
+    },
+    {
+      "id": "wordpress-org",
+      "label": "WordPress.org",
+      "category": "seo-web",
+      "phrases": ["wordpress org"],
+      "url": "https://viktor.com/integrations/wordpress-org",
+      "tier": "Connector"
+    },
+    {
+      "id": "workday",
+      "label": "Workday",
+      "category": "hr",
+      "phrases": ["workday hr", "workday hcm"],
+      "url": "https://viktor.com/integrations/workday",
+      "tier": "Connector"
+    },
+    {
+      "id": "workiz",
+      "label": "Workiz",
+      "category": "field-ops",
+      "phrases": ["workiz"],
+      "url": "https://viktor.com/integrations/workiz",
+      "tier": "Connector"
+    },
+    {
+      "id": "wrike",
+      "label": "Wrike",
+      "category": "project-management",
+      "phrases": ["wrike"],
+      "url": "https://viktor.com/integrations/wrike",
+      "tier": "Connector"
+    },
+    {
+      "id": "xai",
+      "label": "xAI",
+      "category": "ai",
+      "phrases": ["xai"],
+      "url": "https://viktor.com/integrations/xai",
+      "tier": "Connector"
+    },
+    {
+      "id": "you-need-a-budget",
+      "label": "You Need a Budget",
+      "category": "accounting",
+      "phrases": ["you need a budget"],
+      "url": "https://viktor.com/integrations/you-need-a-budget",
+      "tier": "Connector"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "category": "social",
+      "phrases": ["youtube"],
+      "url": "https://viktor.com/integrations/youtube",
+      "tier": "OAuth"
+    },
+    {
+      "id": "zendesk",
+      "label": "Zendesk",
+      "category": "support",
+      "phrases": ["zendesk"],
+      "url": "https://viktor.com/integrations/zendesk",
+      "tier": "Connector"
+    },
+    {
+      "id": "zenfulfillment",
+      "label": "Zenfulfillment",
+      "category": "logistics",
+      "phrases": ["zenfulfillment"],
+      "url": "https://viktor.com/integrations/zenfulfillment",
+      "tier": "Connector"
+    },
+    {
+      "id": "zerobounce",
+      "label": "ZeroBounce",
+      "category": "outbound",
+      "phrases": ["zerobounce"],
+      "url": "https://viktor.com/integrations/zerobounce",
+      "tier": "Connector"
+    },
+    {
+      "id": "zerotier",
+      "label": "ZeroTier",
+      "category": "engineering",
+      "phrases": ["zerotier"],
+      "url": "https://viktor.com/integrations/zerotier",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho",
+      "label": "Zoho",
+      "category": "crm",
+      "phrases": ["zoho"],
+      "url": "https://viktor.com/integrations/zoho",
+      "tier": "OAuth"
+    },
+    {
+      "id": "zoho-analytics",
+      "label": "Zoho Analytics",
+      "category": "bi",
+      "phrases": ["zoho analytics"],
+      "url": "https://viktor.com/integrations/zoho-analytics",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-bigin",
+      "label": "Zoho Bigin",
+      "category": "crm",
+      "phrases": ["zoho bigin"],
+      "url": "https://viktor.com/integrations/zoho-bigin",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-bookings",
+      "label": "Zoho Bookings",
+      "category": "calendar",
+      "phrases": ["zoho bookings"],
+      "url": "https://viktor.com/integrations/zoho-bookings",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-books",
+      "label": "Zoho Books",
+      "category": "accounting",
+      "phrases": ["zoho books"],
+      "url": "https://viktor.com/integrations/zoho-books",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-bugtracker",
+      "label": "Zoho BugTracker",
+      "category": "project-management",
+      "phrases": ["zoho bugtracker"],
+      "url": "https://viktor.com/integrations/zoho-bugtracker",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-calendar",
+      "label": "Zoho Calendar",
+      "category": "calendar",
+      "phrases": ["zoho calendar"],
+      "url": "https://viktor.com/integrations/zoho-calendar",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-campaigns",
+      "label": "Zoho Campaigns",
+      "category": "crm",
+      "phrases": ["zoho campaigns"],
+      "url": "https://viktor.com/integrations/zoho-campaigns",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-cliq",
+      "label": "Zoho Cliq",
+      "category": "chat",
+      "phrases": ["zoho cliq"],
+      "url": "https://viktor.com/integrations/zoho-cliq",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-crm",
+      "label": "Zoho CRM",
+      "category": "crm",
+      "phrases": ["zoho crm"],
+      "url": "https://viktor.com/integrations/zoho-crm",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-desk",
+      "label": "Zoho Desk",
+      "category": "support",
+      "phrases": ["zoho desk"],
+      "url": "https://viktor.com/integrations/zoho-desk",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-expense",
+      "label": "Zoho Expense",
+      "category": "spend",
+      "phrases": ["zoho expense"],
+      "url": "https://viktor.com/integrations/zoho-expense",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-forms",
+      "label": "Zoho Forms",
+      "category": "docs",
+      "phrases": ["zoho forms"],
+      "url": "https://viktor.com/integrations/zoho-forms",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-inventory",
+      "label": "Zoho Inventory",
+      "category": "logistics",
+      "phrases": ["zoho inventory"],
+      "url": "https://viktor.com/integrations/zoho-inventory",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-invoice",
+      "label": "Zoho Invoice",
+      "category": "accounting",
+      "phrases": ["zoho invoice"],
+      "url": "https://viktor.com/integrations/zoho-invoice",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-mail",
+      "label": "Zoho Mail",
+      "category": "email",
+      "phrases": ["zoho mail"],
+      "url": "https://viktor.com/integrations/zoho-mail",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-meeting",
+      "label": "Zoho Meeting",
+      "category": "meetings",
+      "phrases": ["zoho meeting"],
+      "url": "https://viktor.com/integrations/zoho-meeting",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-notebook",
+      "label": "Zoho Notebook",
+      "category": "docs",
+      "phrases": ["zoho notebook"],
+      "url": "https://viktor.com/integrations/zoho-notebook",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-projects",
+      "label": "Zoho Projects",
+      "category": "project-management",
+      "phrases": ["zoho projects"],
+      "url": "https://viktor.com/integrations/zoho-projects",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-recruit",
+      "label": "Zoho Recruit",
+      "category": "recruiting",
+      "phrases": ["zoho recruit"],
+      "url": "https://viktor.com/integrations/zoho-recruit",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-salesiq",
+      "label": "Zoho SalesIQ",
+      "category": "support",
+      "phrases": ["zoho salesiq"],
+      "url": "https://viktor.com/integrations/zoho-salesiq",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-sheet",
+      "label": "Zoho Sheet",
+      "category": "spreadsheets",
+      "phrases": ["zoho sheet"],
+      "url": "https://viktor.com/integrations/zoho-sheet",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-sign",
+      "label": "Zoho Sign",
+      "category": "e-signature",
+      "phrases": ["zoho sign"],
+      "url": "https://viktor.com/integrations/zoho-sign",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-sprints",
+      "label": "Zoho Sprints",
+      "category": "project-management",
+      "phrases": ["zoho sprints"],
+      "url": "https://viktor.com/integrations/zoho-sprints",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-survey",
+      "label": "Zoho Survey",
+      "category": "docs",
+      "phrases": ["zoho survey"],
+      "url": "https://viktor.com/integrations/zoho-survey",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoho-workdrive",
+      "label": "Zoho WorkDrive",
+      "category": "files",
+      "phrases": ["zoho workdrive"],
+      "url": "https://viktor.com/integrations/zoho-workdrive",
+      "tier": "Connector"
+    },
+    {
+      "id": "zoom",
+      "label": "Zoom",
+      "category": "meetings",
+      "phrases": ["zoom", "zoom call", "zoom meeting"],
+      "url": "https://viktor.com/integrations/zoom",
+      "tier": "Connector"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "internal-tools-spaces": {
+    "triggers": [
+      "mini apps",
+      "mini app",
+      "internal app",
+      "internal apps",
+      "build apps",
+      "client portal",
+      "small apps"
+    ],
+    "keywords": ["app", "apps", "portal", "database", "space", "build"]
+  },
+  "fireflies-meeting-notes": {
+    "triggers": [
+      "transcription from calls",
+      "call transcripts",
+      "transcribe calls",
+      "call transcription",
+      "meeting transcripts",
+      "record our calls"
+    ],
+    "keywords": [
+      "transcription",
+      "transcript",
+      "transcribe",
+      "calls",
+      "recording",
+      "summary",
+      "notes"
+    ]
+  },
+  "staff-onboarding-skill": {
+    "triggers": ["onboard our employees", "train the team", "new hires"],
+    "keywords": ["onboard", "train", "training", "employee", "learn", "teach"]
+  },
+  "stop-retyping": {
+    "keywords": ["copy", "paste", "retype", "manual", "data entry", "typing"]
+  },
+  "meeting-follow-ups": {
+    "keywords": ["action", "owner", "follow-up", "decisions", "agreed"]
+  },
+  "outbound-pipeline": {
+    "keywords": ["prospect", "outreach", "lead", "pipeline", "cold"]
+  }
+}

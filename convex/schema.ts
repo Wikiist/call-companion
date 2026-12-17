@@ -115,6 +115,9 @@ export const peopleFields = {
       v.object({ lineId: v.string(), quote: v.string(), t: v.number() }),
     ),
     reportsTo: nullableString,
+    // Fields the consultant edited (gains, concerns, nextMove), so an edit,
+    // even to empty, survives the next call.
+    editedFields: v.optional(v.array(v.string())),
   };
 
 export default defineSchema({

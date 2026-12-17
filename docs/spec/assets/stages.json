@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1, "name": "Idea", "size": "Founder only, no customers",
+    "headcountMin": null, "headcountMax": null,
+    "blockers": "No proof anyone wants it.",
+    "needs": "Fast tests and honest feedback.",
+    "valueFraming": "Hours back for the founder, and research done in a day instead of a week.",
+    "openingQuestions": [
+      "Who have you talked to about this so far, and what did they say?",
+      "What would you need to see to know it's worth building?",
+      "Which tasks eat your week that aren't about the product?"
+    ]
+  },
+  {
+    "id": 2, "name": "First sales", "size": "Founder only, first paying customers",
+    "headcountMin": null, "headcountMax": null,
+    "blockers": "The offer isn't yet clearly worth paying for, and selling is new.",
+    "needs": "A clear offer, getting paid on time, simple tracking.",
+    "valueFraming": "More deals closed and invoices paid without the founder chasing them.",
+    "openingQuestions": [
+      "How did your last three customers find you?",
+      "What happens between a yes and getting paid?",
+      "Where do you keep track of who you're talking to?"
+    ]
+  },
+  {
+    "id": 3, "name": "Steady leads", "size": "Founder plus freelancers",
+    "headcountMin": null, "headcountMax": null,
+    "blockers": "New customers come unevenly; the founder is stretched thin.",
+    "needs": "Daily marketing, a sales script, a basic CRM.",
+    "valueFraming": "A steady flow of leads and follow-ups that happen even on busy weeks.",
+    "openingQuestions": [
+      "What did you do in the weeks when new customers came in?",
+      "Which follow-ups slip when you're busy delivering?",
+      "What do your freelancers wait on you for?"
+    ]
+  },
+  {
+    "id": 4, "name": "First team", "size": "1 to 4 staff",
+    "headcountMin": 1, "headcountMax": 4,
+    "blockers": "Too much work for one person, and nothing is written down.",
+    "needs": "First hires, onboarding, payroll basics, written processes.",
+    "valueFraming": "The founder's know-how written down once, so new people work without asking.",
+    "openingQuestions": [
+      "What do new people ask you about most?",
+      "Which jobs only you know how to do?",
+      "What would you hand off first if you could?"
+    ]
+  },
+  {
+    "id": 5, "name": "Focus", "size": "5 to 9 staff",
+    "headcountMin": 5, "headcountMax": 9,
+    "blockers": "Trying to serve everyone.",
+    "needs": "One core customer type and a few tracked numbers.",
+    "valueFraming": "More revenue from the same team, with the numbers to prove it.",
+    "openingQuestions": [
+      "Which customers bring most of your profit?",
+      "Which three numbers do you check every week, and how do you get them?",
+      "Where does the team lose the most time each week?"
+    ]
+  },
+  {
+    "id": 6, "name": "More per customer", "size": "10 to 19 staff",
+    "headcountMin": 10, "headcountMax": 19,
+    "blockers": "Revenue per customer is low.",
+    "needs": "A premium offer sold to existing customers.",
+    "valueFraming": "Upsells and renewals that happen on time, without more headcount.",
+    "openingQuestions": [
+      "Which existing customers could buy more from you?",
+      "How do you know when an account is ready to upgrade?",
+      "What happens before a renewal today?"
+    ]
+  },
+  {
+    "id": 7, "name": "Efficiency", "size": "20 to 49 staff",
+    "headcountMin": 20, "headcountMax": 49,
+    "blockers": "Spending more without growing more.",
+    "needs": "Better processes and less waste.",
+    "valueFraming": "Lower costs and fewer manual hours, shown in money and time.",
+    "openingQuestions": [
+      "Which reports or checks does someone build by hand every week?",
+      "Which tools are you paying for that few people use?",
+      "Where do orders, invoices or requests wait the longest?"
+    ]
+  },
+  {
+    "id": 8, "name": "Getting organised", "size": "50 to 99 staff",
+    "headcountMin": 50, "headcountMax": 99,
+    "blockers": "Overloaded people, messy systems, things lost between teams.",
+    "needs": "Clear owners, triage, cleaner data.",
+    "valueFraming": "Fewer dropped handoffs and meetings, and one place where the numbers are right.",
+    "openingQuestions": [
+      "What falls between teams most often?",
+      "After your weekly meeting, who makes sure the actions happen?",
+      "Which number do people argue about because it comes from different places?"
+    ]
+  },
+  {
+    "id": 9, "name": "Specialist teams", "size": "100 to 249 staff",
+    "headcountMin": 100, "headcountMax": 249,
+    "blockers": "Nobody can know everything; handoffs are slow.",
+    "needs": "Dedicated teams, shared knowledge, onboarding at scale.",
+    "valueFraming": "Faster onboarding and answers across all tools, with per-team control.",
+    "openingQuestions": [
+      "How long does it take a new hire to work without help?",
+      "Where does each team keep its know-how today?",
+      "Which approvals slow work down the most?"
+    ]
+  },
+  {
+    "id": 10, "name": "Next big bet", "size": "250 staff and up",
+    "headcountMin": 250, "headcountMax": null,
+    "blockers": "Unclear where the next growth comes from.",
+    "needs": "A new product or market, and a stronger brand.",
+    "valueFraming": "Research and launch work done in days, with control through approvals, permissions and audit logs.",
+    "openingQuestions": [
+      "Which new market or product are you weighing right now?",
+      "What does leadership need to see before deciding?",
+      "Which teams would have to work together on a launch?"
+    ]
+  }
+]

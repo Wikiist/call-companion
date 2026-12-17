@@ -1,0 +1,212 @@
+{
+  "pains": [
+    {
+      "id": "status-chasing",
+      "label": "Chasing people for updates",
+      "phrases": [
+        "chase people",
+        "chasing people",
+        "chase the team",
+        "chasing the team",
+        "status update",
+        "status updates",
+        "nobody updates",
+        "where things are"
+      ]
+    },
+    {
+      "id": "missed-deadlines",
+      "label": "Deadlines slip",
+      "phrases": [
+        "deadlines slip",
+        "missed deadline",
+        "missed deadlines",
+        "late deliverables",
+        "overdue tasks",
+        "behind schedule"
+      ]
+    },
+    {
+      "id": "scattered-tasks",
+      "label": "Work scattered across tools",
+      "phrases": [
+        "workspace is a mess",
+        "tasks everywhere",
+        "can't find anything",
+        "too many tools",
+        "all over the place",
+        "no structure"
+      ]
+    },
+    {
+      "id": "slow-lead-response",
+      "label": "Leads wait too long",
+      "phrases": [
+        "leads wait",
+        "slow to reply",
+        "reply too late",
+        "speed to lead",
+        "leads go cold"
+      ]
+    },
+    {
+      "id": "churn",
+      "label": "Customers leave",
+      "phrases": [
+        "churn",
+        "customers leave",
+        "cancel their subscription",
+        "cancellations",
+        "at-risk accounts"
+      ]
+    },
+    {
+      "id": "slow-delivery",
+      "label": "Delivery is slow",
+      "phrases": [
+        "slowing down on delivering",
+        "slowing down",
+        "delivering late",
+        "delivery is slow",
+        "takes too long to deliver",
+        "behind on delivery",
+        "delays"
+      ]
+    },
+    {
+      "id": "ai-uncertainty",
+      "label": "Unsure how to use AI",
+      "phrases": [
+        "not sure how to use ai",
+        "not sure about ai",
+        "don't know how to use ai",
+        "how to start with ai",
+        "not sure how to do it",
+        "not sure about the way"
+      ]
+    },
+    {
+      "id": "scaling-pains",
+      "label": "Hard to scale",
+      "phrases": [
+        "problems with the scaling",
+        "problems with scaling",
+        "hard to scale",
+        "growing pains",
+        "struggle to grow",
+        "can't keep up"
+      ]
+    },
+    {
+      "id": "knowledge-silos",
+      "label": "Know-how stuck in heads",
+      "phrases": [
+        "only one person knows",
+        "in someone's head",
+        "all in my head",
+        "nobody knows",
+        "can't find anything",
+        "nothing is written down"
+      ]
+    }
+  ],
+  "teamPhrases": {
+    "leadership": [
+      "founder",
+      "co-founder",
+      "ceo",
+      "coo",
+      "owner",
+      "managing director",
+      "leadership team"
+    ],
+    "operations": [
+      "project manager",
+      "project managers",
+      "operations manager",
+      "office manager",
+      "ops manager",
+      "delivery"
+    ],
+    "sales": [
+      "account executive",
+      "account executives",
+      "sdr",
+      "sdrs",
+      "sales reps",
+      "closers",
+      "business development",
+      "bizdev",
+      "outreach",
+      "partnerships",
+      "prospects"
+    ],
+    "finance": ["controller", "accountant", "bookkeeper", "finance team"],
+    "customer-service": ["support lead", "customer success", "support agents"],
+    "marketing": [
+      "marketer",
+      "growth team",
+      "social media",
+      "developer relations",
+      "devrel",
+      "community",
+      "content creation"
+    ],
+    "hr": ["recruiter", "people ops", "talent team"],
+    "engineering": ["cto", "engineers", "developer"],
+    "product": ["designers", "product designer", "designer"]
+  },
+  "toolPhrases": {
+    "clickup": ["click up", "clickup"],
+    "hubspot": ["hub spot"],
+    "posthog": ["post hog"],
+    "quickbooks": ["quick books"],
+    "github": ["git hub"]
+  },
+  "painPhrases": {
+    "manual-reporting": [
+      "manual work",
+      "spreadsheets",
+      "copy paste",
+      "by hand every"
+    ],
+    "lost-follow-ups": [
+      "dropped the ball",
+      "falls through",
+      "forget to follow",
+      "follow-ups"
+    ],
+    "inbox-overload": [
+      "too many emails",
+      "drowning in email",
+      "slack messages"
+    ],
+    "slow-onboarding": ["onboard", "training people", "new hires"],
+    "late-payments": ["late invoices", "cash flow problems"]
+  },
+  "painGroups": {
+    "Reporting and visibility": ["manual-reporting", "no-single-view"],
+    "Ownership and follow-through": [
+      "lost-follow-ups",
+      "meeting-overload",
+      "status-chasing",
+      "missed-deadlines"
+    ],
+    "Customers and orders": [
+      "late-orders",
+      "stock-issues",
+      "inbox-overload",
+      "churn",
+      "slow-lead-response"
+    ],
+    "Cash and finance": ["late-payments"],
+    "Delivery and suppliers": ["supplier-chasing", "slow-delivery"],
+    "People and knowledge": [
+      "slow-onboarding",
+      "slow-hiring",
+      "knowledge-silos"
+    ],
+    "Tools and AI adoption": ["scattered-tasks", "ai-uncertainty"],
+    "Growth and marketing": ["scaling-pains", "ad-waste"]
+  }
+}

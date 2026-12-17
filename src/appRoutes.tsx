@@ -3,6 +3,7 @@ import { Board } from "@/cc/Board";
 import { People } from "@/cc/People";
 import { Live } from "@/cc/Live";
 import { Library } from "@/cc/Library";
+import { Stages } from "@/cc/Stages";
 import { Clients, Intake } from "@/cc/Intake";
 import { Home } from "@/cc/Shell";
 import { Styleguide } from "@/cc/Styleguide";
@@ -17,6 +18,7 @@ export function signedInAppRoutes() {
       <Route path="/records" element={<RecordsPage />} />
       <Route path="/dashboard" element={<Home />} />
       <Route path="/library" element={<Library />} />
+      <Route path="/stages" element={<Stages />} />
       <Route path="/library/:useCaseId" element={<Library />} />
       <Route path="/clients" element={<Clients />} />
       <Route

@@ -31,9 +31,9 @@
 .map-heading{display:flex;justify-content:space-between;align-items:center}
 .decision-makers{padding:24px;background:var(--c-bg-raised);border:1px solid var(--c-line);border-radius:var(--r-lg)}
 .decision-makers>div{display:flex;gap:40px;margin-top:20px}
-.person-node.cc-button{height:auto;display:flex;flex-direction:column;gap:8px;padding:8px;width:88px;white-space:normal;line-height:16px;border-radius:var(--r-sm);position:relative;align-self:start}
-.person-node strong{font-size:13px}
-.person-node .micro{font-size:12px;letter-spacing:0;text-transform:none;font-weight:400}
+.person-node.cc-button{height:auto;display:flex;flex-direction:column;gap:8px;padding:8px 0;width:72px;white-space:normal;line-height:16px;border-radius:var(--r-sm);position:relative;align-self:start}
+.person-node strong{font-size:13px;line-height:18px;font-weight:600;color:var(--c-ink)}
+.person-node .micro{font-size:12px;line-height:16px;letter-spacing:0;text-transform:none;font-weight:500;color:var(--c-ink-2)}
 .person-node.selected{outline:2px solid var(--c-accent);outline-offset:4px}
 .person-node:hover{transform:translateY(-1px)}
 .team-map{display:flex;gap:16px;overflow-x:auto;padding:8px 6px 16px;position:relative}
@@ -45,7 +45,7 @@
 .stance-legend .champion{background:var(--c-good)}.stance-legend .neutral{background:var(--c-warn)}.stance-legend .sceptic{background:var(--c-bad)}
 .person-panel{padding:24px;display:grid;gap:20px;min-width:0}
 .person-panel .cc-segmented{max-width:100%;font-size:12px}.person-panel .cc-segmented button{padding:0 8px}
-.person-panel>label{margin-bottom:-14px}
+.person-stance{display:grid;gap:6px;justify-items:start}
 .person-panel .person-field{display:grid;gap:6px;margin:0;font-weight:600}
 .person-field textarea{width:100%;min-height:90px;font-weight:400;font-size:13px;line-height:20px}
 .person-mentions{display:grid;gap:12px}
@@ -63,3 +63,73 @@
 .team-column h3{overflow-wrap:anywhere}
 .work-drafts.expanded{max-height:320px;overflow-y:auto;overscroll-behavior:contain;position:relative}
 @media print{.work-drafts.expanded{max-height:none;overflow:visible}}
+
+/* Finish pass: drag and drop, drop targets, card chrome. */
+.work-card{position:relative;transition:box-shadow 150ms,transform 150ms}
+.work-card.dragging{box-shadow:var(--s-pop);transform:rotate(1deg);opacity:.85}
+.drag-handle{position:absolute;top:8px;left:4px;width:16px;height:24px;display:grid;place-items:center;color:var(--c-ink-3);cursor:grab;opacity:0;transition:opacity 150ms;border-radius:4px}
+.work-card:hover .drag-handle,.work-card:focus-within .drag-handle{opacity:1}
+.drag-handle:active{cursor:grabbing;color:var(--c-ink-2)}
+.board-column{transition:border-color 150ms}
+.board-column.drop{border:2px dashed var(--c-accent);padding:11px}
+.drop-line{height:2px;background:var(--c-accent);border-radius:2px;margin:-7px 4px}
+.chevron{transition:transform 200ms cubic-bezier(.2,.8,.2,1)}
+.chevron.open{transform:rotate(180deg)}
+.work-card .cc-source{font-size:13px}
+.work-proof{display:grid;gap:6px}
+.cc-menu-item .small{color:inherit;opacity:.8}
+.person-node .cc-avatar{margin:3px auto}
+.person-node>svg{position:absolute;top:6px;right:8px;color:var(--c-ink-2)}
+.person-node:active{transform:scale(.98)}
+.mention-call{display:block;font-size:12px;color:var(--c-ink-2);margin-top:4px}
+@media(prefers-reduced-motion:reduce){.work-card.dragging{transform:none}.chevron{transition:none}}
+@media print{.drag-handle,.drop-line{display:none!important}.work-card.dragging{transform:none;box-shadow:none}}
+
+/* Finish pass: the board fits the window; columns scroll inside themselves. */
+.work-screen{display:flex;flex-direction:column;gap:20px;height:calc(100dvh - 128px);min-height:0}
+.board-summary{flex-shrink:0;padding:16px 24px}
+.board-summary h2{font-size:18px;line-height:24px}
+.board-columns{flex:1;min-height:0;align-items:stretch}
+.board-column{overflow-y:auto;min-height:0;overscroll-behavior:contain;align-content:start;scrollbar-gutter:stable}
+.work-screen>.cc-empty{flex-shrink:0}
+.work-card{padding:16px 16px 16px 20px;gap:12px}
+.work-card h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.work-card .quote-text{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.work-card cite{margin-top:6px;color:var(--c-ink-2);font-weight:500}
+.work-card-meta .cc-button,.work-card-controls .cc-button{height:28px}
+.work-proof p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cc-topbar .work-actions{display:flex;gap:8px;flex-shrink:0}
+@media print{.work-screen{display:block!important;height:auto!important}.board-column{overflow:visible!important}.work-card h3,.work-card .quote-text,.work-proof p{display:block;-webkit-line-clamp:unset;overflow:visible}}
+.print-only{display:none}
+@media print{.print-only{display:block;margin-bottom:16px}}
+.board-summary .summary-teams{max-width:420px;justify-content:flex-end}
+.work-card-move{margin-left:auto}
+.work-card-controls{align-items:center}
+.work-card-controls .cc-source{margin-left:auto}
+.work-card .work-proof{gap:8px}
+/* The column scrolls now, so open drafts show in full instead of a nested scroller. */
+.work-drafts.expanded{max-height:none;overflow:visible}
+.drag-handle{left:2px}
+/* Compact card controls so team, owner and Move share one row in a 1280 px column. */
+.work-card .cc-button.ghost{min-height:28px;height:28px;padding:0 6px;gap:4px}
+.work-card .cc-source{white-space:nowrap}
+/* Below 1360 px the top bar keeps the board actions as icons (with tooltips). */
+@media(max-width:1359px){.cc-topbar .work-action-label{display:none}.cc-topbar .work-actions .cc-button{padding:0 10px}}
+/* One row always: the team chip gives way (ellipsis) before Move wraps to a second line. */
+.work-card-meta{flex-wrap:nowrap}
+.work-card-meta>.cc-chip{display:block;min-width:0;flex-shrink:1;padding:0 10px;line-height:26px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.work-card-meta>.cc-chip:hover{border-color:var(--c-line);background:var(--c-bg-raised);color:var(--c-ink)}
+.work-card-meta>.cc-button,.work-card-move{flex-shrink:0}
+@media print{.work-drafts button{display:none!important}}
+/* Finish pass: privacy as a quiet note in the map heading, not a banner. */
+.private-note{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:var(--r-pill);background:var(--c-peach-soft);color:var(--c-peach-ink);font-weight:500}
+.map-heading h2{margin:0}
+/* Work board summary: count, label and date on one quiet line. */
+.board-summary{padding-top:16px;padding-bottom:16px}
+.board-summary .summary-date{margin-left:auto;text-align:right}
+.stance-evidence{display:grid;gap:6px;margin:4px 0 8px}
+.stance-quote{margin:0;padding:6px 10px;border-radius:var(--r-sm);background:var(--c-bg-subtle);border-left:3px solid var(--c-line-strong)}
+.stance-quote span{display:block;font-size:11px;font-weight:600;color:var(--c-ink-2)}
+.stance-quote.champion{border-left-color:var(--c-good)}
+.stance-quote.sceptic{border-left-color:var(--c-bad)}
+.column-about{margin:-4px 0 10px}

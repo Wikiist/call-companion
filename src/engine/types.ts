@@ -11,7 +11,11 @@ export interface Stage {
   valueFraming: string;
   openingQuestions: [string, string, string];
 }
-export interface VocabTerm { id: string; label: string; phrases: string[] }
+export interface VocabTerm {
+  id: string; label: string; phrases: string[];
+  /** Integration category (tools only), e.g. "project-management". */
+  category?: string;
+}
 export interface Vocab { teams: VocabTerm[]; tools: VocabTerm[]; pains: VocabTerm[] }
 export interface UseCase {
   id: string;
@@ -28,6 +32,10 @@ export interface UseCase {
   };
   firstStep: string;
   drafts: { viktorPrompt: string; skillOutline: string | null; slackIntro: string | null };
+  /** Extra words people use for this job; they join the title, summary and triggers in keyword matching. */
+  keywords?: string[];
+  /** Integration categories this works with: any app of these categories heard on the call counts as a tool match. */
+  categories?: string[];
 }
 /** Only these Client fields are read; full persisted Client records are accepted structurally. */
 export interface EngineClient {
@@ -85,10 +93,14 @@ export interface StageHint {
   lineId: string;
   quote: string;
   resolved: boolean;
-  headcount: number;
+  /** Null when the stage came from what the client said about the business, not a headcount. */
+  headcount: number | null;
   matchedWords: string;
   kind: "confirm" | "switch";
+  basis: "headcount" | "signals";
 }
+/** Phrases that point to a stage without a headcount (first customers, freelancers, department heads...). */
+export interface StageSignal { stageId: StageId; phrases: string[] }
 export type SuggestionStatus = "new" | "pinned" | "dismissed" | "proposed" | "agreed" | "started";
 export interface SuggestionSelection {
   useCaseId: string;
@@ -107,10 +119,17 @@ export interface EngineInput {
   /** Existing non-empty fields are conservatively protected, even without this map. */
   editedPersonFields?: Record<string, EditablePersonField[]>;
   suggestions?: SuggestionSelection[];
+  stageSignals?: StageSignal[];
 }
 export interface ScoreState {
   hits: number; pains: string[]; firstT: number | null; evidence: Evidence[];
   best: Evidence | null;
+  /** Tools and teams heard on the call that this use case works with. */
+  tools?: string[]; teams?: string[];
+  /** Lines where only a named tool plus one word matched: shown, but weighed lightly. */
+  soft?: number;
+  /** Client-line number of the latest evidence, for the recency boost. */
+  last?: number;
 }
 export interface PersonState {
   person: PersonDraft;
@@ -130,6 +149,17 @@ export interface EngineState {
   hint: StageHint | null;
   headcountSeen: boolean;
   selections: SuggestionSelection[];
+  /** Client lines processed so far. */
+  clientLines?: number;
+  /** Keyword stems of the previous line, used as context for the next one. */
+  context?: string[];
+  /** Tools named on the call, in order. */
+  heard?: string[];
+  /** Pain and team ids heard on the call, in order. */
+  heardPains?: string[];
+  heardTeams?: string[];
+  /** Stage signal phrases heard, by stage id. */
+  stageVotes?: Record<string, string[]>;
 }
 export interface PanelResult { cards: RankedSuggestion[]; more: RankedSuggestion[] }
 export interface WorkProposal { useCaseId: string; ownerPersonId: string | null; status: "proposed" }
@@ -145,5 +175,9 @@ export interface MatchingEngine {
   panel(): PanelResult;
   setSuggestion(selection: SuggestionSelection): void;
   workProposals(): WorkProposal[];
+  /** Tool ids named on the call so far, in the order they were first heard. */
+  toolsHeard(): string[];
+  /** Everything the call has told us about the client so far: tools, teams and pains, in order. */
+  heard(): { tools: string[]; teams: string[]; pains: string[] };
   editPerson(id: string, patch: Partial<Pick<PersonDraft, "stance" | EditablePersonField>>): void;
 }
